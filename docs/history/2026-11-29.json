@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T21:51:37.917Z",
+  "generatedAt": "2026-11-28T22:12:09.511Z",
   "films": [
     {
       "id": "toxic",
@@ -26,8 +26,8 @@
     {
       "id": "irumudi",
       "title": "Irumudi",
-      "indiaNet": 103.5,
-      "worldwide": 145.45,
+      "indiaNet": 194.54,
+      "worldwide": 246.87,
       "status": "playing"
     },
     {
