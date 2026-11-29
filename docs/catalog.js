@@ -1,5 +1,5 @@
 window.IBO_CATALOG = {
-  "generatedAt": "2026-11-29T16:27:22.431Z",
+  "generatedAt": "2026-11-29T16:59:30.965Z",
   "deskDate": "2026-11-29",
   "comparedTo": "2026-11-29 prior",
   "mode": "server-consensus",
@@ -12,20 +12,20 @@ window.IBO_CATALOG = {
   "health": {
     "hardFail": false,
     "alerts": [
-      "koimoi failed: HTTP 403 (streak 292)",
-      "koimoi has failed 292 consecutive publishes",
-      "boi failed: HTTP 403 (streak 153)",
-      "boi has failed 153 consecutive publishes"
+      "koimoi failed: HTTP 403 (streak 293)",
+      "koimoi has failed 293 consecutive publishes",
+      "boi failed: HTTP 403 (streak 154)",
+      "boi has failed 154 consecutive publishes"
     ],
     "spine": {
       "sacnilk": {
         "ok": true,
         "streakFail": 0,
-        "detail": "1296 collection rows from 20 live pulls, 1 page(s) missed"
+        "detail": "1197 collection rows from 20 live pulls, 1 page(s) missed"
       },
       "koimoi": {
         "ok": false,
-        "streakFail": 292,
+        "streakFail": 293,
         "detail": "HTTP 403"
       },
       "hungama": {
@@ -35,7 +35,7 @@ window.IBO_CATALOG = {
       },
       "boi": {
         "ok": false,
-        "streakFail": 153,
+        "streakFail": 154,
         "detail": "HTTP 403"
       }
     }
@@ -14324,8 +14324,8 @@ window.IBO_CATALOG = {
       "lastDayNet": 0.01,
       "trackedThroughDay": 164,
       "liveSources": [
-        "hungama",
-        "sacnilk"
+        "sacnilk",
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -15077,7 +15077,7 @@ window.IBO_CATALOG = {
       "industry": "Indian",
       "director": "—",
       "starring": "—",
-      "releaseDate": "2026-11-06",
+      "releaseDate": "2026-11-05",
       "budgetCr": null,
       "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
       "rating": null,
@@ -15085,20 +15085,20 @@ window.IBO_CATALOG = {
       "verdict": "Pending",
       "posterKey": "ramayana",
       "poster": "./posters/ramayana.jpg",
-      "indiaNet": 1029.85,
-      "indiaGross": 1212.55,
-      "overseas": 602,
-      "worldwide": 1814.55,
-      "lastDayNet": 14.65,
-      "trackedThroughDay": 24,
+      "indiaNet": 1050.2,
+      "indiaGross": 1233.35,
+      "overseas": 608,
+      "worldwide": 1841.35,
+      "lastDayNet": 17.5,
+      "trackedThroughDay": 25,
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0,
-      "deltaWw": 0,
+      "deltaNet": 20.35,
+      "deltaWw": 26.8,
       "dayWise": [
         {
-          "reportDate": "2026-11-06",
+          "reportDate": "2026-11-05",
           "dayNumber": 1,
           "indiaNet": 64.85,
           "indiaGross": 77.5,
@@ -15110,7 +15110,7 @@ window.IBO_CATALOG = {
           "occupancy": 36
         },
         {
-          "reportDate": "2026-11-07",
+          "reportDate": "2026-11-06",
           "dayNumber": 2,
           "indiaNet": 48.05,
           "indiaGross": 57.3,
@@ -15122,7 +15122,7 @@ window.IBO_CATALOG = {
           "occupancy": 28.9
         },
         {
-          "reportDate": "2026-11-08",
+          "reportDate": "2026-11-07",
           "dayNumber": 3,
           "indiaNet": 69.8,
           "indiaGross": 83.45,
@@ -15134,7 +15134,7 @@ window.IBO_CATALOG = {
           "occupancy": 41.3
         },
         {
-          "reportDate": "2026-11-09",
+          "reportDate": "2026-11-08",
           "dayNumber": 4,
           "indiaNet": 56.15,
           "indiaGross": 66.95,
@@ -15146,7 +15146,7 @@ window.IBO_CATALOG = {
           "occupancy": 38
         },
         {
-          "reportDate": "2026-11-10",
+          "reportDate": "2026-11-09",
           "dayNumber": 5,
           "indiaNet": 107.5,
           "indiaGross": 128.7,
@@ -15158,7 +15158,7 @@ window.IBO_CATALOG = {
           "occupancy": 64.9
         },
         {
-          "reportDate": "2026-11-11",
+          "reportDate": "2026-11-10",
           "dayNumber": 6,
           "indiaNet": 94.1,
           "indiaGross": 112.6,
@@ -15170,7 +15170,7 @@ window.IBO_CATALOG = {
           "occupancy": 55.3
         },
         {
-          "reportDate": "2026-11-12",
+          "reportDate": "2026-11-11",
           "dayNumber": 7,
           "indiaNet": 70.65,
           "indiaGross": 84.55,
@@ -15182,7 +15182,7 @@ window.IBO_CATALOG = {
           "occupancy": 43.4
         },
         {
-          "reportDate": "2026-11-13",
+          "reportDate": "2026-11-12",
           "dayNumber": 8,
           "indiaNet": 53.5,
           "indiaGross": 64,
@@ -15194,7 +15194,7 @@ window.IBO_CATALOG = {
           "occupancy": 33.9
         },
         {
-          "reportDate": "2026-11-14",
+          "reportDate": "2026-11-13",
           "dayNumber": 9,
           "indiaNet": 48.1,
           "indiaGross": 57.45,
@@ -15206,7 +15206,7 @@ window.IBO_CATALOG = {
           "occupancy": 32.1
         },
         {
-          "reportDate": "2026-11-15",
+          "reportDate": "2026-11-14",
           "dayNumber": 10,
           "indiaNet": 72.9,
           "indiaGross": 87,
@@ -15218,7 +15218,7 @@ window.IBO_CATALOG = {
           "occupancy": 45.5
         },
         {
-          "reportDate": "2026-11-16",
+          "reportDate": "2026-11-15",
           "dayNumber": 11,
           "indiaNet": 75,
           "indiaGross": 89.5,
@@ -15230,7 +15230,7 @@ window.IBO_CATALOG = {
           "occupancy": 47.9
         },
         {
-          "reportDate": "2026-11-17",
+          "reportDate": "2026-11-16",
           "dayNumber": 12,
           "indiaNet": 32,
           "indiaGross": 38.25,
@@ -15242,7 +15242,7 @@ window.IBO_CATALOG = {
           "occupancy": 25.3
         },
         {
-          "reportDate": "2026-11-18",
+          "reportDate": "2026-11-17",
           "dayNumber": 13,
           "indiaNet": 28.6,
           "indiaGross": 34.15,
@@ -15254,7 +15254,7 @@ window.IBO_CATALOG = {
           "occupancy": 22.9
         },
         {
-          "reportDate": "2026-11-19",
+          "reportDate": "2026-11-18",
           "dayNumber": 14,
           "indiaNet": 23.2,
           "indiaGross": 27.65,
@@ -15266,7 +15266,7 @@ window.IBO_CATALOG = {
           "occupancy": 18.8
         },
         {
-          "reportDate": "2026-11-20",
+          "reportDate": "2026-11-19",
           "dayNumber": 15,
           "indiaNet": 19.35,
           "indiaGross": 23.1,
@@ -15278,7 +15278,7 @@ window.IBO_CATALOG = {
           "occupancy": 16.9
         },
         {
-          "reportDate": "2026-11-21",
+          "reportDate": "2026-11-20",
           "dayNumber": 16,
           "indiaNet": 15.75,
           "indiaGross": 18.8,
@@ -15290,7 +15290,7 @@ window.IBO_CATALOG = {
           "occupancy": 18.2
         },
         {
-          "reportDate": "2026-11-22",
+          "reportDate": "2026-11-21",
           "dayNumber": 17,
           "indiaNet": 27.65,
           "indiaGross": 33.05,
@@ -15302,7 +15302,7 @@ window.IBO_CATALOG = {
           "occupancy": 29.7
         },
         {
-          "reportDate": "2026-11-23",
+          "reportDate": "2026-11-22",
           "dayNumber": 18,
           "indiaNet": 35.6,
           "indiaGross": 42.5,
@@ -15314,7 +15314,7 @@ window.IBO_CATALOG = {
           "occupancy": 37.9
         },
         {
-          "reportDate": "2026-11-24",
+          "reportDate": "2026-11-23",
           "dayNumber": 19,
           "indiaNet": 12.7,
           "indiaGross": 15.15,
@@ -15326,7 +15326,7 @@ window.IBO_CATALOG = {
           "occupancy": 17
         },
         {
-          "reportDate": "2026-11-25",
+          "reportDate": "2026-11-24",
           "dayNumber": 20,
           "indiaNet": 17.5,
           "indiaGross": 20.5,
@@ -15338,7 +15338,7 @@ window.IBO_CATALOG = {
           "occupancy": 28.1
         },
         {
-          "reportDate": "2026-11-26",
+          "reportDate": "2026-11-25",
           "dayNumber": 21,
           "indiaNet": 9.5,
           "indiaGross": 11.35,
@@ -15350,7 +15350,7 @@ window.IBO_CATALOG = {
           "occupancy": 12.7
         },
         {
-          "reportDate": "2026-11-27",
+          "reportDate": "2026-11-26",
           "dayNumber": 22,
           "indiaNet": 9.65,
           "indiaGross": 11.5,
@@ -15362,7 +15362,7 @@ window.IBO_CATALOG = {
           "occupancy": 12.8
         },
         {
-          "reportDate": "2026-11-28",
+          "reportDate": "2026-11-27",
           "dayNumber": 23,
           "indiaNet": 8.45,
           "indiaGross": 10.1,
@@ -15374,7 +15374,7 @@ window.IBO_CATALOG = {
           "occupancy": 22.1
         },
         {
-          "reportDate": "2026-11-29",
+          "reportDate": "2026-11-28",
           "dayNumber": 24,
           "indiaNet": 14.65,
           "indiaGross": 17.45,
@@ -15384,1918 +15384,36 @@ window.IBO_CATALOG = {
           "disagreementPct": 0,
           "screens": 7028,
           "occupancy": 36.2
-        }
-      ]
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "slug": "yeh_prem_mol_liya_2026",
-      "title": "Yeh Prem Mol Liya",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "yeh-prem-mol-liya",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 14.25,
-      "indiaGross": 10.8,
-      "overseas": 7.75,
-      "worldwide": 18.55,
-      "lastDayNet": 5.25,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 1,
-          "indiaNet": 3.75,
-          "indiaGross": 4.5,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 7251,
-          "occupancy": 11
         },
         {
           "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 5.25,
-          "indiaGross": 6.3,
+          "dayNumber": 25,
+          "indiaNet": 17.5,
+          "indiaGross": 20.8,
           "overseas": 0,
           "worldwide": 0,
-          "netChangePct": 40,
+          "netChangePct": 19.45,
           "disagreementPct": 0,
-          "screens": 7126,
-          "occupancy": 14
-        }
-      ]
-    },
-    {
-      "id": "aakasamlo-oka-tara",
-      "slug": "Aakasamlo_Oka_Tara_2026",
-      "title": "Aakasamlo Oka Tara",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "aakasamlo-oka-tara",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 37.15,
-      "indiaGross": 37.73,
-      "overseas": 16.5,
-      "worldwide": 54.23,
-      "lastDayNet": 4.65,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-21",
-          "dayNumber": 1,
-          "indiaNet": 2.9,
-          "indiaGross": 3.35,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 1970,
-          "occupancy": 31.4
-        },
-        {
-          "reportDate": "2026-11-22",
-          "dayNumber": 2,
-          "indiaNet": 4.45,
-          "indiaGross": 5.15,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 53.45,
-          "disagreementPct": 0,
-          "screens": 2017,
-          "occupancy": 46.1
-        },
-        {
-          "reportDate": "2026-11-23",
-          "dayNumber": 3,
-          "indiaNet": 5.75,
-          "indiaGross": 6.7,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 29.21,
-          "disagreementPct": 0,
-          "screens": 2179,
-          "occupancy": 55.5
-        },
-        {
-          "reportDate": "2026-11-24",
-          "dayNumber": 4,
-          "indiaNet": 3.3,
-          "indiaGross": 3.85,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -42.61,
-          "disagreementPct": 0,
-          "screens": 2188,
-          "occupancy": 33.6
-        },
-        {
-          "reportDate": "2026-11-25",
-          "dayNumber": 5,
-          "indiaNet": 3.25,
-          "indiaGross": 3.75,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -1.52,
-          "disagreementPct": 0,
-          "screens": 2235,
-          "occupancy": 33.1
-        },
-        {
-          "reportDate": "2026-11-26",
-          "dayNumber": 6,
-          "indiaNet": 2.7,
-          "indiaGross": 3.15,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -16.92,
-          "disagreementPct": 0,
-          "screens": 2267,
-          "occupancy": 28.1
-        },
-        {
-          "reportDate": "2026-11-27",
-          "dayNumber": 7,
-          "indiaNet": 2.7,
-          "indiaGross": 3.13,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 0,
-          "disagreementPct": 0,
-          "screens": 2227,
-          "occupancy": 29.4
-        },
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 8,
-          "indiaNet": 2.8,
-          "indiaGross": 3.25,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 3.7,
-          "disagreementPct": 0,
-          "screens": 2031,
-          "occupancy": 29.2
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 4.65,
-          "indiaGross": 5.4,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 66.07,
-          "disagreementPct": 0,
-          "screens": 2275,
-          "occupancy": 39.2
-        }
-      ]
-    },
-    {
-      "id": "gunmaaster-g9",
-      "slug": "Gunmaaster_G9_2026",
-      "title": "Gunmaaster G9",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "gunmaaster-g9",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 12.35,
-      "indiaGross": 9.5,
-      "overseas": 0.8,
-      "worldwide": 12.35,
-      "lastDayNet": 4.35,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 1,
-          "indiaNet": 3.65,
-          "indiaGross": 4.3,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 7740,
-          "occupancy": 12
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 4.35,
-          "indiaGross": 5.2,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 19.18,
-          "disagreementPct": 0,
-          "screens": 7591,
-          "occupancy": 15
-        }
-      ]
-    },
-    {
-      "id": "om-operation-mole",
-      "slug": "OM_Chapter_1_Udhiram_2026",
-      "title": "O.M Operation Mole",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "om-operation-mole",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 78.43,
-      "indiaGross": 87.05,
-      "overseas": 31.6,
-      "worldwide": 118.65,
-      "lastDayNet": 3.33,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-21",
-          "dayNumber": 1,
-          "indiaNet": 18.1,
-          "indiaGross": 21,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 6628,
-          "occupancy": 45.6
-        },
-        {
-          "reportDate": "2026-11-22",
-          "dayNumber": 2,
-          "indiaNet": 15.75,
-          "indiaGross": 18.25,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -12.98,
-          "disagreementPct": 0,
-          "screens": 6488,
-          "occupancy": 42.3
-        },
-        {
-          "reportDate": "2026-11-23",
-          "dayNumber": 3,
-          "indiaNet": 15.9,
-          "indiaGross": 18.45,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 0.95,
-          "disagreementPct": 0,
-          "screens": 6546,
-          "occupancy": 44.9
-        },
-        {
-          "reportDate": "2026-11-24",
-          "dayNumber": 4,
-          "indiaNet": 6.3,
-          "indiaGross": 7.3,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -60.38,
-          "disagreementPct": 0,
-          "screens": 6123,
-          "occupancy": 23.4
-        },
-        {
-          "reportDate": "2026-11-25",
-          "dayNumber": 5,
-          "indiaNet": 5.4,
-          "indiaGross": 6.25,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -14.29,
-          "disagreementPct": 0,
-          "screens": 6108,
-          "occupancy": 22.2
-        },
-        {
-          "reportDate": "2026-11-26",
-          "dayNumber": 6,
-          "indiaNet": 4.1,
-          "indiaGross": 4.75,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -24.07,
-          "disagreementPct": 0,
-          "screens": 6115,
-          "occupancy": 18.4
-        },
-        {
-          "reportDate": "2026-11-27",
-          "dayNumber": 7,
-          "indiaNet": 3.75,
-          "indiaGross": 4.35,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -8.54,
-          "disagreementPct": 0,
-          "screens": 5893,
-          "occupancy": 17.1
-        },
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 8,
-          "indiaNet": 2.47,
-          "indiaGross": 2.85,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -34.13,
-          "disagreementPct": 0,
-          "screens": 2518,
-          "occupancy": 21.3
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 3.33,
-          "indiaGross": 3.85,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 34.82,
-          "disagreementPct": 0,
-          "screens": 2583,
-          "occupancy": 28.1
-        }
-      ]
-    },
-    {
-      "id": "hail-mary",
-      "slug": "Hail_Mary_2026",
-      "title": "Hail Mary",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-27",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "hail-mary",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 1.83,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 1.83,
-      "lastDayNet": 1.83,
-      "trackedThroughDay": 3,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 3,
-          "indiaNet": 1.83,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "ene-repeat",
-      "slug": "ENE_Repeat_2026",
-      "title": "ENE Repeat",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-20",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "ene-repeat",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 29.03,
-      "indiaGross": 31.91,
-      "overseas": 19.4,
-      "worldwide": 49.3,
-      "lastDayNet": 1.69,
-      "trackedThroughDay": 10,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-20",
-          "dayNumber": 1,
-          "indiaNet": 5.85,
-          "indiaGross": 6.8,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 1681,
-          "occupancy": 44.2
-        },
-        {
-          "reportDate": "2026-11-21",
-          "dayNumber": 2,
-          "indiaNet": 3.1,
-          "indiaGross": 3.6,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -47.01,
-          "disagreementPct": 0,
-          "screens": 1400,
-          "occupancy": 37.1
-        },
-        {
-          "reportDate": "2026-11-22",
-          "dayNumber": 3,
-          "indiaNet": 4.45,
-          "indiaGross": 5.2,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 43.55,
-          "disagreementPct": 0,
-          "screens": 1530,
-          "occupancy": 48
-        },
-        {
-          "reportDate": "2026-11-23",
-          "dayNumber": 4,
-          "indiaNet": 4.6,
-          "indiaGross": 5.35,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 3.37,
-          "disagreementPct": 0,
-          "screens": 1618,
-          "occupancy": 48
-        },
-        {
-          "reportDate": "2026-11-24",
-          "dayNumber": 5,
-          "indiaNet": 2,
-          "indiaGross": 2.3,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -56.52,
-          "disagreementPct": 0,
-          "screens": 1558,
-          "occupancy": 26.1
-        },
-        {
-          "reportDate": "2026-11-25",
-          "dayNumber": 6,
-          "indiaNet": 1.8,
-          "indiaGross": 2.1,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -10,
-          "disagreementPct": 0,
-          "screens": 1569,
-          "occupancy": 25.1
-        },
-        {
-          "reportDate": "2026-11-26",
-          "dayNumber": 7,
-          "indiaNet": 1.35,
-          "indiaGross": 1.6,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -25,
-          "disagreementPct": 0,
-          "screens": 1559,
-          "occupancy": 20
-        },
-        {
-          "reportDate": "2026-11-27",
-          "dayNumber": 8,
-          "indiaNet": 1.4,
-          "indiaGross": 1.65,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 3.7,
-          "disagreementPct": 0,
-          "screens": 1503,
-          "occupancy": 21
-        },
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 9,
-          "indiaNet": 1.1,
-          "indiaGross": 1.3,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -21.43,
-          "disagreementPct": 0,
-          "screens": 702,
-          "occupancy": 29.1
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 10,
-          "indiaNet": 1.69,
-          "indiaGross": 2.01,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 53.64,
-          "disagreementPct": 0,
-          "screens": 801,
-          "occupancy": 36.1
-        }
-      ]
-    },
-    {
-      "id": "bhogi",
-      "slug": "Bhogi_2026",
-      "title": "Bhogi",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "bhogi",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 1.37,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 1.37,
-      "lastDayNet": 1.37,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 1.37,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "cosmic-samson",
-      "slug": "Cosmic_Samson_2026",
-      "title": "Cosmic Samson",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "cosmic-samson",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.92,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.92,
-      "lastDayNet": 0.92,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.92,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "scene",
-      "slug": "Scene_2026",
-      "title": "Scene",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-07",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "scene",
-      "poster": "./posters/scene.jpg",
-      "indiaNet": 154.47,
-      "indiaGross": 178.59,
-      "overseas": 89.55,
-      "worldwide": 267.32,
-      "lastDayNet": 0.71,
-      "trackedThroughDay": 23,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-07",
-          "dayNumber": 1,
-          "indiaNet": 19.15,
-          "indiaGross": 22.25,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 6167,
-          "occupancy": 55
-        },
-        {
-          "reportDate": "2026-11-08",
-          "dayNumber": 2,
-          "indiaNet": 20.35,
-          "indiaGross": 23.65,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 6.27,
-          "disagreementPct": 0,
-          "screens": 5687,
-          "occupancy": 62.5
-        },
-        {
-          "reportDate": "2026-11-09",
-          "dayNumber": 3,
-          "indiaNet": 23.65,
-          "indiaGross": 27.45,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 16.22,
-          "disagreementPct": 0,
-          "screens": 6001,
-          "occupancy": 70.7
-        },
-        {
-          "reportDate": "2026-11-10",
-          "dayNumber": 4,
-          "indiaNet": 21.4,
-          "indiaGross": 24.85,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -9.51,
-          "disagreementPct": 0,
-          "screens": 5801,
-          "occupancy": 65.9
-        },
-        {
-          "reportDate": "2026-11-11",
-          "dayNumber": 5,
-          "indiaNet": 12.85,
-          "indiaGross": 14.95,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -39.95,
-          "disagreementPct": 0,
-          "screens": 5324,
-          "occupancy": 45
-        },
-        {
-          "reportDate": "2026-11-12",
-          "dayNumber": 6,
-          "indiaNet": 8.05,
-          "indiaGross": 9.35,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -37.35,
-          "disagreementPct": 0,
-          "screens": 5294,
-          "occupancy": 30.9
-        },
-        {
-          "reportDate": "2026-11-13",
-          "dayNumber": 7,
-          "indiaNet": 6.25,
-          "indiaGross": 7.25,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -22.36,
-          "disagreementPct": 0,
-          "screens": 5062,
-          "occupancy": 25.7
-        },
-        {
-          "reportDate": "2026-11-14",
-          "dayNumber": 8,
-          "indiaNet": 6,
-          "indiaGross": 6.95,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -4,
-          "disagreementPct": 0,
-          "screens": 4056,
-          "occupancy": 30.7
-        },
-        {
-          "reportDate": "2026-11-15",
-          "dayNumber": 9,
-          "indiaNet": 9.5,
-          "indiaGross": 11.05,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 58.33,
-          "disagreementPct": 0,
-          "screens": 4309,
-          "occupancy": 43.2
-        },
-        {
-          "reportDate": "2026-11-16",
-          "dayNumber": 10,
-          "indiaNet": 9.3,
-          "indiaGross": 10.8,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -2.11,
-          "disagreementPct": 0,
-          "screens": 4376,
-          "occupancy": 41.2
-        },
-        {
-          "reportDate": "2026-11-17",
-          "dayNumber": 11,
-          "indiaNet": 3,
-          "indiaGross": 3.55,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -67.74,
-          "disagreementPct": 0,
-          "screens": 3948,
-          "occupancy": 19.7
-        },
-        {
-          "reportDate": "2026-11-18",
-          "dayNumber": 12,
-          "indiaNet": 2.9,
-          "indiaGross": 3.35,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -3.33,
-          "disagreementPct": 0,
-          "screens": 4011,
-          "occupancy": 19.7
-        },
-        {
-          "reportDate": "2026-11-19",
-          "dayNumber": 13,
-          "indiaNet": 2.65,
-          "indiaGross": 3.05,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -8.62,
-          "disagreementPct": 0,
-          "screens": 3962,
-          "occupancy": 17.7
-        },
-        {
-          "reportDate": "2026-11-20",
-          "dayNumber": 14,
-          "indiaNet": 1.9,
-          "indiaGross": 2.2,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -28.3,
-          "disagreementPct": 0,
-          "screens": 3090,
-          "occupancy": 16.7
-        },
-        {
-          "reportDate": "2026-11-21",
-          "dayNumber": 15,
-          "indiaNet": 0.77,
-          "indiaGross": 0.9,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -59.47,
-          "disagreementPct": 0,
-          "screens": 694,
-          "occupancy": 32
-        },
-        {
-          "reportDate": "2026-11-22",
-          "dayNumber": 16,
-          "indiaNet": 1.35,
-          "indiaGross": 1.57,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 75.32,
-          "disagreementPct": 0,
-          "screens": 731,
-          "occupancy": 46.7
-        },
-        {
-          "reportDate": "2026-11-23",
-          "dayNumber": 17,
-          "indiaNet": 1.58,
-          "indiaGross": 1.83,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 17.04,
-          "disagreementPct": 0,
-          "screens": 769,
-          "occupancy": 51.7
-        },
-        {
-          "reportDate": "2026-11-24",
-          "dayNumber": 18,
-          "indiaNet": 0.57,
-          "indiaGross": 0.65,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -63.92,
-          "disagreementPct": 0,
-          "screens": 721,
-          "occupancy": 24
-        },
-        {
-          "reportDate": "2026-11-25",
-          "dayNumber": 19,
-          "indiaNet": 0.48,
-          "indiaGross": 0.55,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -15.79,
-          "disagreementPct": 0,
-          "screens": 732,
-          "occupancy": 22.7
-        },
-        {
-          "reportDate": "2026-11-26",
-          "dayNumber": 20,
-          "indiaNet": 0.45,
-          "indiaGross": 0.52,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -6.25,
-          "disagreementPct": 0,
-          "screens": 712,
-          "occupancy": 22
-        },
-        {
-          "reportDate": "2026-11-27",
-          "dayNumber": 21,
-          "indiaNet": 0.52,
-          "indiaGross": 0.6,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 15.56,
-          "disagreementPct": 0,
-          "screens": 670,
-          "occupancy": 23.3
-        },
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 22,
-          "indiaNet": 0.38,
-          "indiaGross": 0.45,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -26.92,
-          "disagreementPct": 0,
-          "screens": 304,
-          "occupancy": 30.3
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 23,
-          "indiaNet": 0.71,
-          "indiaGross": 0.82,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 86.84,
-          "disagreementPct": 0,
-          "screens": 361,
-          "occupancy": 42.7
-        }
-      ]
-    },
-    {
-      "id": "sadhak-bamakhyapa",
-      "slug": "Sadhak_Bamakhyapa_2026",
-      "title": "Sadhak Bamakhyapa",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "sadhak-bamakhyapa",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.7,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.7,
-      "lastDayNet": 0.7,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.7,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "lakshmiputhra",
-      "slug": "Lakshmiputhra_2026",
-      "title": "Lakshmiputhra",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "lakshmiputhra",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.59,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.59,
-      "lastDayNet": 0.59,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.59,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "godzilla-minus-zero",
-      "slug": "Godzilla_Minus_Zero_2026",
-      "title": "Godzilla Minus Zero",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "godzilla-minus-zero",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 5.96,
-      "indiaGross": 6.39,
-      "overseas": 0,
-      "worldwide": 6.39,
-      "lastDayNet": 0.58,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-21",
-          "dayNumber": 1,
-          "indiaNet": 0.7,
-          "indiaGross": 0.84,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": 726,
-          "occupancy": 19.2
-        },
-        {
-          "reportDate": "2026-11-22",
-          "dayNumber": 2,
-          "indiaNet": 1.1,
-          "indiaGross": 1.32,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 57.14,
-          "disagreementPct": 0,
-          "screens": 721,
-          "occupancy": 26.8
-        },
-        {
-          "reportDate": "2026-11-23",
-          "dayNumber": 3,
-          "indiaNet": 1.15,
-          "indiaGross": 1.38,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 4.55,
-          "disagreementPct": 0,
-          "screens": 719,
-          "occupancy": 30.7
-        },
-        {
-          "reportDate": "2026-11-24",
-          "dayNumber": 4,
-          "indiaNet": 0.4,
-          "indiaGross": 0.48,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -65.22,
-          "disagreementPct": 0,
-          "screens": 618,
-          "occupancy": 15
-        },
-        {
-          "reportDate": "2026-11-25",
-          "dayNumber": 5,
-          "indiaNet": 0.55,
-          "indiaGross": 0.65,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 37.5,
-          "disagreementPct": 0,
-          "screens": 618,
-          "occupancy": 28
-        },
-        {
-          "reportDate": "2026-11-26",
-          "dayNumber": 6,
-          "indiaNet": 0.31,
-          "indiaGross": 0.37,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -43.64,
-          "disagreementPct": 0,
-          "screens": 603,
-          "occupancy": 13.9
-        },
-        {
-          "reportDate": "2026-11-27",
-          "dayNumber": 7,
-          "indiaNet": 0.32,
-          "indiaGross": 0.38,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 3.23,
-          "disagreementPct": 0,
-          "screens": 594,
-          "occupancy": 14
-        },
-        {
-          "reportDate": "2026-11-28",
-          "dayNumber": 8,
-          "indiaNet": 0.27,
-          "indiaGross": 0.3,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": -15.62,
-          "disagreementPct": 0,
-          "screens": 181,
-          "occupancy": 19.6
-        },
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.58,
-          "indiaGross": 0.66,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": 114.81,
-          "disagreementPct": 0,
-          "screens": 188,
-          "occupancy": 36
-        }
-      ]
-    },
-    {
-      "id": "king-of-salangpur",
-      "slug": "King_of_Salangpur_2026",
-      "title": "King of Salangpur",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "king-of-salangpur",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.49,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.49,
-      "lastDayNet": 0.49,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.49,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "hexed",
-      "slug": "Hexed_2026",
-      "title": "Hexed",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "hexed",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.46,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.46,
-      "lastDayNet": 0.46,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.46,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "appakutty",
-      "slug": "Appakutty_2026",
-      "title": "Appakutty",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "appakutty",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.42,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.42,
-      "lastDayNet": 0.42,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.42,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "you-can-see-everything",
-      "slug": "You_Can_See_Everything_2026",
-      "title": "You Can See Everything",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "you-can-see-everything",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.41,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.41,
-      "lastDayNet": 0.41,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.41,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "aadi-anant",
-      "slug": "Aadi_Anant_2026",
-      "title": "Aadi Anant",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-13",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "aadi-anant",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.25,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.25,
-      "lastDayNet": 0.25,
-      "trackedThroughDay": 17,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 17,
-          "indiaNet": 0.25,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "slug": "The_Hunger_Games_Sunrise_on_the_Reaping_2026",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "the-hunger-games-sunrise-on-the-reaping",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.23,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.23,
-      "lastDayNet": 0.23,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.23,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "prempaatta",
-      "slug": "Prempaatta_2026",
-      "title": "Prempaatta",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "prempaatta",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.18,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.18,
-      "lastDayNet": 0.18,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.18,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "focker-in-law",
-      "slug": "FockerInLaw_2026",
-      "title": "Focker-In-Law",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "focker-in-law",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.14,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.14,
-      "lastDayNet": 0.14,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.14,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "delivery-boy",
-      "slug": "Delivery_Boy_2026",
-      "title": "Delivery Boy",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "delivery-boy",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.14,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.14,
-      "lastDayNet": 0.14,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.14,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "sanjog",
-      "slug": "Sanjog_2026",
-      "title": "Sanjog",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "sanjog",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.13,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.13,
-      "lastDayNet": 0.13,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.13,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "high",
-      "slug": "High_2026",
-      "title": "High",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-28",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "high",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.09,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.09,
-      "lastDayNet": 0.09,
-      "trackedThroughDay": 2,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 2,
-          "indiaNet": 0.09,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "shankarabharanna",
-      "slug": "Shankarabharanna_2026",
-      "title": "Shankarabharanna",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "shankarabharanna",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.07,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.07,
-      "lastDayNet": 0.07,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.07,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "pyre",
-      "slug": "Pyre_2026",
-      "title": "Pyre",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-10-31",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "pyre",
-      "poster": "./posters/pyre.jpg",
-      "indiaNet": 0.06,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.06,
-      "lastDayNet": 0.06,
-      "trackedThroughDay": 30,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 30,
-          "indiaNet": 0.06,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "brindavihari",
-      "slug": "Brindavihari_2026",
-      "title": "Brindavihari",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "brindavihari",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.06,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.06,
-      "lastDayNet": 0.06,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.06,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "sathyavan-savithiri",
-      "slug": "Sathyavan_Savithiri_2026",
-      "title": "Sathyavan Savithiri",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-21",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "sathyavan-savithiri",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.06,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.06,
-      "lastDayNet": 0.06,
-      "trackedThroughDay": 9,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 9,
-          "indiaNet": 0.06,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "wildwood",
-      "slug": "Wildwood_2026",
-      "title": "Wildwood",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-14",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "wildwood",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.05,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.05,
-      "lastDayNet": 0.05,
-      "trackedThroughDay": 16,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 16,
-          "indiaNet": 0.05,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
-        }
-      ]
-    },
-    {
-      "id": "i-play-rocky",
-      "slug": "I_Play_Rocky_2026",
-      "title": "I Play Rocky",
-      "language": "Indian",
-      "industry": "Indian",
-      "director": "—",
-      "starring": "—",
-      "releaseDate": "2026-11-14",
-      "budgetCr": null,
-      "synopsis": "Automatically discovered from Sacnilk's current theatrical board.",
-      "rating": null,
-      "status": "playing",
-      "verdict": "Pending",
-      "posterKey": "i-play-rocky",
-      "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 0.05,
-      "indiaGross": 0,
-      "overseas": 0,
-      "worldwide": 0.05,
-      "lastDayNet": 0.05,
-      "trackedThroughDay": 16,
-      "liveSources": [
-        "sacnilk"
-      ],
-      "deltaNet": 0,
-      "deltaWw": 0,
-      "dayWise": [
-        {
-          "reportDate": "2026-11-29",
-          "dayNumber": 16,
-          "indiaNet": 0.05,
-          "indiaGross": 0,
-          "overseas": 0,
-          "worldwide": 0,
-          "netChangePct": null,
-          "disagreementPct": 0,
-          "screens": null,
-          "occupancy": null
+          "screens": 7526,
+          "occupancy": 42
         }
       ]
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "ramayana",
+      "title": "Ramayana",
+      "text": "Ramayana: WW +₹26.8 Cr, India net +₹20.35 Cr since 2026-11-29 prior",
+      "deltaNet": 20.35,
+      "deltaWw": 26.8
+    }
+  ],
   "logs": [
     {
       "sourceId": "sacnilk",
       "status": "ok",
-      "detail": "1296 collection rows from 20 live pulls, 1 page(s) missed"
+      "detail": "1197 collection rows from 20 live pulls, 1 page(s) missed"
     },
     {
       "sourceId": "hungama",
@@ -17336,115 +15454,115 @@ window.IBO_CATALOG = {
   "headlines": [
     {
       "sourceId": "sacnilk",
-      "title": "Hanuman Ansh: Sacnilk 110 days, India net ₹343.01 Cr",
-      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:13.576Z",
-      "summary": "Live day-wise pull. Last day 112. WW ₹453.48 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Yeh Prem Mol Liya: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:14.060Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹5.25 Cr."
+      "title": "Drishyam 3: The Conclusion: Sacnilk 58 days, India net ₹381.26 Cr",
+      "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:36.176Z",
+      "summary": "Live day-wise pull. Last day 58. WW ₹589.59 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
       "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:14.130Z",
+      "publishedAt": "2026-11-29T16:58:36.204Z",
       "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "O.M Operation Mole: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/om_chapter_1_udhiram_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:14.367Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹3.33 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Ramayana: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:14.481Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹14.65 Cr."
+      "publishedAt": "2026-11-29T16:58:36.234Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹17.5 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Drishyam 3: The Conclusion: Sacnilk 58 days, India net ₹381.26 Cr",
-      "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:14.491Z",
-      "summary": "Live day-wise pull. Last day 58. WW ₹589.59 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Aakasamlo Oka Tara: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/aakasamlo_oka_tara_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:14.634Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹4.65 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Gunmaaster G9: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/gunmaaster_g9_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:14.773Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹4.35 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "ENE Repeat: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/ene_repeat_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:15.208Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.69 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
-      "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:15.520Z",
-      "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Scene: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/scene_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-11-29T16:26:16.199Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.71 Cr."
+      "title": "Hanuman Ansh: Sacnilk 110 days, India net ₹343.01 Cr",
+      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:36.509Z",
+      "summary": "Live day-wise pull. Last day 112. WW ₹453.48 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
       "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:16.360Z",
+      "publishedAt": "2026-11-29T16:58:36.544Z",
       "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
+      "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:36.808Z",
+      "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Irumudi: Sacnilk 69 days, India net ₹194.54 Cr",
+      "url": "https://www.sacnilk.com/news/irumudi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:36.853Z",
+      "summary": "Live day-wise pull. Last day 70. WW ₹246.87 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
       "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-11-29T16:26:16.371Z",
+      "publishedAt": "2026-11-29T16:58:37.098Z",
       "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Hail Mary: Sacnilk discovered",
-      "url": "https://www.sacnilk.com/movie/Hail_Mary_2026",
-      "publishedAt": "2026-11-29T16:26:26.496Z",
-      "summary": "Auto-discovered Indian title. Current board India net ₹1.83 Cr."
+      "title": "Border 2: Sacnilk 56 days, India net ₹329.43 Cr",
+      "url": "https://www.sacnilk.com/news/border_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:37.391Z",
+      "summary": "Live day-wise pull. Last day 58. WW ₹450.19 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Cosmic Samson: Sacnilk discovered",
-      "url": "https://www.sacnilk.com/movie/Cosmic_Samson_2026",
-      "publishedAt": "2026-11-29T16:26:26.852Z",
-      "summary": "Auto-discovered Indian title. Current board India net ₹0.92 Cr."
+      "title": "Hi: Sacnilk 28 days, India net ₹12.83 Cr",
+      "url": "https://www.sacnilk.com/news/hi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:37.703Z",
+      "summary": "Live day-wise pull. Last day 31. WW ₹14.93 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Bhogi: Sacnilk discovered",
-      "url": "https://www.sacnilk.com/movie/Bhogi_2026",
-      "publishedAt": "2026-11-29T16:26:26.892Z",
-      "summary": "Auto-discovered Indian title. Current board India net ₹1.37 Cr."
+      "title": "Batwara 1947: Sacnilk 24 days, India net ₹38.08 Cr",
+      "url": "https://www.sacnilk.com/news/batwara_1947_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:37.742Z",
+      "summary": "Live day-wise pull. Last day 24. WW ₹54.2 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Vishwanath And Sons: Sacnilk 41 days, India net ₹122.54 Cr",
+      "url": "https://www.sacnilk.com/news/vishwanath_and_sons_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:38.226Z",
+      "summary": "Live day-wise pull. Last day 42. WW ₹209.46 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Dhurandhar: The Revenge: Sacnilk 98 days, India net ₹1149.3 Cr",
+      "url": "https://www.sacnilk.com/news/dhurandhar_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:38.295Z",
+      "summary": "Live day-wise pull. Last day 101. WW ₹1813.39 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Peddi: Sacnilk 62 days, India net ₹244.64 Cr",
+      "url": "https://www.sacnilk.com/news/peddi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:38.319Z",
+      "summary": "Live day-wise pull. Last day 71. WW ₹341.9 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Spider-Man: Brand New Day: Sacnilk 91 days, India net ₹501.03 Cr",
+      "url": "https://www.sacnilk.com/news/spider_man_brand_new_day_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:38.562Z",
+      "summary": "Live day-wise pull. Last day 118. WW ₹599.29 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "The Odyssey: Sacnilk 132 days, India net ₹197.03 Cr",
+      "url": "https://www.sacnilk.com/news/the_odyssey_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-11-29T16:58:48.716Z",
+      "summary": "Live day-wise pull. Last day 135. WW ₹234.6 Cr."
     }
   ],
   "morningBrief": {
@@ -17455,7 +15573,7 @@ window.IBO_CATALOG = {
     "lede": "7:00 IST: Ramayana Day 23: ₹8.45 Cr India nett 13:00 IST: Ramayana Day 24: ₹14.65 Cr India nett",
     "body": "## 7:00 IST — Last day\n\nThrough Day 24 the desk has Ramayana at ₹1,029.9 Cr India nett, ₹1,212.6 Cr India gross, ₹602.0 Cr overseas and ₹1,814.6 Cr worldwide. Adding the day-wise nett rows gives ₹1,015.20 Cr, which is a different series from that lifetime nett, so the two are not combined. Behind it on the daily chart, Yeh Prem Mol Liya at ₹5.25 Cr and Aakasamlo Oka Tara at ₹4.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,029.9 Cr India nett and ₹1,814.6 Cr worldwide. No producer-certified total is included.\n\n## 13:00 IST — Occupancy and bookings\n\nThrough Day 24 the desk has Ramayana at ₹1,029.9 Cr India nett, ₹1,212.6 Cr India gross, ₹602.0 Cr overseas and ₹1,814.6 Cr worldwide. Adding the day-wise nett rows gives ₹1,015.20 Cr, which is a different series from that lifetime nett, so the two are not combined. Behind it on the daily chart, Yeh Prem Mol Liya at ₹5.25 Cr and Aakasamlo Oka Tara at ₹4.65 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Hindustan Times is citing about ₹1,790.0 Cr, Howl.Link is citing about ₹796.1 Cr, NDTV is citing about ₹1,000.0 Cr. The desk keeps ₹1,029.9 Cr India nett and ₹1,814.6 Cr worldwide, and does not blend those reports into its own total. A producer claim is not included in that total.",
     "citations": [],
-    "boardGeneratedAt": "2026-11-29T16:27:22.431Z",
+    "boardGeneratedAt": "2026-11-29T16:59:30.965Z",
     "model": "desk-report-v1",
     "editions": [
       {
