@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T16:59:30.965Z",
+  "generatedAt": "2026-11-29T17:31:51.265Z",
   "films": [
     {
       "id": "toxic",
@@ -196,6 +196,34 @@
       "title": "Ramayana",
       "indiaNet": 1050.2,
       "worldwide": 1841.35,
+      "status": "playing"
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "indiaNet": 20.3,
+      "worldwide": 27.8,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 43.1,
+      "worldwide": 61.38,
+      "status": "playing"
+    },
+    {
+      "id": "gunmaaster-g9",
+      "title": "Gunmaaster G9",
+      "indiaNet": 18,
+      "worldwide": 18,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 2.3,
+      "worldwide": 2.3,
       "status": "playing"
     }
   ]
