@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T06:28:32.342Z",
+  "generatedAt": "2026-11-29T09:16:21.174Z",
   "films": [
     {
       "id": "toxic",
@@ -201,8 +201,8 @@
     {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
-      "indiaNet": 14.5,
-      "worldwide": 18.75,
+      "indiaNet": 14.25,
+      "worldwide": 18.55,
       "status": "playing"
     },
     {
