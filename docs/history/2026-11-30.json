@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T07:09:03.222Z",
+  "generatedAt": "2026-11-30T10:28:30.058Z",
   "films": [
     {
       "id": "toxic",
@@ -222,8 +222,8 @@
     {
       "id": "om-operation-mole",
       "title": "O.M Operation Mole",
-      "indiaNet": 82.14,
-      "worldwide": 118.65,
+      "indiaNet": 82.8,
+      "worldwide": 123.35,
       "status": "playing"
     },
     {
@@ -236,15 +236,15 @@
     {
       "id": "ene-repeat",
       "title": "ENE Repeat",
-      "indiaNet": 30.6,
-      "worldwide": 49.3,
+      "indiaNet": 30.58,
+      "worldwide": 53.95,
       "status": "playing"
     },
     {
       "id": "bhogi",
       "title": "Bhogi",
-      "indiaNet": 1.27,
-      "worldwide": 1.27,
+      "indiaNet": 1.15,
+      "worldwide": 1.15,
       "status": "playing"
     },
     {
@@ -278,8 +278,8 @@
     {
       "id": "scene",
       "title": "Scene",
-      "indiaNet": 155.14,
-      "worldwide": 267.32,
+      "indiaNet": 155.19,
+      "worldwide": 268.98,
       "status": "playing"
     },
     {
