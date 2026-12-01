@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:53:01.857Z",
+  "generatedAt": "2026-12-01T15:06:42.084Z",
   "films": [
     {
       "id": "toxic",
@@ -208,8 +208,8 @@
     {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
-      "indiaNet": 41.7,
-      "worldwide": 64.33,
+      "indiaNet": 41.76,
+      "worldwide": 64.37,
       "status": "playing"
     },
     {
@@ -236,15 +236,15 @@
     {
       "id": "bhogi",
       "title": "Bhogi",
-      "indiaNet": 0.92,
-      "worldwide": 0.92,
+      "indiaNet": 0.83,
+      "worldwide": 0.83,
       "status": "playing"
     },
     {
       "id": "ene-repeat",
       "title": "ENE Repeat",
-      "indiaNet": 30.47,
-      "worldwide": 53.95,
+      "indiaNet": 30.35,
+      "worldwide": 54.85,
       "status": "playing"
     },
     {
@@ -264,15 +264,15 @@
     {
       "id": "king-of-salangpur",
       "title": "King of Salangpur",
-      "indiaNet": 0.49,
-      "worldwide": 0.49,
+      "indiaNet": 0.45,
+      "worldwide": 0.45,
       "status": "playing"
     },
     {
       "id": "cosmic-samson",
       "title": "Cosmic Samson",
-      "indiaNet": 0.36,
-      "worldwide": 0.36,
+      "indiaNet": 0.35,
+      "worldwide": 0.35,
       "status": "playing"
     },
     {
@@ -285,22 +285,8 @@
     {
       "id": "scene",
       "title": "Scene",
-      "indiaNet": 154.84,
-      "worldwide": 268.98,
-      "status": "playing"
-    },
-    {
-      "id": "godzilla-minus-zero",
-      "title": "Godzilla Minus Zero",
-      "indiaNet": 6.33,
-      "worldwide": 7.28,
-      "status": "playing"
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "indiaNet": 0.15,
-      "worldwide": 0.15,
+      "indiaNet": 154.86,
+      "worldwide": 269.21,
       "status": "playing"
     },
     {
@@ -311,10 +297,24 @@
       "status": "playing"
     },
     {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "indiaNet": 0.13,
+      "worldwide": 0.13,
+      "status": "playing"
+    },
+    {
       "id": "hexed",
       "title": "Hexed",
       "indiaNet": 0.13,
       "worldwide": 0.13,
+      "status": "playing"
+    },
+    {
+      "id": "godzilla-minus-zero",
+      "title": "Godzilla Minus Zero",
+      "indiaNet": 6,
+      "worldwide": 7.04,
       "status": "playing"
     },
     {
