@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T05:51:34.608Z",
+  "generatedAt": "2026-12-02T12:37:49.272Z",
   "films": [
     {
       "id": "toxic",
@@ -12,8 +12,8 @@
     {
       "id": "awarapan-2",
       "title": "Awarapan 2",
-      "indiaNet": 150.63,
-      "worldwide": 213.05,
+      "indiaNet": 153.67,
+      "worldwide": 210.26,
       "status": "playing"
     },
     {
@@ -223,7 +223,7 @@
       "id": "om-operation-mole",
       "title": "O.M Operation Mole",
       "indiaNet": 83.31,
-      "worldwide": 129.8,
+      "worldwide": 130.3,
       "status": "playing"
     },
     {
