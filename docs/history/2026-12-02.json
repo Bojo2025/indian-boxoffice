@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T19:26:36.774Z",
+  "generatedAt": "2026-12-02T04:50:39.416Z",
   "films": [
     {
       "id": "toxic",
@@ -61,8 +61,8 @@
     {
       "id": "hanuman-ansh",
       "title": "Hanuman Ansh",
-      "indiaNet": 343.02,
-      "worldwide": 453.49,
+      "indiaNet": 343.03,
+      "worldwide": 453.5,
       "status": "late"
     },
     {
@@ -103,8 +103,8 @@
     {
       "id": "the-odyssey",
       "title": "The Odyssey",
-      "indiaNet": 197.05,
-      "worldwide": 234.62,
+      "indiaNet": 197.06,
+      "worldwide": 234.63,
       "status": "late"
     },
     {
@@ -159,8 +159,8 @@
     {
       "id": "drishyam-3",
       "title": "Drishyam 3: The Conclusion",
-      "indiaNet": 381.28,
-      "worldwide": 589.61,
+      "indiaNet": 381.29,
+      "worldwide": 589.62,
       "status": "playing"
     },
     {
@@ -255,6 +255,20 @@
       "status": "playing"
     },
     {
+      "id": "sadhak-bamakhyapa",
+      "title": "Sadhak Bamakhyapa",
+      "indiaNet": 0.54,
+      "worldwide": 0.54,
+      "status": "playing"
+    },
+    {
+      "id": "lakshmiputhra",
+      "title": "Lakshmiputhra",
+      "indiaNet": 0.48,
+      "worldwide": 0.48,
+      "status": "playing"
+    },
+    {
       "id": "cosmic-samson",
       "title": "Cosmic Samson",
       "indiaNet": 0.31,
@@ -269,10 +283,122 @@
       "status": "playing"
     },
     {
+      "id": "godzilla-minus-zero",
+      "title": "Godzilla Minus Zero",
+      "indiaNet": 6.36,
+      "worldwide": 7.29,
+      "status": "playing"
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "indiaNet": 0.18,
+      "worldwide": 0.18,
+      "status": "playing"
+    },
+    {
       "id": "scene",
       "title": "Scene",
       "indiaNet": 155,
       "worldwide": 269.21,
+      "status": "playing"
+    },
+    {
+      "id": "aadi-anant",
+      "title": "Aadi Anant",
+      "indiaNet": 0.12,
+      "worldwide": 0.12,
+      "status": "playing"
+    },
+    {
+      "id": "prempaatta",
+      "title": "Prempaatta",
+      "indiaNet": 0.11,
+      "worldwide": 0.11,
+      "status": "playing"
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "indiaNet": 0.1,
+      "worldwide": 0.1,
+      "status": "playing"
+    },
+    {
+      "id": "hexed",
+      "title": "Hexed",
+      "indiaNet": 0.1,
+      "worldwide": 0.1,
+      "status": "playing"
+    },
+    {
+      "id": "delivery-boy",
+      "title": "Delivery Boy",
+      "indiaNet": 0.08,
+      "worldwide": 0.08,
+      "status": "playing"
+    },
+    {
+      "id": "sanjog",
+      "title": "Sanjog",
+      "indiaNet": 0.08,
+      "worldwide": 0.08,
+      "status": "playing"
+    },
+    {
+      "id": "nanna-kutty",
+      "title": "Nanna Kutty",
+      "indiaNet": 0.06,
+      "worldwide": 0.06,
+      "status": "playing"
+    },
+    {
+      "id": "relax-aagi",
+      "title": "Relax Aagi",
+      "indiaNet": 0.06,
+      "worldwide": 0.06,
+      "status": "playing"
+    },
+    {
+      "id": "sathyavan-savithiri",
+      "title": "Sathyavan Savithiri",
+      "indiaNet": 0.04,
+      "worldwide": 0.04,
+      "status": "playing"
+    },
+    {
+      "id": "adrishyya",
+      "title": "Adrishyya",
+      "indiaNet": 0.04,
+      "worldwide": 0.04,
+      "status": "playing"
+    },
+    {
+      "id": "focker-in-law",
+      "title": "Focker-In-Law",
+      "indiaNet": 0.04,
+      "worldwide": 0.04,
+      "status": "playing"
+    },
+    {
+      "id": "wildwood",
+      "title": "Wildwood",
+      "indiaNet": 0.03,
+      "worldwide": 0.03,
+      "status": "playing"
+    },
+    {
+      "id": "shankarabharanna",
+      "title": "Shankarabharanna",
+      "indiaNet": 0.03,
+      "worldwide": 0.03,
+      "status": "playing"
+    },
+    {
+      "id": "jailer-2",
+      "title": "Jailer 2",
+      "indiaNet": 475.71,
+      "worldwide": 836.27,
       "status": "playing"
     }
   ]
