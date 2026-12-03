@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T00:36:51.268Z",
+  "generatedAt": "2026-12-03T09:17:50.592Z",
   "films": [
     {
       "id": "toxic",
@@ -223,7 +223,7 @@
       "id": "om-operation-mole",
       "title": "O.M Operation Mole",
       "indiaNet": 84.33,
-      "worldwide": 131.85,
+      "worldwide": 132.35,
       "status": "playing"
     },
     {
