@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T09:17:50.592Z",
+  "generatedAt": "2026-12-03T10:19:47.467Z",
   "films": [
     {
       "id": "toxic",
@@ -227,24 +227,24 @@
       "status": "playing"
     },
     {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 9.73,
-      "worldwide": 10.36,
+      "id": "bhogi",
+      "title": "Bhogi",
+      "indiaNet": 0.75,
+      "worldwide": 0.75,
       "status": "playing"
     },
     {
-      "id": "bhogi",
-      "title": "Bhogi",
-      "indiaNet": 0.74,
-      "worldwide": 0.74,
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 9.64,
+      "worldwide": 10.31,
       "status": "playing"
     },
     {
       "id": "ene-repeat",
       "title": "ENE Repeat",
-      "indiaNet": 31.56,
-      "worldwide": 54.85,
+      "indiaNet": 31.42,
+      "worldwide": 56.67,
       "status": "playing"
     },
     {
@@ -257,8 +257,8 @@
     {
       "id": "king-of-salangpur",
       "title": "King of Salangpur",
-      "indiaNet": 0.48,
-      "worldwide": 0.48,
+      "indiaNet": 0.5,
+      "worldwide": 0.5,
       "status": "playing"
     },
     {
@@ -299,8 +299,8 @@
     {
       "id": "scene",
       "title": "Scene",
-      "indiaNet": 155.13,
-      "worldwide": 269.21,
+      "indiaNet": 155.12,
+      "worldwide": 269.58,
       "status": "playing"
     },
     {
