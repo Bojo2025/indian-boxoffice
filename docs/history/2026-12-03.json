@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T16:48:15.711Z",
+  "generatedAt": "2026-12-03T17:11:48.784Z",
   "films": [
     {
       "id": "toxic",
@@ -194,211 +194,22 @@
     {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1055,
-      "worldwide": 1874.2,
+      "indiaNet": 1058.85,
+      "worldwide": 1881.45,
       "status": "playing"
     },
     {
-      "id": "gunmaaster-g9",
-      "title": "Gunmaaster G9",
-      "indiaNet": 21,
-      "worldwide": 24.1,
-      "status": "playing"
-    },
-    {
-      "id": "aakasamlo-oka-tara",
-      "title": "Aakasamlo Oka Tara",
-      "indiaNet": 45.08,
-      "worldwide": 69.82,
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 6.1,
+      "worldwide": 6.1,
       "status": "playing"
     },
     {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
-      "indiaNet": 21.05,
-      "worldwide": 35.63,
-      "status": "playing"
-    },
-    {
-      "id": "om-operation-mole",
-      "title": "O.M Operation Mole",
-      "indiaNet": 84.33,
-      "worldwide": 132.35,
-      "status": "playing"
-    },
-    {
-      "id": "bhogi",
-      "title": "Bhogi",
-      "indiaNet": 0.75,
-      "worldwide": 0.75,
-      "status": "playing"
-    },
-    {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 9.64,
-      "worldwide": 10.31,
-      "status": "playing"
-    },
-    {
-      "id": "ene-repeat",
-      "title": "ENE Repeat",
-      "indiaNet": 31.42,
-      "worldwide": 56.67,
-      "status": "playing"
-    },
-    {
-      "id": "sadhak-bamakhyapa",
-      "title": "Sadhak Bamakhyapa",
-      "indiaNet": 0.52,
-      "worldwide": 0.52,
-      "status": "playing"
-    },
-    {
-      "id": "king-of-salangpur",
-      "title": "King of Salangpur",
-      "indiaNet": 0.5,
-      "worldwide": 0.5,
-      "status": "playing"
-    },
-    {
-      "id": "lakshmiputhra",
-      "title": "Lakshmiputhra",
-      "indiaNet": 0.39,
-      "worldwide": 0.39,
-      "status": "playing"
-    },
-    {
-      "id": "appakutty",
-      "title": "Appakutty",
-      "indiaNet": 0.26,
-      "worldwide": 0.26,
-      "status": "playing"
-    },
-    {
-      "id": "cosmic-samson",
-      "title": "Cosmic Samson",
-      "indiaNet": 0.23,
-      "worldwide": 0.23,
-      "status": "playing"
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "indiaNet": 0.17,
-      "worldwide": 0.17,
-      "status": "playing"
-    },
-    {
-      "id": "godzilla-minus-zero",
-      "title": "Godzilla Minus Zero",
-      "indiaNet": 6.44,
-      "worldwide": 7.46,
-      "status": "playing"
-    },
-    {
-      "id": "scene",
-      "title": "Scene",
-      "indiaNet": 155.12,
-      "worldwide": 269.58,
-      "status": "playing"
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 0.11,
-      "worldwide": 0.11,
-      "status": "playing"
-    },
-    {
-      "id": "hexed",
-      "title": "Hexed",
-      "indiaNet": 0.11,
-      "worldwide": 0.11,
-      "status": "playing"
-    },
-    {
-      "id": "aadi-anant",
-      "title": "Aadi Anant",
-      "indiaNet": 0.1,
-      "worldwide": 0.1,
-      "status": "playing"
-    },
-    {
-      "id": "prempaatta",
-      "title": "Prempaatta",
-      "indiaNet": 0.08,
-      "worldwide": 0.08,
-      "status": "playing"
-    },
-    {
-      "id": "delivery-boy",
-      "title": "Delivery Boy",
-      "indiaNet": 0.07,
-      "worldwide": 0.07,
-      "status": "playing"
-    },
-    {
-      "id": "sanjog",
-      "title": "Sanjog",
-      "indiaNet": 0.07,
-      "worldwide": 0.07,
-      "status": "playing"
-    },
-    {
-      "id": "nanna-kutty",
-      "title": "Nanna Kutty",
-      "indiaNet": 0.06,
-      "worldwide": 0.06,
-      "status": "playing"
-    },
-    {
-      "id": "adrishyya",
-      "title": "Adrishyya",
-      "indiaNet": 0.04,
-      "worldwide": 0.04,
-      "status": "playing"
-    },
-    {
-      "id": "focker-in-law",
-      "title": "Focker-In-Law",
-      "indiaNet": 0.04,
-      "worldwide": 0.04,
-      "status": "playing"
-    },
-    {
-      "id": "wildwood",
-      "title": "Wildwood",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
-      "status": "playing"
-    },
-    {
-      "id": "sathyavan-savithiri",
-      "title": "Sathyavan Savithiri",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
-      "status": "playing"
-    },
-    {
-      "id": "pyre",
-      "title": "Pyre",
-      "indiaNet": 0.02,
-      "worldwide": 0.02,
-      "status": "playing"
-    },
-    {
-      "id": "brindavihari",
-      "title": "Brindavihari",
-      "indiaNet": 0.02,
-      "worldwide": 0.02,
-      "status": "playing"
-    },
-    {
-      "id": "i-play-rocky",
-      "title": "I Play Rocky",
-      "indiaNet": 0.02,
-      "worldwide": 0.02,
+      "indiaNet": 22.25,
+      "worldwide": 37.43,
       "status": "playing"
     }
   ]
