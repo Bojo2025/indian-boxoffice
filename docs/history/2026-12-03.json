@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T17:11:48.784Z",
+  "generatedAt": "2026-12-03T17:22:55.970Z",
   "films": [
     {
       "id": "toxic",
@@ -206,10 +206,31 @@
       "status": "playing"
     },
     {
+      "id": "gunmaaster-g9",
+      "title": "Gunmaaster G9",
+      "indiaNet": 22.25,
+      "worldwide": 25.95,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 46.18,
+      "worldwide": 71.42,
+      "status": "playing"
+    },
+    {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
       "indiaNet": 22.25,
       "worldwide": 37.43,
+      "status": "playing"
+    },
+    {
+      "id": "om-operation-mole",
+      "title": "O.M Operation Mole",
+      "indiaNet": 85.11,
+      "worldwide": 133.75,
       "status": "playing"
     }
   ]
