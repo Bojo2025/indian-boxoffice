@@ -26,6 +26,14 @@ const SITE = "https://indian-boxoffice.com";
 const ASSET_VER = "20261118a";
 const ADSENSE_CLIENT = "ca-pub-3635078997966836";
 const ADSENSE_SCRIPT = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
+const GTM_ID = "GTM-MMJ3SZ7X";
+const GTM_HEAD = `<script async src="https://www.googletagmanager.com/gtm.js?id=${GTM_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>`;
+const GTM_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
 const DESK_EMAIL = "desk@indian-boxoffice.com";
 const PUBLISHER_NAME = "Kevin Boyjonauth";
 const GITHUB_REPO = "https://github.com/Bojo2025/indian-boxoffice";
@@ -353,10 +361,12 @@ function shell(opts: {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=${ASSET_VER}" />
+  ${GTM_HEAD}
   ${ADSENSE_SCRIPT}
   ${allLd.map((ld) => `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`).join("\n  ")}
 </head>
 <body>
+  ${GTM_BODY}
   <header class="mast">
     <a class="brand" href="/">
       <span class="mark">IBO</span>
@@ -1468,7 +1478,7 @@ function renderPrivacyPolicyPage(): string {
   const body = `
     <p class="kicker">Privacy</p>
     <h1>Privacy policy</h1>
-    <p class="page-sub">How Indian Box Office (indian-boxoffice.com) handles information when you visit this website. Last updated: 21 October 2026.</p>
+    <p class="page-sub">How Indian Box Office (indian-boxoffice.com) handles information when you visit this website. Last updated: 3 December 2026.</p>
 
     <section class="seo-prose">
       <h2>Who we are</h2>
@@ -1476,6 +1486,9 @@ function renderPrivacyPolicyPage(): string {
 
       <h2>Information we collect</h2>
       <p>We do not require you to create an account, sign in, or submit personal information to read this website, and we do not operate a comment system or contact form on this site. Like most websites, our hosting provider may automatically record standard technical information in server logs, such as your IP address, browser type, device information, referring page, and the pages you visit. We use this information in aggregate to operate, secure, and improve the website.</p>
+
+      <h2>Analytics</h2>
+      <p>We use Google Analytics, loaded through Google Tag Manager, to understand how the site is used: which pages are opened, how long a visit lasts, and general device and location information. Google Analytics uses cookies and similar technologies for this measurement. It does not require an account on this site. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics Opt-out Browser Add-on</a>, and you can block or delete cookies in your browser.</p>
 
       <h2>Cookies and advertising</h2>
       <p>We use Google AdSense to display advertising on this website. Google and its partners may use cookies and similar technologies (including web beacons and IP addresses) to serve ads based on your prior visits to this website and/or other sites on the Internet, and to measure ad performance and prevent fraud.</p>
@@ -1888,6 +1901,11 @@ function prerenderHomepage(pack: Pack) {
       '<link rel="canonical"',
       `<link rel="alternate" type="application/rss+xml" title="Indian Box Office Feed" href="${SITE}/feed.xml" />\n  <link rel="canonical"`,
     );
+  }
+
+  if (!html.includes("googletagmanager.com/gtm.js")) {
+    html = html.replace("</head>", `  ${GTM_HEAD}\n</head>`);
+    html = html.replace("<body>", `<body>\n  ${GTM_BODY}`);
   }
 
   if (!html.includes("adsbygoogle.js")) {
