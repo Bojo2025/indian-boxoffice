@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T23:17:33.653Z",
+  "generatedAt": "2026-12-03T00:36:51.268Z",
   "deskDate": "2026-12-03",
-  "comparedTo": "2026-12-02",
+  "comparedTo": "2026-12-03 prior",
   "mode": "server-consensus",
   "spine": [
     "sacnilk",
@@ -12,10 +12,10 @@
   "health": {
     "hardFail": false,
     "alerts": [
-      "koimoi failed: HTTP 403 (streak 314)",
-      "koimoi has failed 314 consecutive publishes",
-      "boi failed: HTTP 403 (streak 175)",
-      "boi has failed 175 consecutive publishes"
+      "koimoi failed: HTTP 403 (streak 315)",
+      "koimoi has failed 315 consecutive publishes",
+      "boi failed: HTTP 403 (streak 176)",
+      "boi has failed 176 consecutive publishes"
     ],
     "spine": {
       "sacnilk": {
@@ -25,7 +25,7 @@
       },
       "koimoi": {
         "ok": false,
-        "streakFail": 314,
+        "streakFail": 315,
         "detail": "HTTP 403"
       },
       "hungama": {
@@ -35,7 +35,7 @@
       },
       "boi": {
         "ok": false,
-        "streakFail": 175,
+        "streakFail": 176,
         "detail": "HTTP 403"
       }
     }
@@ -1707,8 +1707,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-08-21",
@@ -3583,8 +3583,8 @@
         "sacnilk",
         "hungama"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-08-07",
@@ -7880,8 +7880,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-07-17",
@@ -13062,8 +13062,8 @@
         "sacnilk",
         "hungama"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-10-02",
@@ -14468,8 +14468,8 @@
       "lastDayNet": 0.01,
       "trackedThroughDay": 168,
       "liveSources": [
-        "sacnilk",
-        "hungama"
+        "hungama",
+        "sacnilk"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -15238,8 +15238,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 3.35,
-      "deltaWw": 8.45,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-06",
@@ -15604,8 +15604,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 1.15,
-      "deltaWw": 2.15,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-28",
@@ -15706,8 +15706,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 1.45,
-      "deltaWw": 2.45,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -15892,8 +15892,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.9,
-      "deltaWw": 2.15,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-28",
@@ -15994,8 +15994,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 1.02,
-      "deltaWw": 1.55,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -16180,8 +16180,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.57,
-      "deltaWw": 0.9,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -16294,8 +16294,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.03,
-      "deltaWw": -0.03,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16336,7 +16336,7 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.53,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
@@ -16534,8 +16534,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.02,
-      "deltaWw": -0.02,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16576,8 +16576,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.24,
-      "deltaWw": -0.24,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16618,8 +16618,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.09,
-      "deltaWw": -0.09,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16702,8 +16702,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.08,
-      "deltaWw": -0.08,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16744,8 +16744,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.01,
-      "deltaWw": -0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -16786,8 +16786,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.08,
-      "deltaWw": 0.17,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -16972,7 +16972,7 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.13,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
@@ -17326,8 +17326,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17368,8 +17368,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.01,
-      "deltaWw": 0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17410,8 +17410,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.02,
-      "deltaWw": -0.02,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17452,8 +17452,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.03,
-      "deltaWw": -0.03,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17494,8 +17494,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.01,
-      "deltaWw": -0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17536,8 +17536,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.01,
-      "deltaWw": -0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17746,8 +17746,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.01,
-      "deltaWw": -0.01,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17788,8 +17788,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": null,
-      "deltaWw": null,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17830,8 +17830,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": null,
-      "deltaWw": null,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17872,8 +17872,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": null,
-      "deltaWw": null,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-03",
@@ -17890,57 +17890,7 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "ramayana",
-      "title": "Ramayana",
-      "text": "Ramayana: WW +₹8.45 Cr, India net +₹3.35 Cr since 2026-12-02",
-      "deltaNet": 3.35,
-      "deltaWw": 8.45
-    },
-    {
-      "id": "aakasamlo-oka-tara",
-      "title": "Aakasamlo Oka Tara",
-      "text": "Aakasamlo Oka Tara: WW +₹2.45 Cr, India net +₹1.45 Cr since 2026-12-02",
-      "deltaNet": 1.45,
-      "deltaWw": 2.45
-    },
-    {
-      "id": "gunmaaster-g9",
-      "title": "Gunmaaster G9",
-      "text": "Gunmaaster G9: WW +₹2.15 Cr, India net +₹1.15 Cr since 2026-12-02",
-      "deltaNet": 1.15,
-      "deltaWw": 2.15
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "title": "Yeh Prem Mol Liya",
-      "text": "Yeh Prem Mol Liya: WW +₹2.15 Cr, India net +₹0.9 Cr since 2026-12-02",
-      "deltaNet": 0.9,
-      "deltaWw": 2.15
-    },
-    {
-      "id": "om-operation-mole",
-      "title": "O.M Operation Mole",
-      "text": "O.M Operation Mole: WW +₹1.55 Cr, India net +₹1.02 Cr since 2026-12-02",
-      "deltaNet": 1.02,
-      "deltaWw": 1.55
-    },
-    {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "text": "Hail Mary: WW +₹0.9 Cr, India net +₹0.57 Cr since 2026-12-02",
-      "deltaNet": 0.57,
-      "deltaWw": 0.9
-    },
-    {
-      "id": "ene-repeat",
-      "title": "ENE Repeat",
-      "text": "ENE Repeat: India net +₹0.53 Cr since 2026-12-02",
-      "deltaNet": 0.53,
-      "deltaWw": 0
-    }
-  ],
+  "changes": [],
   "logs": [
     {
       "sourceId": "sacnilk",
@@ -17988,112 +17938,112 @@
       "sourceId": "sacnilk",
       "title": "Ramayana: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:30.721Z",
+      "publishedAt": "2026-12-03T00:35:49.690Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹5.05 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Yeh Prem Mol Liya: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:30.973Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.4 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Hanuman Ansh: Sacnilk 113 days, India net ₹343.04 Cr",
-      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:31.016Z",
-      "summary": "Live day-wise pull. Last day 118. WW ₹453.51 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
-      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:31.198Z",
-      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Drishyam 3: The Conclusion: Sacnilk 62 days, India net ₹381.3 Cr",
-      "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:31.242Z",
-      "summary": "Live day-wise pull. Last day 62. WW ₹589.63 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Aakasamlo Oka Tara: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/aakasamlo_oka_tara_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:31.279Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.7 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Gunmaaster G9: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/gunmaaster_g9_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:31.511Z",
+      "publishedAt": "2026-12-03T00:35:49.910Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹1.75 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
-      "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:31.563Z",
-      "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
+      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
+      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-03T00:35:49.927Z",
+      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Yeh Prem Mol Liya: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-03T00:35:50.175Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.4 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Hail Mary: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/hail_mary_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-03T00:35:50.208Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.78 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Aakasamlo Oka Tara: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/aakasamlo_oka_tara_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-03T00:35:50.231Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.7 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Drishyam 3: The Conclusion: Sacnilk 62 days, India net ₹381.3 Cr",
+      "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-03T00:35:50.281Z",
+      "summary": "Live day-wise pull. Last day 62. WW ₹589.63 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Hanuman Ansh: Sacnilk 113 days, India net ₹343.04 Cr",
+      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-03T00:35:50.299Z",
+      "summary": "Live day-wise pull. Last day 118. WW ₹453.51 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "O.M Operation Mole: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/om_chapter_1_udhiram_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:31.595Z",
+      "publishedAt": "2026-12-03T00:35:50.502Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹1.22 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
       "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:31.915Z",
+      "publishedAt": "2026-12-03T00:35:50.528Z",
       "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Hail Mary: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/hail_mary_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:31.996Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.78 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
-      "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:32.247Z",
-      "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
+      "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
+      "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-03T00:35:50.610Z",
+      "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "ENE Repeat: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/ene_repeat_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-02T23:16:32.768Z",
+      "publishedAt": "2026-12-03T00:35:50.733Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹0.61 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
+      "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-03T00:35:51.300Z",
+      "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Irumudi: Sacnilk 70 days, India net ₹194.55 Cr",
       "url": "https://www.sacnilk.com/news/irumudi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:32.868Z",
+      "publishedAt": "2026-12-03T00:35:51.435Z",
       "summary": "Live day-wise pull. Last day 104. WW ₹246.88 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Border 2: Sacnilk 56 days, India net ₹329.43 Cr",
       "url": "https://www.sacnilk.com/news/border_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:33.162Z",
+      "publishedAt": "2026-12-03T00:35:52.060Z",
       "summary": "Live day-wise pull. Last day 58. WW ₹450.19 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Hi: Sacnilk 28 days, India net ₹12.83 Cr",
       "url": "https://www.sacnilk.com/news/hi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-02T23:16:33.834Z",
+      "publishedAt": "2026-12-03T00:35:52.248Z",
       "summary": "Live day-wise pull. Last day 31. WW ₹14.93 Cr."
     }
   ],
@@ -18105,7 +18055,7 @@
     "lede": "7:00 IST: Ramayana Day 27: ₹6.75 Cr India nett",
     "body": "## 7:00 IST — Last day\n\nThrough Day 28 the desk has Ramayana at ₹1,055.0 Cr India nett, ₹1,253.7 Cr India gross, ₹620.5 Cr overseas and ₹1,874.2 Cr worldwide. Adding the day-wise nett rows gives ₹1,049.95 Cr, which is a different series from that lifetime nett, so the two are not combined. Behind it on the daily chart, Gunmaaster G9 at ₹1.75 Cr and Aakasamlo Oka Tara at ₹1.70 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Business Today is citing about ₹1,900.0 Cr, Hindustan Times is citing about ₹1,038.0 Cr, ETV Bharat is citing about ₹200.0 Cr. The desk keeps ₹1,055.0 Cr India nett and ₹1,874.2 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
     "citations": [],
-    "boardGeneratedAt": "2026-12-02T23:17:33.653Z",
+    "boardGeneratedAt": "2026-12-03T00:36:51.268Z",
     "model": "desk-report-v1",
     "editions": [
       {
