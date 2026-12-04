@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T09:35:03.454Z",
+  "generatedAt": "2026-12-04T16:12:23.501Z",
   "films": [
     {
       "id": "toxic",
@@ -201,8 +201,8 @@
     {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 6.1,
-      "worldwide": 6.1,
+      "indiaNet": 6,
+      "worldwide": 6,
       "status": "playing"
     },
     {
@@ -236,8 +236,15 @@
     {
       "id": "bhogi",
       "title": "Bhogi",
-      "indiaNet": 0.71,
-      "worldwide": 0.71,
+      "indiaNet": 0.73,
+      "worldwide": 0.73,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 10.01,
+      "worldwide": 10.96,
       "status": "playing"
     },
     {
@@ -248,24 +255,10 @@
       "status": "playing"
     },
     {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 9.97,
-      "worldwide": 10.92,
-      "status": "playing"
-    },
-    {
       "id": "ene-repeat",
       "title": "ENE Repeat",
-      "indiaNet": 31.85,
-      "worldwide": 56.67,
-      "status": "playing"
-    },
-    {
-      "id": "king-of-salangpur",
-      "title": "King of Salangpur",
-      "indiaNet": 0.41,
-      "worldwide": 0.41,
+      "indiaNet": 31.91,
+      "worldwide": 57.36,
       "status": "playing"
     },
     {
@@ -273,6 +266,13 @@
       "title": "Lakshmiputhra",
       "indiaNet": 0.41,
       "worldwide": 0.41,
+      "status": "playing"
+    },
+    {
+      "id": "king-of-salangpur",
+      "title": "King of Salangpur",
+      "indiaNet": 0.38,
+      "worldwide": 0.38,
       "status": "playing"
     },
     {
