@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:40:23.621Z",
+  "generatedAt": "2026-12-05T16:31:00.469Z",
   "films": [
     {
       "id": "toxic",
@@ -230,7 +230,7 @@
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
       "indiaNet": 9.1,
-      "worldwide": 9.1,
+      "worldwide": 16,
       "status": "playing"
     },
     {
@@ -241,10 +241,17 @@
       "status": "playing"
     },
     {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 1.8,
+      "worldwide": 1.8,
+      "status": "playing"
+    },
+    {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
-      "indiaNet": 45.92,
-      "worldwide": 71.42,
+      "indiaNet": 46.34,
+      "worldwide": 72.57,
       "status": "playing"
     },
     {
@@ -390,13 +397,6 @@
     {
       "id": "seethannapetagate",
       "title": "Seethannapetagate",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
-      "status": "playing"
-    },
-    {
-      "id": "above-the-below",
-      "title": "Above the Below",
       "indiaNet": 0.03,
       "worldwide": 0.03,
       "status": "playing"
