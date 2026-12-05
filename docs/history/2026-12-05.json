@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T16:31:00.469Z",
+  "generatedAt": "2026-12-05T17:16:10.313Z",
   "films": [
     {
       "id": "toxic",
@@ -192,10 +192,17 @@
       "status": "closed"
     },
     {
+      "id": "eetha",
+      "title": "Eetha",
+      "indiaNet": 9.5,
+      "worldwide": 9.5,
+      "status": "playing"
+    },
+    {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "indiaNet": 17.7,
-      "worldwide": 17.7,
+      "indiaNet": 26.55,
+      "worldwide": 30.3,
       "status": "playing"
     },
     {
@@ -206,199 +213,24 @@
       "status": "playing"
     },
     {
-      "id": "eetha",
-      "title": "Eetha",
-      "indiaNet": 6.15,
-      "worldwide": 6.15,
-      "status": "playing"
-    },
-    {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1060.65,
-      "worldwide": 1887.15,
-      "status": "playing"
-    },
-    {
-      "id": "alias-rukmini",
-      "title": "Alias Rukmini",
-      "indiaNet": 6.2,
-      "worldwide": 6.3,
+      "indiaNet": 1070.05,
+      "worldwide": 1898.15,
       "status": "playing"
     },
     {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 9.1,
-      "worldwide": 16,
+      "indiaNet": 14.65,
+      "worldwide": 26,
       "status": "playing"
     },
     {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 1.9,
-      "worldwide": 1.9,
-      "status": "playing"
-    },
-    {
-      "id": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "indiaNet": 1.8,
-      "worldwide": 1.8,
-      "status": "playing"
-    },
-    {
-      "id": "aakasamlo-oka-tara",
-      "title": "Aakasamlo Oka Tara",
-      "indiaNet": 46.34,
-      "worldwide": 72.57,
-      "status": "playing"
-    },
-    {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 10.6,
-      "worldwide": 11.62,
-      "status": "playing"
-    },
-    {
-      "id": "sadhak-bamakhyapa",
-      "title": "Sadhak Bamakhyapa",
-      "indiaNet": 0.43,
-      "worldwide": 0.43,
-      "status": "playing"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "title": "Yeh Prem Mol Liya",
-      "indiaNet": 21.65,
-      "worldwide": 37.43,
-      "status": "playing"
-    },
-    {
-      "id": "king-of-salangpur",
-      "title": "King of Salangpur",
-      "indiaNet": 0.26,
-      "worldwide": 0.26,
-      "status": "playing"
-    },
-    {
-      "id": "om-operation-mole",
-      "title": "O.M Operation Mole",
-      "indiaNet": 84.59,
-      "worldwide": 134.02,
-      "status": "playing"
-    },
-    {
-      "id": "gunmaaster-g9",
-      "title": "Gunmaaster G9",
-      "indiaNet": 21.23,
-      "worldwide": 25.95,
-      "status": "playing"
-    },
-    {
-      "id": "lakshmiputhra",
-      "title": "Lakshmiputhra",
-      "indiaNet": 0.17,
-      "worldwide": 0.17,
-      "status": "playing"
-    },
-    {
-      "id": "many-many-happy-returns",
-      "title": "Many Many Happy Returns",
-      "indiaNet": 0.14,
-      "worldwide": 0.14,
-      "status": "playing"
-    },
-    {
-      "id": "mr-jack",
-      "title": "Mr. Jack",
-      "indiaNet": 0.12,
-      "worldwide": 0.12,
-      "status": "playing"
-    },
-    {
-      "id": "ene-repeat",
-      "title": "ENE Repeat",
-      "indiaNet": 31.61,
-      "worldwide": 57.48,
-      "status": "playing"
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "indiaNet": 0.11,
-      "worldwide": 0.11,
-      "status": "playing"
-    },
-    {
-      "id": "marriage-party",
-      "title": "Marriage Party",
-      "indiaNet": 0.11,
-      "worldwide": 0.11,
-      "status": "playing"
-    },
-    {
-      "id": "cosmic-samson",
-      "title": "Cosmic Samson",
-      "indiaNet": 0.07,
-      "worldwide": 0.07,
-      "status": "playing"
-    },
-    {
-      "id": "violent-night-2",
-      "title": "Violent Night 2",
-      "indiaNet": 0.07,
-      "worldwide": 0.07,
-      "status": "playing"
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 0.06,
-      "worldwide": 0.06,
-      "status": "playing"
-    },
-    {
-      "id": "scene",
-      "title": "Scene",
-      "indiaNet": 155.23,
-      "worldwide": 269.82,
-      "status": "playing"
-    },
-    {
-      "id": "godzilla-minus-zero",
-      "title": "Godzilla Minus Zero",
-      "indiaNet": 6.51,
-      "worldwide": 7.66,
-      "status": "playing"
-    },
-    {
-      "id": "devi-mahathme",
-      "title": "Devi Mahathme",
-      "indiaNet": 0.04,
-      "worldwide": 0.04,
-      "status": "playing"
-    },
-    {
-      "id": "aadi-anant",
-      "title": "Aadi Anant",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
-      "status": "playing"
-    },
-    {
-      "id": "kabaddi-5",
-      "title": "Kabaddi 5",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
-      "status": "playing"
-    },
-    {
-      "id": "seethannapetagate",
-      "title": "Seethannapetagate",
-      "indiaNet": 0.03,
-      "worldwide": 0.03,
+      "id": "alias-rukmini",
+      "title": "Alias Rukmini",
+      "indiaNet": 7.8,
+      "worldwide": 9.1,
       "status": "playing"
     }
   ]
