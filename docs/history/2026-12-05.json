@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:50:57.199Z",
+  "generatedAt": "2026-12-05T09:42:31.829Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "indiaNet": 17.3,
-      "worldwide": 18.05,
+      "indiaNet": 17.7,
+      "worldwide": 17.7,
       "status": "playing"
     },
     {
