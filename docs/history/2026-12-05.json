@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T10:49:21.829Z",
+  "generatedAt": "2026-12-05T11:40:23.621Z",
   "films": [
     {
       "id": "toxic",
@@ -229,8 +229,8 @@
     {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 8.9,
-      "worldwide": 8.9,
+      "indiaNet": 9.1,
+      "worldwide": 9.1,
       "status": "playing"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:49:21.829Z",
+  "generatedAt": "2026-12-05T11:40:23.621Z",
   "deskDate": "2026-12-05",
   "comparedTo": "2026-12-05 prior",
   "mode": "server-consensus",
@@ -12,10 +12,10 @@
   "health": {
     "hardFail": false,
     "alerts": [
-      "koimoi failed: HTTP 403 (streak 331)",
-      "koimoi has failed 331 consecutive publishes",
-      "boi failed: HTTP 403 (streak 192)",
-      "boi has failed 192 consecutive publishes"
+      "koimoi failed: HTTP 403 (streak 332)",
+      "koimoi has failed 332 consecutive publishes",
+      "boi failed: HTTP 403 (streak 193)",
+      "boi has failed 193 consecutive publishes"
     ],
     "spine": {
       "sacnilk": {
@@ -25,7 +25,7 @@
       },
       "koimoi": {
         "ok": false,
-        "streakFail": 331,
+        "streakFail": 332,
         "detail": "HTTP 403"
       },
       "hungama": {
@@ -35,7 +35,7 @@
       },
       "boi": {
         "ok": false,
-        "streakFail": 192,
+        "streakFail": 193,
         "detail": "HTTP 403"
       }
     }
@@ -14528,8 +14528,8 @@
       "lastDayNet": 0.01,
       "trackedThroughDay": 170,
       "liveSources": [
-        "hungama",
-        "sacnilk"
+        "sacnilk",
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -15847,17 +15847,17 @@
       "verdict": "Pending",
       "posterKey": "mayan-beyond-the-shadows",
       "poster": "./posters/hero-cinema.jpg",
-      "indiaNet": 8.9,
-      "indiaGross": 6.95,
+      "indiaNet": 9.1,
+      "indiaGross": 7.05,
       "overseas": 0,
-      "worldwide": 8.9,
-      "lastDayNet": 2.95,
+      "worldwide": 9.1,
+      "lastDayNet": 3.05,
       "trackedThroughDay": 2,
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0,
-      "deltaWw": 0,
+      "deltaNet": 0.2,
+      "deltaWw": 0.2,
       "dayWise": [
         {
           "reportDate": "2026-12-04",
@@ -15874,11 +15874,11 @@
         {
           "reportDate": "2026-12-05",
           "dayNumber": 2,
-          "indiaNet": 2.95,
-          "indiaGross": 3.45,
+          "indiaNet": 3.05,
+          "indiaGross": 3.55,
           "overseas": 0,
           "worldwide": 0,
-          "netChangePct": -1.67,
+          "netChangePct": 1.67,
           "disagreementPct": 0,
           "screens": 1011,
           "occupancy": 60
@@ -18224,115 +18224,115 @@
   "headlines": [
     {
       "sourceId": "sacnilk",
-      "title": "Hanuman Ansh: Sacnilk 114 days, India net ₹343.05 Cr",
-      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:13.180Z",
-      "summary": "Live day-wise pull. Last day 119. WW ₹453.52 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
       "title": "Ramayana: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:13.218Z",
+      "publishedAt": "2026-12-05T11:39:13.498Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹3.2 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Vrushakarma: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/vrushakarma_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:13.481Z",
+      "publishedAt": "2026-12-05T11:39:13.715Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹8.85 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
-      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:13.515Z",
-      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Alias Rukmini: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/alias_rukmini_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:13.523Z",
+      "publishedAt": "2026-12-05T11:39:13.760Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹3.1 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
+      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-05T11:39:13.991Z",
+      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Hanuman Ansh: Sacnilk 114 days, India net ₹343.05 Cr",
+      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-05T11:39:14.013Z",
+      "summary": "Live day-wise pull. Last day 119. WW ₹453.52 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Drishyam 3: The Conclusion: Sacnilk 64 days, India net ₹381.32 Cr",
       "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:13.538Z",
+      "publishedAt": "2026-12-05T11:39:14.045Z",
       "summary": "Live day-wise pull. Last day 64. WW ₹589.65 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Mayan - Beyond The Shadows: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/mayan__beyond_the_shadows_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:13.783Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹2.95 Cr."
+      "publishedAt": "2026-12-05T11:39:14.233Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹3.05 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Aakasamlo Oka Tara: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/aakasamlo_oka_tara_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-05T11:39:14.701Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.57 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Hail Mary: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/hail_mary_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-05T11:39:14.760Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.57 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
       "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:13.790Z",
+      "publishedAt": "2026-12-05T11:39:14.776Z",
       "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
       "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:13.885Z",
+      "publishedAt": "2026-12-05T11:39:14.909Z",
       "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
       "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:14.094Z",
+      "publishedAt": "2026-12-05T11:39:25.302Z",
       "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Aakasamlo Oka Tara: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/aakasamlo_oka_tara_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:14.154Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.57 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Irumudi: Sacnilk 70 days, India net ₹194.55 Cr",
       "url": "https://www.sacnilk.com/news/irumudi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:14.507Z",
+      "publishedAt": "2026-12-05T11:39:25.413Z",
       "summary": "Live day-wise pull. Last day 104. WW ₹246.88 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Border 2: Sacnilk 56 days, India net ₹329.43 Cr",
-      "url": "https://www.sacnilk.com/news/border_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-05T10:48:14.682Z",
-      "summary": "Live day-wise pull. Last day 58. WW ₹450.19 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Hail Mary: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/hail_mary_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-05T10:48:14.736Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.57 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Maatrubhumi: Sacnilk discovered",
       "url": "https://www.sacnilk.com/movie/Battle_of_Galwan_2026",
-      "publishedAt": "2026-12-05T10:48:24.279Z",
+      "publishedAt": "2026-12-05T11:39:25.453Z",
       "summary": "Auto-discovered Indian title. Current board India net ₹6.75 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Eetha: Sacnilk discovered",
       "url": "https://www.sacnilk.com/movie/Eetha_2026",
-      "publishedAt": "2026-12-05T10:48:24.283Z",
+      "publishedAt": "2026-12-05T11:39:25.483Z",
       "summary": "Auto-discovered Indian title. Current board India net ₹6.15 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Yeh Prem Mol Liya: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/yeh_prem_mol_liya_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-05T11:39:25.713Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.35 Cr."
     }
   ],
   "morningBrief": {
