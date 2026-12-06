@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:35:28.034Z",
+  "generatedAt": "2026-12-06T16:31:33.453Z",
   "films": [
     {
       "id": "toxic",
@@ -236,15 +236,15 @@
     {
       "id": "train",
       "title": "Train",
-      "indiaNet": 2.11,
-      "worldwide": 2.11,
+      "indiaNet": 2.2,
+      "worldwide": 2.2,
       "status": "playing"
     },
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 4.38,
-      "worldwide": 4.38,
+      "indiaNet": 4.3,
+      "worldwide": 4.3,
       "status": "playing"
     },
     {
