@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:11:44.382Z",
+  "generatedAt": "2026-12-06T09:23:15.297Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 9.5,
-      "worldwide": 9.5,
+      "indiaNet": 9.75,
+      "worldwide": 9.75,
       "status": "playing"
     },
     {
@@ -208,15 +208,15 @@
     {
       "id": "maatrubhumi",
       "title": "Maatrubhumi",
-      "indiaNet": 6.75,
-      "worldwide": 6.75,
+      "indiaNet": 7,
+      "worldwide": 7,
       "status": "playing"
     },
     {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1070.05,
-      "worldwide": 1898.15,
+      "indiaNet": 1070.35,
+      "worldwide": 1898.3,
       "status": "playing"
     },
     {
