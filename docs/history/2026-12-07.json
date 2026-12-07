@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:22:25.186Z",
+  "generatedAt": "2026-12-07T10:26:29.775Z",
   "films": [
     {
       "id": "toxic",
@@ -234,6 +234,13 @@
       "status": "playing"
     },
     {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 2.15,
+      "worldwide": 2.15,
+      "status": "playing"
+    },
+    {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
       "indiaNet": 6.88,
@@ -241,17 +248,10 @@
       "status": "playing"
     },
     {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 2.13,
-      "worldwide": 2.13,
-      "status": "playing"
-    },
-    {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
-      "indiaNet": 48.72,
-      "worldwide": 72.57,
+      "indiaNet": 50.78,
+      "worldwide": 76.97,
       "status": "playing"
     },
     {
@@ -278,8 +278,8 @@
     {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
-      "indiaNet": 23.88,
-      "worldwide": 39.19,
+      "indiaNet": 23.8,
+      "worldwide": 40.52,
       "status": "playing"
     },
     {
@@ -292,8 +292,8 @@
     {
       "id": "om-operation-mole",
       "title": "O.M Operation Mole",
-      "indiaNet": 85.72,
-      "worldwide": 135.01,
+      "indiaNet": 85.38,
+      "worldwide": 134.79,
       "status": "playing"
     },
     {
