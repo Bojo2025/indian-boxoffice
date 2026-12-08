@@ -859,6 +859,62 @@ function parseBoiArticle(html: string, title: string, url: string): { headline: 
   };
 }
 
+/** Fill real metadata for an auto-discovered film from its Sacnilk /movie/ page. */
+function applySacnilkMovieMeta(html: string, movie: Movie): void {
+  const text = stripTags(html);
+  const lang = text.match(/Languages?:\s*([A-Za-z]+)/)?.[1];
+  if (lang && !/^indian$/i.test(lang)) movie.language = lang;
+  const rel = text.match(/Theatrical Release:\s*(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
+  if (rel) {
+    const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+    const m = months.indexOf(rel[2].toLowerCase());
+    if (m >= 0) movie.releaseDate = `${rel[3]}-${String(m + 1).padStart(2, "0")}-${rel[1].padStart(2, "0")}`;
+  }
+  const director = text.match(/Director:\s*(.+?)\s*(?:🏢|Production:|⚡|Quick Stats)/u)?.[1];
+  if (director && director.length < 80) movie.director = director.trim();
+  const castStart = html.indexOf(">Cast</h4>");
+  if (castStart >= 0) {
+    const castEnd = html.indexOf("👥", castStart);
+    const block = html.slice(castStart, castEnd > castStart ? castEnd : castStart + 20000);
+    const names = [...block.matchAll(/title="View ([^"]{2,60}) details"/g)].map((m) => decodeHtml(m[1]).trim());
+    const unique = [...new Set(names)].slice(0, 4);
+    if (unique.length) movie.starring = unique.join(", ");
+  }
+  if (/automatically discovered/i.test(movie.synopsis)) movie.synopsis = "";
+}
+
+/** Use the page's Quick Stats (Total Gross / India Net / Overseas) for the lifetime row. */
+function applySacnilkQuickStats(html: string, movie: Movie, readings: Reading[]): void {
+  const text = stripTags(html);
+  const gross = text.match(/Total Gross:\s*\u20B9\s*([\d,.]+)\s*(Cr|L)/i);
+  const net = text.match(/India Net:\s*\u20B9\s*([\d,.]+)\s*(Cr|L)/i);
+  const overseas = text.match(/Overseas:\s*\u20B9\s*([\d,.]+)\s*(Cr|L)/i);
+  const worldwide = gross ? parseMoneyToCr(gross[1], gross[2]) : null;
+  if (worldwide == null) return;
+  const life = readings.find((r) => r.note.startsWith("lifetime"));
+  const indiaNet = net ? parseMoneyToCr(net[1], net[2]) : (life?.indiaNet ?? null);
+  const ov = overseas ? parseMoneyToCr(overseas[1], overseas[2]) : null;
+  if (life) {
+    life.worldwide = worldwide;
+    if (ov != null) life.overseas = ov;
+    if (indiaNet != null) life.indiaNet = Math.max(life.indiaNet ?? 0, indiaNet);
+  } else {
+    readings.push({
+      movieId: movie.id,
+      sourceId: "sacnilk",
+      reportDate: LIFETIME_DATE,
+      dayNumber: Math.max(0, ...readings.map((r) => r.dayNumber).filter((d) => d < 9000)) || movieDayFallback(movie),
+      indiaNet,
+      indiaGross: worldwide != null && ov != null ? Math.max(0, worldwide - ov) : null,
+      overseas: ov,
+      worldwide,
+      screens: null,
+      occupancy: null,
+      note: "lifetime live",
+    });
+  }
+}
+
 export async function ingestLiveSources(): Promise<IngestResult> {
   const logs: IngestResult["logs"] = [];
   const headlines: ScrapedHeadline[] = [];
@@ -896,11 +952,38 @@ export async function ingestLiveSources(): Promise<IngestResult> {
 
         await runPool(dayWiseJobs, 4, async (movie) => {
           const pageSlug = movie.slug.replace(/_2026$/i, "").toLowerCase();
+          const isDiscovered = discoveredMovies.includes(movie);
           try {
-            const detail = await fetchText(
-              `https://www.sacnilk.com/news/${pageSlug}_2026_Box_Office_Collection_Day_Wise_Worldwide`,
-            );
-            const parsed = parseSacnilkPage(detail, movie);
+            // Many new releases have no "..._Day_Wise_Worldwide" news article (404), which used to
+            // leave them with a single index row (latest day only) and no Day 1, Day 2… table.
+            // Fall back to the film's /movie/<slug> page, which carries the same day-wise table.
+            let parsed: { readings: Reading[]; territories: TerritorySplit[] } = { readings: [], territories: [] };
+            try {
+              const detail = await fetchText(
+                `https://www.sacnilk.com/news/${pageSlug}_2026_Box_Office_Collection_Day_Wise_Worldwide`,
+                15000,
+                2,
+              );
+              parsed = parseSacnilkPage(detail, movie);
+            } catch {
+              parsed = { readings: [], territories: [] };
+            }
+            const needTable = !parsed.readings.some((r) => r.note === "live scrape");
+            if (needTable || isDiscovered) {
+              const moviePage = await fetchText(`https://www.sacnilk.com/movie/${movie.slug}`, 15000, 2).catch(() => "");
+              if (moviePage && isDiscovered) applySacnilkMovieMeta(moviePage, movie);
+              if (moviePage && needTable) {
+                parsed = parseSacnilkPage(moviePage, movie);
+                applySacnilkQuickStats(moviePage, movie, parsed.readings);
+              }
+            }
+            if (!parsed.readings.length) throw new Error("No day-wise rows");
+            // Drop the index-only latest-day row once the full table is in hand.
+            if (parsed.readings.some((r) => r.note === "live scrape")) {
+              for (let i = readings.length - 1; i >= 0; i--) {
+                if (readings[i].movieId === movie.id && readings[i].sourceId === "sacnilk") readings.splice(i, 1);
+              }
+            }
             readings.push(...parsed.readings);
             const lastDaily = parsed.readings.filter((r) => r.note === "live scrape").at(-1);
             headlines.push({
