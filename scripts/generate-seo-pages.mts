@@ -19,21 +19,13 @@ import {
   ramayanaJsonLd,
   renderRamayanaHubBody,
 } from "./render-ramayana-hub.mts";
+import { GTM_BODY, GTM_HEAD, adsTxt, bodyEnd } from "./site-chrome.mts";
+import { cleanFilm, isThinFilm, joinParts } from "./film-quality.mts";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const outDir = join(root, "docs");
 const SITE = "https://indian-boxoffice.com";
-const ASSET_VER = "20261118a";
-const ADSENSE_CLIENT = "ca-pub-3635078997966836";
-const ADSENSE_SCRIPT = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
-const GTM_ID = "GTM-MMJ3SZ7X";
-const GTM_HEAD = `<script async src="https://www.googletagmanager.com/gtm.js?id=${GTM_ID}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>`;
-const GTM_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+const ASSET_VER = "20261208a";
 const DESK_EMAIL = "desk@indian-boxoffice.com";
 const PUBLISHER_NAME = "Kevin Boyjonauth";
 const GITHUB_REPO = "https://github.com/Bojo2025/indian-boxoffice";
@@ -141,6 +133,9 @@ function formatCrCompact(value: number | null | undefined): string {
   const abs = Math.abs(value);
   if (abs >= 100) {
     return `₹${abs.toLocaleString("en-IN", { maximumFractionDigits: 0 })} Cr`;
+  }
+  if (abs < 1) {
+    return `₹${abs.toLocaleString("en-IN", { maximumFractionDigits: 2, minimumFractionDigits: 2 })} Cr`;
   }
   return `₹${abs.toLocaleString("en-IN", { maximumFractionDigits: 1, minimumFractionDigits: 1 })} Cr`;
 }
@@ -278,10 +273,23 @@ function ensureDir(path: string) {
   mkdirSync(path, { recursive: true });
 }
 
+/** Slugs that have a generated /movies/<slug>/ page in this run. */
+let KNOWN_MOVIE_SLUGS: Set<string> | null = null;
+
+/** Unwrap links to film pages that do not exist, so the site never links to a deleted film. */
+function dropDeadFilmLinks(html: string): string {
+  const known = KNOWN_MOVIE_SLUGS;
+  if (!known) return html;
+  return html.replace(
+    /<a\b([^>]*?)href="(?:https:\/\/indian-boxoffice\.com)?\/movies\/([^"\/]+)\/"([^>]*)>([\s\S]*?)<\/a>/g,
+    (whole, _pre, slug: string, _post, inner: string) => (known.has(decodeURIComponent(slug)) ? whole : inner),
+  );
+}
+
 function writePage(relPath: string, html: string) {
   const full = join(outDir, relPath);
   ensureDir(dirname(full));
-  writeFileSync(full, html);
+  writeFileSync(full, dropDeadFilmLinks(html));
 }
 
 function shell(opts: {
@@ -295,7 +303,11 @@ function shell(opts: {
   jsonLd?: unknown[];
   body: string;
   breadcrumbs?: { name: string; url: string }[];
+  noindex?: boolean;
 }): string {
+  const robots = opts.noindex
+    ? "noindex, follow"
+    : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   const ogType = opts.ogType ?? "website";
   const ogImage = opts.ogImage ?? `${SITE}/posters/hero-cinema.jpg`;
   const crumbs = opts.breadcrumbs ?? [];
@@ -334,8 +346,8 @@ function shell(opts: {
   <meta name="description" content="${esc(opts.description)}" />
   ${opts.keywords ? `<meta name="keywords" content="${esc(opts.keywords)}" />` : ""}
   <meta name="author" content="Kevin Boyjonauth" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="robots" content="${robots}" />
+  <meta name="googlebot" content="${robots}" />
   <meta name="theme-color" content="#0f0d0b" />
   <link rel="canonical" href="${esc(opts.canonical)}" />
   <link rel="alternate" type="application/rss+xml" title="Indian Box Office Feed" href="${SITE}/feed.xml" />
@@ -362,7 +374,6 @@ function shell(opts: {
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=${ASSET_VER}" />
   ${GTM_HEAD}
-  ${ADSENSE_SCRIPT}
   ${allLd.map((ld) => `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`).join("\n  ")}
 </head>
 <body>
@@ -404,9 +415,11 @@ function shell(opts: {
       · <a href="/editorial-policy/">Editorial policy</a>
       · <a href="/contact/">Contact</a>
       · <a href="/privacy-policy/">Privacy policy</a>
+      · <a href="/privacy-policy/#cookies" onclick="return window.iboCookieSettings ? window.iboCookieSettings() : true">Cookie settings</a>
       · <a href="/feed.xml">RSS</a>
     </div>
   </footer>
+  ${bodyEnd()}
 </body>
 </html>
 `;
@@ -424,13 +437,14 @@ function isAutoSynopsis(synopsis: string | undefined): boolean {
 
 function filmReadableSynopsis(film: Film): string {
   if (!isAutoSynopsis(film.synopsis)) return film.synopsis;
-  const lang = film.language && film.language !== "Indian" ? film.language : film.industry || "Indian";
+  const lang = film.language || "";
   const days = film.dayWise?.length ?? film.trackedThroughDay ?? 0;
   const dayBit =
     days > 0
       ? ` This page tracks ${days} reported theatrical day${days === 1 ? "" : "s"} with India nett and worldwide totals.`
       : " Day-wise figures are added as soon as the desk receives a usable daily report.";
-  return `${film.title} is a ${lang} theatrical release (${formatReleaseDate(film.releaseDate)}) covered by the Indian Box Office consensus desk.${dayBit} Figures below are desk consensus estimates, not an official audit.`;
+  const kind = lang ? `${/^[aeiou]/i.test(lang) ? "an" : "a"} ${lang}-language` : "a";
+  return `${film.title} is ${kind} theatrical release (${formatReleaseDate(film.releaseDate)}) covered by the Indian Box Office consensus desk.${dayBit} Figures below are desk consensus estimates, not an official audit.`;
 }
 
 /** Original editorial narrative built from this film's own day-wise board — unique per title. */
@@ -458,7 +472,7 @@ function filmRunAnalysisHtml(film: Film, deskDate: string): string {
         (milestones.week1Net != null && days.length >= 7
           ? `Week 1 (Days 1–7) is tracked at roughly ${esc(formatCr(milestones.week1Net))} India nett.`
           : days.length < 7
-            ? `The first week is still building; only ${days.length} day${days.length === 1 ? "" : "s"} are on the ledger so far.`
+            ? `The first week is still building; ${days.length === 1 ? "only one reported day is" : `${days.length} reported days are`} on the ledger so far.`
             : ""),
     );
   } else {
@@ -471,7 +485,7 @@ function filmRunAnalysisHtml(film: Film, deskDate: string): string {
   if (last && days.length >= 2) {
     const change =
       last.netChangePct != null
-        ? ` that is a ${esc(String(Math.round(last.netChangePct)))}% move versus the previous reported day`
+        ? `, a ${esc(String(Math.round(last.netChangePct)))}% move versus the previous reported day`
         : prior
           ? ` compared with ${esc(formatCr(prior.indiaNet))} on Day ${prior.dayNumber}`
           : "";
@@ -481,7 +495,7 @@ function filmRunAnalysisHtml(film: Film, deskDate: string): string {
     );
   } else if (last) {
     paragraphs.push(
-      `Only Day ${last.dayNumber} is on the ledger so far (${esc(formatCr(last.indiaNet))} India nett). ` +
+      `Only one reported day — Day ${last.dayNumber}, at ${esc(formatCr(last.indiaNet))} India nett — is on the ledger so far. ` +
         `Early figures are the most volatile part of any theatrical run; this page will extend the day-wise table as later days clear.`,
     );
   }
@@ -515,10 +529,14 @@ function filmRunAnalysisHtml(film: Film, deskDate: string): string {
     );
   }
 
-  const lang = film.language && film.language !== "Indian" ? film.language : null;
+  const lang = film.language || null;
+  const credits = [
+    film.director && film.director !== "—" ? `Director credit on file: ${esc(film.director)}.` : "",
+    film.starring && film.starring !== "—" ? `Cast listed: ${esc(film.starring)}.` : "",
+  ].filter(Boolean).join(" ");
   paragraphs.push(
-    `${lang ? `As a ${esc(lang)} release` : "As a multi-industry theatrical title"}, ${esc(film.title)} is filed under ${esc(film.industry || "Indian cinema")} on the language hubs and daily chart. ` +
-      `Director credit on file: ${esc(film.director || "—")}. Cast listed: ${esc(film.starring || "—")}. ` +
+    `${lang ? `As ${/^[aeiou]/i.test(lang) ? "an" : "a"} ${esc(lang)}-language release, ${esc(film.title)} appears on the ${esc(lang)} hub and the daily chart. ` : `${esc(film.title)} appears on the daily chart. `}` +
+      `${credits ? `${credits} ` : ""}` +
       `All money figures are consensus estimates in ₹ crore and will move when later daily reports land.`,
   );
 
@@ -540,7 +558,7 @@ function rankingsRows(films: Film[]): string {
             <span>${esc(m.title)}${m.status === "playing" ? '<span class="pill">Playing</span>' : ""}</span>
           </a>
         </td>
-        <td>${esc(m.language)}</td>
+        <td>${esc(m.language || "—")}</td>
         <td>${esc(formatReleaseDate(m.releaseDate))}</td>
         <td class="num">${esc(formatCr(m.indiaNet))}</td>
         <td class="num strong">${esc(formatCr(m.worldwide))}</td>
@@ -649,7 +667,7 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
     url,
     image: posterAbs,
     datePublished: film.releaseDate,
-    inLanguage: film.language,
+    ...(film.language ? { inLanguage: film.language } : {}),
     description: synopsis || desc,
     director: peopleList(film.director),
     actor: peopleList(film.starring),
@@ -736,13 +754,13 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
 
   const body = `
     <article class="seo-film">
-      <p class="kicker">${esc(film.language)} · ${esc(film.industry)} · ${esc(film.status)}</p>
+      <p class="kicker">${esc(joinParts([film.language, film.industry, film.status]))}</p>
       <div class="film-detail-hero">
         <img class="film-detail-poster" src="${esc(posterLocal)}" alt="${esc(film.title)} poster" width="220" height="320" />
         <div>
           <h1>${esc(film.title)}</h1>
           <p class="film-day-tagline">Day-by-Day Theatrical Box Office Collection ${esc(filmReleaseYear(film))}</p>
-          <p class="film-detail-meta">${esc(film.director)} · Released ${esc(formatReleaseDate(film.releaseDate))}</p>
+          <p class="film-detail-meta">${esc(joinParts([film.director && film.director !== "—" ? film.director : "", `Released ${formatReleaseDate(film.releaseDate)}`]))}</p>
           <p class="film-detail-cast"><strong>Cast</strong><br />${esc(film.starring)}</p>
           <p class="film-detail-description">${esc(synopsis)}</p>
         </div>
@@ -815,6 +833,8 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
     ],
     jsonLd: [movieLd, faqLd, ...(datasetLd ? [datasetLd] : [])],
     body,
+    // Near-zero rows (under ₹0.5 Cr) are thin content: keep the page for links, keep it out of the index.
+    noindex: isThinFilm(film),
   });
 }
 
@@ -860,7 +880,7 @@ function renderDailyBoxOfficePage(films: Film[], deskDate: string): string {
             <span>${esc(m.title)}${m.status === "playing" ? '<span class="pill">Playing</span>' : ""}</span>
           </a>
         </td>
-        <td>${esc(m.language)}</td>
+        <td>${esc(m.language || "—")}</td>
         <td><strong>Day ${day}</strong></td>
         <td class="num strong">${esc(formatCr(m.lastDayNet))}</td>
         <td class="num">${esc(change)}</td>
@@ -967,7 +987,7 @@ function renderDay1RecordsPage(films: Film[], deskDate: string): string {
             <span>${esc(m.title)}</span>
           </a>
         </td>
-        <td>${esc(m.language)}</td>
+        <td>${esc(m.language || "—")}</td>
         <td>${esc(formatReleaseDate(m.releaseDate))}</td>
         <td class="num strong">${esc(formatCr(m.day1Net))}</td>
         <td class="num">${esc(formatCr(m.day1Ww))}</td>
@@ -1054,7 +1074,7 @@ function renderRankingsPage(films: Film[], deskDate: string): string {
         name: m.title,
         url: movieUrl(m.slug),
         datePublished: m.releaseDate,
-        inLanguage: m.language,
+        ...(m.language ? { inLanguage: m.language } : {}),
       },
     })),
   };
@@ -1254,7 +1274,7 @@ function renderMethodologyPage(): string {
       <p>Film pages therefore carry both a day-wise table and a short editorial analysis written from that film’s own numbers — not a duplicated marketing synopsis.</p>
 
       <h2>Update cadence</h2>
-      <p>The board refreshes multiple times through the Indian business day (scheduled ingest about every three hours). A written morning brief is published each morning with chart context, openers, and hold notes. Day-wise collection figures update as soon as new numbers clear the consensus pipeline.</p>
+      <p>The board refreshes multiple times through the Indian business day (scheduled ingest about every three hours). Three written desk reports are published every day: 07:00 IST on the previous day's closed collections, 13:00 IST on shows, occupancy and advance bookings, and 20:00 IST on the day's collections so far. Day-wise collection figures update as soon as new numbers clear the consensus pipeline.</p>
 
       <h2>Definitions</h2>
       <ul>
@@ -1310,7 +1330,7 @@ function renderAboutPage(): string {
 
     <section class="seo-prose">
       <h2>What we publish</h2>
-      <p>Indian Box Office (indian-boxoffice.com) publishes a live theatrical board, day-wise film pages, language hubs, 2026 rankings, Day 1 records, and a daily morning brief. The product focus is deliberate: <strong>day-by-day India nett and worldwide gross</strong>, not only lifetime leaderboards that flatten the first two weeks of a release.</p>
+      <p>Indian Box Office (indian-boxoffice.com) publishes a live theatrical board, day-wise film pages, language hubs, 2026 rankings, Day 1 records, and three written desk reports a day — at 07:00, 13:00 and 20:00 IST. The product focus is deliberate: <strong>day-by-day India nett and worldwide gross</strong>, not only lifetime leaderboards that flatten the first two weeks of a release.</p>
       <p>Coverage spans Hindi / Bollywood, Tamil / Kollywood, Telugu / Tollywood, Malayalam / Mollywood, Kannada / Sandalwood, and major Hollywood titles in Indian theatres. New releases are picked up as soon as usable daily reports exist.</p>
 
       <h2>Who builds it</h2>
@@ -1323,10 +1343,10 @@ function renderAboutPage(): string {
       </ul>
 
       <h2>What we are not</h2>
-      <p>We are not an official auditor, not a studio PR desk, and not a scrapbook of unverified social-media screenshots. When the primary day-wise spine fails, we repair the ingest rather than invent rows. When AdSense or other advertising is enabled, ads are secondary to the editorial board — see the privacy and editorial pages for how that is disclosed.</p>
+      <p>We are not an official auditor, not a studio PR desk, and not a scrapbook of unverified social-media screenshots. When the primary day-wise spine fails, we repair the ingest rather than invent rows. Advertising is secondary to the editorial board and never decides what the desk reports — see the privacy and editorial pages for how ads and cookies are disclosed.</p>
 
       <h2>How to use the site</h2>
-      <p>Start with the <a href="/">home board</a> for this week’s daily chart, open a film for the full day-wise table and analysis, read the <a href="/brief/">morning brief</a> for context, and browse the <a href="/briefs/">brief archive</a> for prior mornings. Language hubs isolate industry runs when you only care about one circuit.</p>
+      <p>Start with the <a href="/">home board</a> for this week’s daily chart, open a film for the full day-wise table and analysis, read today's <a href="/brief/">desk reports</a> (07:00 closed day, 13:00 shows and bookings, 20:00 collections so far) for context, and browse the <a href="/briefs/">report archive</a> for earlier days. Language hubs isolate industry runs when you only care about one circuit.</p>
     </section>
   `;
 
@@ -1349,7 +1369,7 @@ function renderContactPage(): string {
   const body = `
     <p class="kicker">Desk</p>
     <h1>Contact Indian Box Office</h1>
-    <p class="page-sub">Corrections, press questions, partnership notes, and privacy requests — reach the publisher directly.</p>
+    <p class="page-sub">Corrections, press questions, partnership notes, and privacy requests — reach the publisher directly. The desk files three reports a day, at 07:00, 13:00 and 20:00 IST.</p>
 
     <section class="seo-prose">
       <h2>Email</h2>
@@ -1361,11 +1381,11 @@ function renderContactPage(): string {
         <li>Factual corrections to day-wise or lifetime totals on a film page</li>
         <li>Missing releases that are already reporting in theatres</li>
         <li>Privacy or advertising preference questions (see also the <a href="/privacy-policy/">privacy policy</a>)</li>
-        <li>Press or citation requests for morning briefs</li>
+        <li>Press or citation requests for our desk reports (published daily at 07:00, 13:00 and 20:00 IST)</li>
       </ul>
 
       <h2>Response expectations</h2>
-      <p>Theatrical numbers move through the day. We aim to acknowledge correction requests within two business days. Urgent opening-day issues are handled as soon as the next ingest cycle can verify them against independent reports.</p>
+      <p>Theatrical numbers move through the day. We aim to acknowledge correction requests within two business days. Urgent opening-day issues are handled as soon as the next ingest cycle (about every three hours) can verify them against independent reports, and corrections show up in the next scheduled desk report.</p>
 
       <h2>Public repository</h2>
       <p>Technical issues with the open site build can also be filed at <a href="${GITHUB_REPO}/issues">${GITHUB_REPO.replace("https://", "")}/issues</a>.</p>
@@ -1396,13 +1416,13 @@ function renderEditorialPolicyPage(): string {
       <p>Publish a clear, day-by-day view of Indian theatrical collections that readers can check against the previous day — without pretending any single trade headline is an official audit.</p>
 
       <h2>Sourcing posture</h2>
-      <p>Collection figures are estimates synthesised into a weighted-median consensus. Visitor-facing copy describes the desk’s own consensus; it does not turn the site into a mirror of one outlet’s homepage. Morning briefs are written from the verified board so every rupee claim can be traced to published desk data.</p>
+      <p>Collection figures are estimates synthesised into a weighted-median consensus. Visitor-facing copy describes the desk’s own consensus; it does not turn the site into a mirror of one outlet’s homepage. The three daily desk reports (07:00, 13:00 and 20:00 IST) are written from the verified board so every rupee claim can be traced to published desk data.</p>
 
       <h2>Corrections</h2>
       <p>If a day-wise row, lifetime total, or verdict label is wrong, email <a href="mailto:${DESK_EMAIL}">${esc(DESK_EMAIL)}</a> with the film, date, and expected correction. Material corrections are applied on the next successful publish after verification. We do not silently alter history without updating the live film page and, when relevant, noting the change in a later brief.</p>
 
       <h2>Advertising</h2>
-      <p>When Google AdSense or similar advertising is active, ads are labelled by the ad network and are not editorial endorsements. Advertising partners do not decide Day 1 rankings, morning-brief headlines, or verdict labels. Cookie and personalised-ads disclosures live on the <a href="/privacy-policy/">privacy policy</a>.</p>
+      <p>When advertising is shown (our advertising partner is Infolinks), ads are served by the ad network and are not editorial endorsements. Advertising partners do not decide Day 1 rankings, desk-report headlines, or verdict labels. Cookie disclosures live on the <a href="/privacy-policy/">privacy policy</a>.</p>
 
       <h2>Conflicts &amp; independence</h2>
       <p>The desk does not accept payment to inflate or suppress a film’s reported collection. Studio or publicist outreach is treated as correspondence, not as a substitute for the consensus pipeline.</p>
@@ -1478,11 +1498,11 @@ function renderPrivacyPolicyPage(): string {
   const body = `
     <p class="kicker">Privacy</p>
     <h1>Privacy policy</h1>
-    <p class="page-sub">How Indian Box Office (indian-boxoffice.com) handles information when you visit this website. Last updated: 3 December 2026.</p>
+    <p class="page-sub">How Indian Box Office (indian-boxoffice.com) handles information when you visit this website. Last updated: 8 December 2026.</p>
 
     <section class="seo-prose">
       <h2>Who we are</h2>
-      <p>Indian Box Office is an independent box office reporting website developed by Mr Kevin Boyjonauth. This page explains what information is collected when you browse the site, how advertising cookies work, and the choices available to you.</p>
+      <p>Indian Box Office is an independent box office reporting website developed by Mr Kevin Boyjonauth. This page explains what information is collected when you browse the site, how cookies are used for analytics and advertising, and the choices available to you.</p>
 
       <h2>Information we collect</h2>
       <p>We do not require you to create an account, sign in, or submit personal information to read this website, and we do not operate a comment system or contact form on this site. Like most websites, our hosting provider may automatically record standard technical information in server logs, such as your IP address, browser type, device information, referring page, and the pages you visit. We use this information in aggregate to operate, secure, and improve the website.</p>
@@ -1490,15 +1510,11 @@ function renderPrivacyPolicyPage(): string {
       <h2>Analytics</h2>
       <p>We use Google Analytics, loaded through Google Tag Manager, to understand how the site is used: which pages are opened, how long a visit lasts, and general device and location information. Google Analytics uses cookies and similar technologies for this measurement. It does not require an account on this site. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics Opt-out Browser Add-on</a>, and you can block or delete cookies in your browser.</p>
 
-      <h2>Cookies and advertising</h2>
-      <p>We use Google AdSense to display advertising on this website. Google and its partners may use cookies and similar technologies (including web beacons and IP addresses) to serve ads based on your prior visits to this website and/or other sites on the Internet, and to measure ad performance and prevent fraud.</p>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.</li>
-        <li>Google's use of advertising cookies enables it and its partners to serve ads to users based on their visit to this site and/or other sites on the Internet.</li>
-        <li>You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/" rel="noopener">aboutads.info</a>.</li>
-        <li>For more information about how Google uses data from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</li>
-      </ul>
-      <p>Where required by applicable law (including in the European Economic Area, the United Kingdom, and Switzerland), we request your consent for the use of cookies for personalised advertising through a Google-certified consent message shown on this site. You can change or withdraw your consent through that message where it is presented.</p>
+      <h2 id="cookies">Cookies and advertising</h2>
+      <p>This website does not use Google AdSense. Advertising on the site is provided by Infolinks, a third-party advertising network. When Infolinks ads are active, Infolinks and its partners may use cookies and similar technologies to show ads, measure their performance and prevent fraud. You can read how Infolinks handles data in the <a href="https://www.infolinks.com/privacy-policy/" rel="noopener">Infolinks privacy policy</a>, and you can opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a>.</p>
+
+      <h2>Cookie notice and consent</h2>
+      <p>On your first visit, a cookie notice at the bottom of the page lets you accept or decline analytics cookies. Your choice is stored in your own browser (local storage) and is passed to Google Analytics through Google Consent Mode. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies stay off until you accept. You can change your choice at any time with the “Cookie settings” link in the footer of every page.</p>
 
       <h2>Your browser choices</h2>
       <p>Most browsers let you block or delete cookies through their settings. If you disable cookies, this website should remain readable, although advertising and some site features may work less well.</p>
@@ -1520,7 +1536,7 @@ function renderPrivacyPolicyPage(): string {
   return shell({
     title: "Privacy Policy | Indian Box Office",
     description:
-      "Privacy policy for Indian Box Office: cookies, Google AdSense advertising, opt-out choices, and contact information.",
+      "Privacy policy for Indian Box Office: analytics and advertising cookies, the cookie notice, opt-out choices, and contact information.",
     canonical: url,
     breadcrumbs: [
       { name: "Home", url: `${SITE}/` },
@@ -1769,7 +1785,7 @@ function cardHtml(m: Film, deskDate: string): string {
           <img class="poster" src="${esc(img)}" alt="${esc(m.title)} poster" loading="lazy" />
         </div>
         <div class="card-body">
-          <p class="kicker">${esc(m.language)} · Day ${day}${m.status === "late" ? " · Late run" : ""}${latest}</p>
+          <p class="kicker">${esc(joinParts([m.language, `Day ${day}`]))}${m.status === "late" ? " · Late run" : ""}${latest}</p>
           <h3>${esc(m.title)}</h3>
           <p class="card-totals"><strong>${esc(formatCrCompact(m.indiaNet))}</strong> India nett · <strong>${esc(formatCrCompact(m.worldwide))}</strong> WW</p>
           <p class="meta">${esc(m.director)} · ${esc(m.starring)}</p>
@@ -1903,14 +1919,18 @@ function prerenderHomepage(pack: Pack) {
     );
   }
 
-  if (!html.includes("googletagmanager.com/gtm.js")) {
-    html = html.replace("</head>", `  ${GTM_HEAD}\n</head>`);
+  // GTM (Analytics) with Consent Mode defaults — replace any older inline copy.
+  html = html.replace(
+    /\s*(?:<script>\s*window\.dataLayer[\s\S]*?<\/script>\s*)?<script async src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=[^"]+"><\/script>(?:\s*<script>\s*window\.dataLayer[\s\S]*?<\/script>)?/i,
+    "",
+  );
+  html = html.replace("</head>", `  ${GTM_HEAD}\n</head>`);
+  if (!html.includes("googletagmanager.com/ns.html")) {
     html = html.replace("<body>", `<body>\n  ${GTM_BODY}`);
   }
-
-  if (!html.includes("adsbygoogle.js")) {
-    html = html.replace("</head>", `  ${ADSENSE_SCRIPT}\n</head>`);
-  }
+  // Cookie notice + Infolinks slot, just before </body>.
+  html = html.replace(/\s*<!-- ibo:body-end -->[\s\S]*?<!-- \/ibo:body-end -->/, "");
+  html = html.replace("</body>", `  ${bodyEnd()}\n</body>`);
 
   const reportBundle = readJson<MorningBrief>(join(outDir, "morning-brief.json"));
   const reports = deskReportsSectionHtml(reportBundle);
@@ -1931,7 +1951,7 @@ function prerenderHomepage(pack: Pack) {
     );
   }
 
-  writeFileSync(indexPath, html);
+  writeFileSync(indexPath, dropDeadFilmLinks(html));
 }
 
 function writeSitemap(pack: Pack, briefs: MorningBrief[]) {
@@ -1955,6 +1975,7 @@ function writeSitemap(pack: Pack, briefs: MorningBrief[]) {
     urls.push({ loc: `${SITE}/languages/${lang.slug}/`, changefreq: "daily", priority: "0.8" });
   }
   for (const f of pack.films) {
+    if (isThinFilm(f)) continue; // noindexed thin pages stay out of the sitemap
     urls.push({ loc: movieUrl(f.slug), changefreq: "hourly", priority: "0.8" });
   }
   for (const brief of briefs) {
@@ -2012,14 +2033,14 @@ function writeFeed(pack: Pack, briefs: MorningBrief[]) {
   </item>`);
   }
   // Milestone-ish movie entries: top movers by worldwide
-  const top = [...pack.films].sort((a, b) => b.worldwide - a.worldwide).slice(0, 10);
+  const top = pack.films.filter((f) => !isThinFilm(f)).sort((a, b) => b.worldwide - a.worldwide).slice(0, 10);
   for (const f of top) {
     items.push(`  <item>
     <title>${esc(f.title)} box office — ${esc(formatCr(f.worldwide))} WW / ${esc(formatCr(f.indiaNet))} India nett</title>
     <link>${movieUrl(f.slug)}</link>
     <guid isPermaLink="true">${movieUrl(f.slug)}</guid>
     <pubDate>${new Date(pack.generatedAt).toUTCString()}</pubDate>
-    <description>${esc(`${f.title} (${f.language}) — verdict ${f.verdict}. India nett ${formatCr(f.indiaNet)}, worldwide ${formatCr(f.worldwide)}.`)}</description>
+    <description>${esc(`${f.title}${f.language ? ` (${f.language})` : ""} — verdict ${f.verdict}. India nett ${formatCr(f.indiaNet)}, worldwide ${formatCr(f.worldwide)}.`)}</description>
   </item>`);
   }
 
@@ -2028,7 +2049,7 @@ function writeFeed(pack: Pack, briefs: MorningBrief[]) {
   <channel>
     <title>Indian Box Office</title>
     <link>${SITE}/</link>
-    <description>Daily Indian box office consensus — morning briefs, rankings, and day-wise collections.</description>
+    <description>Daily Indian box office consensus — three desk reports a day (07:00, 13:00, 20:00 IST), rankings, and day-wise collections.</description>
     <language>en-in</language>
     <lastBuildDate>${new Date(pack.generatedAt).toUTCString()}</lastBuildDate>
 ${items.join("\n")}
@@ -2057,6 +2078,10 @@ function ensureIndexNowKey(): string {
 }
 
 async function pingIndexNow(key: string, urls: string[]) {
+  if (process.env.SKIP_INDEXNOW === "1") {
+    console.log("IndexNow ping skipped (SKIP_INDEXNOW=1)");
+    return;
+  }
   const payload = {
     host: "indian-boxoffice.com",
     key,
@@ -2119,6 +2144,10 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
     })();
 
   if (!pack.films?.length) throw new Error("No films in pack");
+  pack.films = pack.films.map((f) => cleanFilm(f));
+  KNOWN_MOVIE_SLUGS = new Set(pack.films.map((f) => f.slug));
+  // Hubs, charts and records list only films with real numbers; thin films keep a noindexed page.
+  const listed = pack.films.filter((f) => !isThinFilm(f));
 
   clearGeneratedMovieDirs(pack.films);
 
@@ -2126,12 +2155,12 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
     writePage(`movies/${film.slug}/index.html`, renderMoviePage(film, pack.deskDate, pack.films));
   }
 
-  writePage("daily-box-office/index.html", renderDailyBoxOfficePage(pack.films, pack.deskDate));
-  writePage("records/highest-day-1-collection-2026/index.html", renderDay1RecordsPage(pack.films, pack.deskDate));
-  writePage("rankings/2026/index.html", renderRankingsPage(pack.films, pack.deskDate));
+  writePage("daily-box-office/index.html", renderDailyBoxOfficePage(listed, pack.deskDate));
+  writePage("records/highest-day-1-collection-2026/index.html", renderDay1RecordsPage(listed, pack.deskDate));
+  writePage("rankings/2026/index.html", renderRankingsPage(listed, pack.deskDate));
 
   for (const lang of LANGUAGE_PAGES) {
-    writePage(`languages/${lang.slug}/index.html`, renderLanguagePage(lang, pack.films, pack.deskDate));
+    writePage(`languages/${lang.slug}/index.html`, renderLanguagePage(lang, listed, pack.deskDate));
   }
 
   const ramayanaHtml = renderRamayanaPage(pack);
@@ -2142,10 +2171,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
   writePage("editorial-policy/index.html", renderEditorialPolicyPage());
   writePage("contact/index.html", renderContactPage());
   writePage("privacy-policy/index.html", renderPrivacyPolicyPage());
-  writeFileSync(
-    join(outDir, "ads.txt"),
-    "# Google AdSense — authorized digital sellers for indian-boxoffice.com\ngoogle.com, pub-3635078997966836, DIRECT, f08c47fec0942fa0\n",
-  );
+  writeFileSync(join(outDir, "ads.txt"), adsTxt());
 
   const briefs = collectBriefs(pack);
   writePage("briefs/index.html", renderBriefsIndexPage(briefs));
@@ -2208,7 +2234,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
     `${SITE}/about-methodology/`,
     `${SITE}/editorial-policy/`,
     `${SITE}/contact/`,
-    ...pack.films.slice(0, 40).map((f) => movieUrl(f.slug)),
+    ...pack.films.filter((f) => !isThinFilm(f)).slice(0, 40).map((f) => movieUrl(f.slug)),
   ];
   if (latest) {
     pingUrls.push(`${SITE}/briefs/${latest.briefDate}/`);

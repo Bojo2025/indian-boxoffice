@@ -10,6 +10,7 @@ import { MOVIES, SERIES, SOURCES, dateForDay } from "../src/lib/boxoffice/catalo
 import { buildConsensus, round2 } from "../src/lib/boxoffice/consensus.ts";
 import { ingestLiveSources } from "../src/lib/boxoffice/scrape.ts";
 import type { Reading } from "../src/lib/boxoffice/types.ts";
+import { cleanFilm } from "./film-quality.mts";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const outDir = join(root, "docs");
@@ -321,11 +322,20 @@ if (!spineStatus.koimoi?.ok) blockedTrade.add("koimoi");
 const merged = mergeReadings(seedReadings(), live.readings, blockedTrade);
 const movieCatalog = [...MOVIES, ...live.discoveredMovies];
 const prior = previousSnapshot(today);
+// Day-wise rows from the last published board. A film's detail page can fail on one run;
+// carry its earlier Day 1, Day 2… rows forward instead of collapsing to a single latest day.
+type PriorDay = FilmCard["dayWise"][number];
+const priorDayWise = new Map<string, PriorDay[]>(
+  (readJson<{ films?: { id: string; dayWise?: PriorDay[] }[] }>(join(outDir, "board.json"))?.films ?? []).map((f) => [
+    f.id,
+    f.dayWise ?? [],
+  ]),
+);
 const priorMap = new Map((prior?.films ?? []).map((f) => [f.id, f]));
 
 const films: FilmCard[] = movieCatalog.map((m) => {
   const rows = merged.filter((r) => r.movieId === m.id);
-  const indiaNet = consensusField(rows, "indiaNet");
+  let indiaNet = consensusField(rows, "indiaNet");
   const indiaGross = consensusField(rows, "indiaGross");
   const overseas = consensusField(rows, "overseas");
   let worldwide = consensusField(rows, "worldwide");
@@ -359,6 +369,21 @@ const films: FilmCard[] = movieCatalog.map((m) => {
     screens: day.screens,
     occupancy: day.occupancy,
   }));
+  const seenDays = new Set(dayWise.map((d) => d.dayNumber));
+  for (const old of priorDayWise.get(m.id) ?? []) {
+    if (!seenDays.has(old.dayNumber) && old.dayNumber < (maxDay(rows) ?? Infinity) + 1) {
+      dayWise.push(old);
+      seenDays.add(old.dayNumber);
+    }
+  }
+  dayWise.sort((a, b) => a.dayNumber - b.dayNumber);
+  const hasLifetime = rows.some((r) => r.note.startsWith("lifetime") || r.reportDate >= "2099-01-01");
+  const dayWiseNet = round2(dayWise.reduce((sum, d) => sum + (d.indiaNet || 0), 0));
+  if (!hasLifetime && dayWiseNet > indiaNet) {
+    // Lifetime must never read as just the latest day when earlier days are on the ledger.
+    indiaNet = dayWiseNet;
+    if (worldwide < indiaNet) worldwide = indiaNet;
+  }
   return {
     id: m.id,
     slug: m.slug,
@@ -434,7 +459,7 @@ const pack = {
     ),
   },
   sources: SOURCES,
-  films,
+  films: films.map((f) => cleanFilm(f)),
   changes,
   logs: live.logs,
   headlines: live.headlines.slice(0, 16).map((h) => ({

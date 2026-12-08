@@ -123,11 +123,32 @@ function istHourNow(d = new Date()): number {
   );
 }
 
-// GitHub often starts a cron hours late. Keep the slot from the schedule, and
-// if the evening run lands after midnight IST, file it under yesterday.
+const SLOT_HOUR: Record<Slot, number> = { morning: 7, midday: 13, evening: 20 };
+
+// GitHub often starts a cron hours late (9+ hours was seen in Dec 2026) or drops it.
+// A slot whose IST hour has not come yet today belongs to yesterday (e.g. a 13:00 run
+// that only starts at 02:24 IST the next day is still the previous day's midday report).
 function reportDateForSlot(slot: Slot, today: string): string {
-  if (slot === "evening" && istHourNow() < 12) return shiftIstDate(today, -1);
+  if (istHourNow() < SLOT_HOUR[slot]) return shiftIstDate(today, -1);
   return today;
+}
+
+/**
+ * Catch-up mode ("due"): every slot whose IST time has passed today and is still missing,
+ * plus yesterday's evening report if it never ran (only until 07:00 IST). Any workflow run —
+ * the 3-hourly board refresh included — therefore fills a slot GitHub delayed or dropped.
+ */
+function dueSlots(today: string): { slot: Slot; date: string }[] {
+  const hour = istHourNow();
+  const out: { slot: Slot; date: string }[] = [];
+  const yesterday = shiftIstDate(today, -1);
+  if (hour < SLOT_HOUR.morning && !existingEdition(yesterday, "evening")) {
+    out.push({ slot: "evening", date: yesterday });
+  }
+  for (const slot of SLOT_ORDER) {
+    if (hour >= SLOT_HOUR[slot] && !existingEdition(today, slot)) out.push({ slot, date: today });
+  }
+  return out;
 }
 
 function readJson<T>(path: string): T | null {
@@ -360,6 +381,10 @@ async function searchNews(film: FilmRow): Promise<NewsHit[]> {
   return hits;
 }
 
+function plausibleTotals(film: FilmRow): number[] {
+  return [film.indiaNet, film.indiaGross, film.worldwide].filter((value) => Number.isFinite(value) && value > 0);
+}
+
 function deskTargets(film: FilmRow, day: DayWise, prior: DayWise | null): number[] {
   return [
     film.indiaNet,
@@ -436,7 +461,15 @@ function buildEdition(
   const seenSource = new Set<string>();
   for (const hit of cited) {
     if (seenSource.has(hit.source)) continue;
-    const fresh = hit.numbers.find((value) => value >= 100 && !targets.some((target) => near(value, target)));
+    // Only quote a newsroom figure that is a plausible lifetime total for this film (within -15% / +25% of
+    // the desk's India nett, India gross or worldwide). Day figures, budgets and other films' numbers
+    // (e.g. ₹129 Cr against ₹1,915 Cr worldwide) are dropped.
+    const fresh = hit.numbers.find(
+      (value) =>
+        value >= 100 &&
+        !targets.some((target) => near(value, target)) &&
+        plausibleTotals(film).some((total) => value >= total * 0.85 && value <= total * 1.25),
+    );
     if (fresh == null) continue;
     seenSource.add(hit.source);
     mentioned.push(`${hit.source} is citing about ${fmt(fresh)}`);
@@ -531,6 +564,7 @@ function existingEdition(date: string, slot: Slot): DeskEdition | null {
 
 function parseSlots(raw: string | undefined): Slot[] {
   const value = (raw || "all").trim().toLowerCase();
+  if (value === "due") return [];
   if (value === "all" || value === "") return [...SLOT_ORDER];
   if (value === "morning" || value === "midday" || value === "evening") return [value];
   throw new Error(`Unknown BRIEF_SLOT "${raw}". Use morning, midday, evening, or all.`);
@@ -553,12 +587,18 @@ export async function generateDeskBriefs(slotArg?: string): Promise<DeskBundle> 
   const lead = real.find((film) => film.id === "ramayana") ?? real[0];
   if (!lead) throw new Error("No film with a real latest-day India nett");
   const others = real.filter((film) => film.id !== lead.id);
-  const wanted = parseSlots(slotArg ?? process.env.BRIEF_SLOT);
+  const rawSlot = (slotArg ?? process.env.BRIEF_SLOT ?? "all").trim().toLowerCase();
   const force = process.env.FORCE_BRIEF === "1";
+  const jobs: { slot: Slot; date: string }[] =
+    rawSlot === "due"
+      ? dueSlots(today)
+      : parseSlots(rawSlot).map((slot) => ({ slot, date: reportDateForSlot(slot, today) }));
+  if (rawSlot === "due") {
+    console.log(`Due desk-report slots: ${jobs.map((j) => `${j.date} ${j.slot}`).join(", ") || "none"}`);
+  }
 
-  const news = wanted.length ? await searchNews(lead) : [];
-  for (const slot of wanted) {
-    const reportDate = reportDateForSlot(slot, today);
+  const news = jobs.length ? await searchNews(lead) : [];
+  for (const { slot, date: reportDate } of jobs) {
     const previous = existingEdition(reportDate, slot);
     if (previous && previous.briefDate === reportDate && previous.model === "desk-report-v1" && !force) {
       console.log(`${slot} report already exists for ${reportDate} — keeping it. Set FORCE_BRIEF=1 to rewrite.`);
