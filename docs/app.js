@@ -10,6 +10,16 @@
 
   const IST = "Asia/Kolkata";
 
+  // Never show the "Indian" placeholder as a language or the scraper's placeholder synopsis.
+  function cleanLang(value) {
+    const v = String(value || "").trim();
+    return /^indian$/i.test(v) ? "" : v;
+  }
+  function cleanSynopsis(value) {
+    const v = String(value || "").trim();
+    return /automatically discovered/i.test(v) ? "" : v;
+  }
+
   function deskDate(d = new Date()) {
     return new Intl.DateTimeFormat("en-CA", {
       timeZone: IST,
@@ -381,11 +391,11 @@
         <div class="film-detail-hero">
           <img class="film-detail-poster" src="${esc(posterSrc(movie))}" alt="${esc(movie.title)} movie poster" onerror="this.onerror=null;this.src='${esc(posterFallback(movie))}'" />
           <div>
-            <p class="kicker">${esc(movie.language)} · ${esc(movie.industry)} · ${esc(movie.status)}</p>
+            <p class="kicker">${esc([cleanLang(movie.language), movie.industry === "Indian" ? "" : movie.industry, movie.status].filter(Boolean).join(" · "))}</p>
             <h2 id="film-detail-title">${esc(movie.title)}</h2>
             <p class="film-detail-meta">${esc(movie.director)} · Released ${esc(formatReleaseDate(movie.releaseDate))}${movie.runtimeMin ? ` · ${esc(movie.runtimeMin)} min` : ""}</p>
             <p class="film-detail-cast"><strong>Cast</strong><br />${esc(movie.starring)}</p>
-            <p class="film-detail-description">${esc(movie.synopsis)}</p>
+            ${cleanSynopsis(movie.synopsis) ? `<p class="film-detail-description">${esc(cleanSynopsis(movie.synopsis))}</p>` : ""}
           </div>
         </div>
         <dl class="film-detail-stats">
@@ -499,7 +509,7 @@
             <span>${esc(m.title)}${m.status === "playing" ? '<span class="pill">Playing</span>' : ""}</span>
           </a>
         </td>
-        <td>${esc(m.language)}</td>
+        <td>${esc(cleanLang(m.language) || "—")}</td>
         <td>${esc(formatReleaseDate(m.releaseDate))}</td>
         <td class="num">${esc(formatCr(m.indiaNet))}${deltaHtml(m.deltaNet)}</td>
         <td class="num strong">${esc(formatCr(m.worldwide))}${deltaHtml(m.deltaWw)}</td>
@@ -541,7 +551,7 @@
             name: m.title,
             url: `${site}movies/${m.slug}/`,
             image: m.poster ? new URL(m.poster.replace(/^\.\//, ""), site).href : undefined,
-            inLanguage: m.language,
+            inLanguage: cleanLang(m.language) || undefined,
             datePublished: m.releaseDate,
             director: directors.length ? directors : undefined,
             actor: actors.length ? actors : undefined,
@@ -593,10 +603,10 @@
           <img class="poster" src="${esc(img)}" alt="${esc(m.title)} poster" loading="lazy" onerror="this.onerror=null;this.src='${esc(fallback)}'" />
         </div>
         <div class="card-body">
-          <p class="kicker">${esc(m.language)} · Day ${day}${m.status === "late" ? " · Late run" : ""}</p>
+          <p class="kicker">${esc([cleanLang(m.language), `Day ${day}`].filter(Boolean).join(" · "))}${m.status === "late" ? " · Late run" : ""}</p>
           <h3>${esc(m.title)}</h3>
-          <p class="meta">${esc(m.director)} · ${esc(m.starring)}</p>
-          <p class="synopsis">${esc(m.synopsis)}</p>
+          ${[m.director, m.starring].filter((v) => v && v !== "—").length ? `<p class="meta">${esc([m.director, m.starring].filter((v) => v && v !== "—").join(" · "))}</p>` : ""}
+          ${cleanSynopsis(m.synopsis) ? `<p class="synopsis">${esc(cleanSynopsis(m.synopsis))}</p>` : ""}
           <dl>
             <div><dt>India net</dt><dd>${esc(formatCr(m.indiaNet))}${deltaHtml(m.deltaNet)}</dd></div>
             <div><dt>Worldwide</dt><dd>${esc(formatCr(m.worldwide))}${deltaHtml(m.deltaWw)}</dd></div>
