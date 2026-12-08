@@ -33,14 +33,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261118a" />
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MMJ3SZ7X"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261208a" />
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+    gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+    try { var c = localStorage.getItem('ibo-consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', {analytics_storage: c}); } catch (e) {}
     gtag('js', new Date());
   </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3635078997966836" crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MMJ3SZ7X"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Ramayana Day 15: ₹19.35 Cr India nett","description":"7:00 IST: Ramayana Day 14: ₹23.20 Cr India nett 13:00 IST: Ramayana Day 15: ₹19.35 Cr India nett 20:00 IST: Ramayana Day 15: ₹19.35 Cr India nett","datePublished":"2026-11-19T22:24:10.609Z","dateModified":"2026-11-19T22:24:10.609Z","mainEntityOfPage":"https://indian-boxoffice.com/briefs/2026-11-20/","author":{"@type":"Person","name":"Kevin Boyjonauth","url":"https://github.com/Bojo2025","email":"desk@indian-boxoffice.com"},"publisher":{"@type":"Organization","name":"Indian Box Office","url":"https://indian-boxoffice.com","logo":"https://indian-boxoffice.com/favicon.svg","email":"desk@indian-boxoffice.com"},"image":"https://indian-boxoffice.com/posters/hero-cinema.jpg"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://indian-boxoffice.com/"},{"@type":"ListItem","position":2,"name":"Desk reports","item":"https://indian-boxoffice.com/brief/"},{"@type":"ListItem","position":3,"name":"2026-11-20","item":"https://indian-boxoffice.com/briefs/2026-11-20/"}]}</script>
 </head>
@@ -122,8 +124,38 @@
       · <a href="/editorial-policy/">Editorial policy</a>
       · <a href="/contact/">Contact</a>
       · <a href="/privacy-policy/">Privacy policy</a>
+      · <a href="/privacy-policy/#cookies" onclick="return window.iboCookieSettings ? window.iboCookieSettings() : true">Cookie settings</a>
       · <a href="/feed.xml">RSS</a>
     </div>
   </footer>
+  <!-- ibo:body-end -->
+  <div id="ibo-consent" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:#1b1713;color:#f3ece2;border:1px solid #4a3f33;border-radius:10px;padding:14px 16px;font:14px/1.45 'IBM Plex Sans',system-ui,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.45)">
+    <p style="margin:0 0 10px">We use cookies for Google Analytics to see which pages are read, and our advertising partner may use cookies to show ads. You can accept or decline analytics cookies. <a href="/privacy-policy/" style="color:#f0b65a">Privacy policy</a></p>
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button type="button" data-consent="denied" style="background:transparent;color:#f3ece2;border:1px solid #6b5d4d;border-radius:6px;padding:6px 14px;cursor:pointer">Decline</button>
+      <button type="button" data-consent="granted" style="background:#f0b65a;color:#1b1713;border:0;border-radius:6px;padding:6px 14px;font-weight:600;cursor:pointer">Accept</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var box = document.getElementById('ibo-consent');
+      if (!box) return;
+      var stored = null;
+      try { stored = localStorage.getItem('ibo-consent'); } catch (e) {}
+      function choose(v) {
+        try { localStorage.setItem('ibo-consent', v); } catch (e) {}
+        if (typeof gtag === 'function') gtag('consent', 'update', {analytics_storage: v});
+        box.hidden = true;
+      }
+      box.addEventListener('click', function (ev) {
+        var v = ev.target && ev.target.getAttribute && ev.target.getAttribute('data-consent');
+        if (v) choose(v);
+      });
+      window.iboCookieSettings = function () { box.hidden = false; return false; };
+      if (stored !== 'granted' && stored !== 'denied') box.hidden = false;
+    })();
+  </script>
+  <!-- Infolinks slot (publisher 3450406): inactive until INFOLINKS_SNIPPET is set in scripts/site-chrome.mts -->
+  <!-- /ibo:body-end -->
 </body>
 </html>
