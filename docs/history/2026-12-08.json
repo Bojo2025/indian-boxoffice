@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T04:28:11.704Z",
+  "generatedAt": "2026-12-08T12:17:53.407Z",
   "films": [
     {
       "id": "toxic",
@@ -201,8 +201,8 @@
     {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "indiaNet": 34.65,
-      "worldwide": 46.95,
+      "indiaNet": 35.35,
+      "worldwide": 47.7,
       "status": "playing"
     },
     {
@@ -213,17 +213,17 @@
       "status": "playing"
     },
     {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "indiaNet": 2.5,
+      "worldwide": 2.5,
+      "status": "playing"
+    },
+    {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1077.35,
       "worldwide": 1915.36,
-      "status": "playing"
-    },
-    {
-      "id": "maatrubhumi",
-      "title": "Maatrubhumi",
-      "indiaNet": 2.4,
-      "worldwide": 2.4,
       "status": "playing"
     },
     {
@@ -243,15 +243,15 @@
     {
       "id": "train",
       "title": "Train",
-      "indiaNet": 0.93,
-      "worldwide": 0.93,
+      "indiaNet": 8.02,
+      "worldwide": 8.32,
       "status": "playing"
     },
     {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
-      "indiaNet": 49.88,
-      "worldwide": 76.97,
+      "indiaNet": 50.18,
+      "worldwide": 77.8,
       "status": "playing"
     },
     {
@@ -306,8 +306,8 @@
     {
       "id": "ene-repeat",
       "title": "ENE Repeat",
-      "indiaNet": 32.13,
-      "worldwide": 58.06,
+      "indiaNet": 32.04,
+      "worldwide": 58.02,
       "status": "playing"
     },
     {
