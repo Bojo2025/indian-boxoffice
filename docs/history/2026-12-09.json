@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T01:22:43.600Z",
+  "generatedAt": "2026-12-09T13:37:17.925Z",
   "films": [
     {
       "id": "toxic",
@@ -75,8 +75,8 @@
     {
       "id": "haiwaan",
       "title": "Haiwaan",
-      "indiaNet": 8.71,
-      "worldwide": 13.71,
+      "indiaNet": 0,
+      "worldwide": 0,
       "status": "playing"
     },
     {
@@ -194,8 +194,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 41.75,
-      "worldwide": 56.83,
+      "indiaNet": 42,
+      "worldwide": 57.13,
       "status": "playing"
     },
     {
@@ -222,29 +222,36 @@
     {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 20.3,
-      "worldwide": 45.15,
+      "indiaNet": 20.35,
+      "worldwide": 45.2,
       "status": "playing"
     },
     {
       "id": "alias-rukmini",
       "title": "Alias Rukmini",
-      "indiaNet": 10.43,
-      "worldwide": 14.17,
+      "indiaNet": 10.4,
+      "worldwide": 15.81,
       "status": "playing"
     },
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 6.79,
-      "worldwide": 7.83,
+      "indiaNet": 6.9,
+      "worldwide": 7.93,
       "status": "playing"
     },
     {
       "id": "train",
       "title": "Train",
-      "indiaNet": 7.98,
-      "worldwide": 9.24,
+      "indiaNet": 7.99,
+      "worldwide": 9.27,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 50.2,
+      "worldwide": 78.65,
       "status": "playing"
     },
     {
@@ -252,13 +259,6 @@
       "title": "King of Salangpur",
       "indiaNet": 6.18,
       "worldwide": 7.22,
-      "status": "playing"
-    },
-    {
-      "id": "aakasamlo-oka-tara",
-      "title": "Aakasamlo Oka Tara",
-      "indiaNet": 49.99,
-      "worldwide": 77.8,
       "status": "playing"
     },
     {
