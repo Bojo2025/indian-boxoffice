@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:49:23.291Z",
+  "generatedAt": "2026-12-10T15:59:32.578Z",
   "films": [
     {
       "id": "toxic",
@@ -236,22 +236,22 @@
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 7.92,
-      "worldwide": 9.11,
+      "indiaNet": 7.87,
+      "worldwide": 9.04,
       "status": "playing"
     },
     {
       "id": "train",
       "title": "Train",
-      "indiaNet": 8.75,
-      "worldwide": 10.12,
+      "indiaNet": 8.73,
+      "worldwide": 10.11,
       "status": "playing"
     },
     {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
-      "indiaNet": 50.63,
-      "worldwide": 78.65,
+      "indiaNet": 50.77,
+      "worldwide": 79.4,
       "status": "playing"
     },
     {
