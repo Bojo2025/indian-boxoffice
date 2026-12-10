@@ -19,13 +19,13 @@ import {
   ramayanaJsonLd,
   renderRamayanaHubBody,
 } from "./render-ramayana-hub.mts";
-import { GTM_BODY, GTM_HEAD, adsTxt, bodyEnd } from "./site-chrome.mts";
+import { AD_CSS, GTM_BODY, GTM_HEAD, adBetween, adNative, adsTxt, adTop, bodyEnd } from "./site-chrome.mts";
 import { cleanFilm, isThinFilm, joinParts } from "./film-quality.mts";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const outDir = join(root, "docs");
 const SITE = "https://indian-boxoffice.com";
-const ASSET_VER = "20261208a";
+const ASSET_VER = "20261210a";
 const DESK_EMAIL = "desk@indian-boxoffice.com";
 const PUBLISHER_NAME = "Kevin Boyjonauth";
 const GITHUB_REPO = "https://github.com/Bojo2025/indian-boxoffice";
@@ -374,6 +374,7 @@ function shell(opts: {
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=${ASSET_VER}" />
   ${GTM_HEAD}
+  ${AD_CSS}
   ${allLd.map((ld) => `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`).join("\n  ")}
 </head>
 <body>
@@ -397,9 +398,10 @@ function shell(opts: {
       <a href="/contact/">Contact</a>
     </nav>
   </header>
+  ${adTop()}
   <main>
     ${crumbNav}
-    ${opts.body}
+    ${withAds(opts.body)}
   </main>
   <footer>
     <div class="wrap">
@@ -423,6 +425,16 @@ function shell(opts: {
 </body>
 </html>
 `;
+}
+
+/** 300x250 goes before the 2nd section of the body (else after it); the Native Banner goes under the content. */
+function withAds(body: string): string {
+  const idx: number[] = [];
+  const re = /<(section|article)\b/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(body))) idx.push(m.index);
+  const at = idx.length >= 2 ? idx[1] : body.length;
+  return `${body.slice(0, at)}${adBetween()}\n    ${body.slice(at)}\n    ${adNative()}`;
 }
 
 function movieUrl(slug: string): string {
@@ -1422,7 +1434,7 @@ function renderEditorialPolicyPage(): string {
       <p>If a day-wise row, lifetime total, or verdict label is wrong, email <a href="mailto:${DESK_EMAIL}">${esc(DESK_EMAIL)}</a> with the film, date, and expected correction. Material corrections are applied on the next successful publish after verification. We do not silently alter history without updating the live film page and, when relevant, noting the change in a later brief.</p>
 
       <h2>Advertising</h2>
-      <p>When advertising is shown (our advertising partner is Infolinks), ads are served by the ad network and are not editorial endorsements. Advertising partners do not decide Day 1 rankings, desk-report headlines, or verdict labels. Cookie disclosures live on the <a href="/privacy-policy/">privacy policy</a>.</p>
+      <p>When advertising is shown (our advertising partner is Adsterra), ads are served by the ad network and are not editorial endorsements. Advertising partners do not decide Day 1 rankings, desk-report headlines, or verdict labels. Cookie disclosures live on the <a href="/privacy-policy/">privacy policy</a>.</p>
 
       <h2>Conflicts &amp; independence</h2>
       <p>The desk does not accept payment to inflate or suppress a film’s reported collection. Studio or publicist outreach is treated as correspondence, not as a substitute for the consensus pipeline.</p>
@@ -1511,7 +1523,7 @@ function renderPrivacyPolicyPage(): string {
       <p>We use Google Analytics, loaded through Google Tag Manager, to understand how the site is used: which pages are opened, how long a visit lasts, and general device and location information. Google Analytics uses cookies and similar technologies for this measurement. It does not require an account on this site. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics Opt-out Browser Add-on</a>, and you can block or delete cookies in your browser.</p>
 
       <h2 id="cookies">Cookies and advertising</h2>
-      <p>This website does not use Google AdSense. Advertising on the site is provided by Infolinks, a third-party advertising network. When Infolinks ads are active, Infolinks and its partners may use cookies and similar technologies to show ads, measure their performance and prevent fraud. You can read how Infolinks handles data in the <a href="https://www.infolinks.com/privacy-policy/" rel="noopener">Infolinks privacy policy</a>, and you can opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a>.</p>
+      <p>Advertising on the site is provided by Adsterra, a third-party advertising network. When Adsterra ads are shown, Adsterra and its partners may use cookies and similar technologies to show ads, measure their performance and prevent fraud. You can read how Adsterra handles data in the <a href="https://adsterra.com/privacy-policy/" rel="noopener">Adsterra privacy policy</a>, and you can opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a>.</p>
 
       <h2>Cookie notice and consent</h2>
       <p>On your first visit, a cookie notice at the bottom of the page lets you accept or decline analytics cookies. Your choice is stored in your own browser (local storage) and is passed to Google Analytics through Google Consent Mode. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies stay off until you accept. You can change your choice at any time with the “Cookie settings” link in the footer of every page.</p>
@@ -1928,7 +1940,14 @@ function prerenderHomepage(pack: Pack) {
   if (!html.includes("googletagmanager.com/ns.html")) {
     html = html.replace("<body>", `<body>\n  ${GTM_BODY}`);
   }
-  // Cookie notice + Infolinks slot, just before </body>.
+  // Adsterra slots (homepage): strip old copies, then place them again.
+  html = html.replace(/\s*<!-- ibo:ad:(top|between|native) -->[\s\S]*?<!-- \/ibo:ad:\1 -->/g, "");
+  html = html.replace(/\s*<style id="ibo-ad-css">[\s\S]*?<\/style>/, "");
+  html = html.replace("</head>", `  ${AD_CSS}\n</head>`);
+  html = html.replace("</header>", `</header>\n  ${adTop()}`);
+  html = html.replace('<section id="desk-reports"', `${adBetween()}\n    <section id="desk-reports"`);
+  html = html.replace('<section id="now">', `${adNative()}\n    <section id="now">`);
+  // Cookie notice, just before </body>.
   html = html.replace(/\s*<!-- ibo:body-end -->[\s\S]*?<!-- \/ibo:body-end -->/, "");
   html = html.replace("</body>", `  ${bodyEnd()}\n</body>`);
 

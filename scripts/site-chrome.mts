@@ -1,26 +1,95 @@
 /**
  * Shared <head>/<body> pieces for every generated page and the homepage prerender.
- * Google AdSense has been removed from the site (Dec 2026). Advertising is Infolinks.
+ * Google AdSense and Infolinks are not used. Advertising is Adsterra.
  */
 
-// ── Infolinks ────────────────────────────────────────────────────────────────
-// Publisher ID 3450406 (account under review).
-// TODO(Kevin): paste the EXACT script from the Infolinks dashboard (Get Code / Integration)
-// into INFOLINKS_SNIPPET below. While it is empty, no Infolinks code is printed on any page.
-export const INFOLINKS_PUBLISHER_ID = "3450406";
-export const INFOLINKS_SNIPPET = ``;
-// TODO(Kevin): paste the exact ads.txt line(s) Infolinks gives you, one per array entry.
-export const INFOLINKS_ADS_TXT_LINES: string[] = [];
+// ── Adsterra (website ID 6268896, approved 10 Dec 2026) ─────────────────────
+// Ad code is pasted verbatim from the Adsterra dashboard (no popunder / social bar on purpose).
+// AdSense and Infolinks are NOT used on this site.
+export const ADSTERRA_WEBSITE_ID = "6268896";
+const AD_NATIVE = String.raw`<script async fetchpriority="high" data-cfasync="false" src="https://bancadeltempoidea.org/21/c6236a559aa2f22b81764f7f041d91b3"></script>
+<div id="container-c6236a559aa2f22b81764f7f041d91b3"></div>`;
+const AD_728 = String.raw`<script>
+  atOptions = {
+    'key' : '9980a5f502c4dcbb8d49074b91f76cc1',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bancadeltempoidea.org/22/9980a5f502c4dcbb8d49074b91f76cc1"></script>`;
+const AD_300 = String.raw`<script>
+  atOptions = {
+    'key' : 'de49a7946db3dff644eb6973166ae7da',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bancadeltempoidea.org/22/de49a7946db3dff644eb6973166ae7da"></script>`;
+const AD_320 = String.raw`<script>
+  atOptions = {
+    'key' : 'e84060f79f49e906c897d18e9a99f518',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bancadeltempoidea.org/22/e84060f79f49e906c897d18e9a99f518"></script>`;
+
+// Adsterra did not supply ads.txt lines. If the dashboard shows one, add it here (one string per line).
+export const ADSTERRA_ADS_TXT_LINES: string[] = [];
 
 export function adsTxt(): string {
   const lines = [
     "# ads.txt for indian-boxoffice.com",
-    "# Authorised digital sellers. Google AdSense was removed in December 2026.",
-    ...(INFOLINKS_ADS_TXT_LINES.length
-      ? ["# Infolinks", ...INFOLINKS_ADS_TXT_LINES]
-      : ["# Infolinks lines go here once the account is approved (see scripts/site-chrome.mts)."]),
+    "# Google AdSense and Infolinks are not used on this site.",
+    ...(ADSTERRA_ADS_TXT_LINES.length
+      ? ["# Adsterra", ...ADSTERRA_ADS_TXT_LINES]
+      : ["# No ad-network lines are listed: Adsterra supplied none."]),
   ];
   return `${lines.join("\n")}\n`;
+}
+
+/** Reserved slot sizes so ads never shift the layout. Inlined (no stylesheet upload needed). */
+export const AD_CSS = `<style id="ibo-ad-css">
+.ibo-ad{display:flex;justify-content:center;align-items:flex-start;margin:14px auto;max-width:100%;overflow:hidden;clear:both}
+.ibo-ad-728{width:728px;min-height:90px}
+.ibo-ad-320{width:320px;min-height:50px}
+.ibo-ad-300{width:300px;min-height:250px;margin:28px auto}
+.ibo-ad-native{width:100%;min-height:160px;margin:32px auto 8px;display:block}
+.ibo-ad-top{margin:0 auto}
+@media (max-width:767px){.ibo-ad-728{display:none}}
+@media (min-width:768px){.ibo-ad-320{display:none}}
+</style>`;
+
+/** Inline the verbatim snippet only when the viewport matches, so the hidden variant never loads. */
+function gated(media: string, snippet: string): string {
+  const js = JSON.stringify(snippet).replace(/<\//g, "<\\/");
+  return `<script>if(window.matchMedia("${media}").matches){document.write(${js});}</script>`;
+}
+
+/** Just under the header: 728x90 on desktop, 320x50 on mobile. */
+export function adTop(): string {
+  return `<!-- ibo:ad:top -->
+  <div class="ibo-ad ibo-ad-728 ibo-ad-top" aria-label="Advertisement">${gated("(min-width:768px)", AD_728)}</div>
+  <div class="ibo-ad ibo-ad-320 ibo-ad-top" aria-label="Advertisement">${gated("(max-width:767px)", AD_320)}</div>
+  <!-- /ibo:ad:top -->`;
+}
+/** 300x250 between sections (the layout has no sidebar). */
+export function adBetween(): string {
+  return `<!-- ibo:ad:between -->
+    <div class="ibo-ad ibo-ad-300" aria-label="Advertisement">${AD_300}</div>
+    <!-- /ibo:ad:between -->`;
+}
+/** Native Banner under the main content. */
+export function adNative(): string {
+  return `<!-- ibo:ad:native -->
+    <div class="ibo-ad ibo-ad-native" aria-label="Advertisement">${AD_NATIVE}</div>
+    <!-- /ibo:ad:native -->`;
 }
 
 // ── Google Tag Manager (Google Analytics only) with Consent Mode v2 ─────────
@@ -65,10 +134,9 @@ export const CONSENT_BANNER = `<div id="ibo-consent" role="dialog" aria-live="po
     })();
   </script>`;
 
-/** Everything that goes just before </body> on every page: cookie notice, then Infolinks. */
+/** Just before </body> on every page: the cookie notice. */
 export function bodyEnd(): string {
   return `<!-- ibo:body-end -->
   ${CONSENT_BANNER}
-  ${INFOLINKS_SNIPPET ? `<!-- Infolinks (publisher ${INFOLINKS_PUBLISHER_ID}) -->\n  ${INFOLINKS_SNIPPET}` : `<!-- Infolinks slot (publisher ${INFOLINKS_PUBLISHER_ID}): inactive until INFOLINKS_SNIPPET is set in scripts/site-chrome.mts -->`}
   <!-- /ibo:body-end -->`;
 }
