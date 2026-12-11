@@ -1,12 +1,12 @@
 {
   "kind": "desk-day",
   "briefDate": "2026-12-11",
-  "generatedAt": "2026-12-11T12:09:07.209Z",
-  "headline": "Ramayana Day 36: ₹1.95 Cr India nett",
-  "lede": "7:00 IST: Ramayana Day 35: ₹2.20 Cr India nett 13:00 IST: Ramayana Day 36: ₹1.95 Cr India nett",
-  "body": "## 7:00 IST — Last day\n\nThrough Day 36 the desk has Ramayana at ₹1,082.2 Cr India nett, ₹1,291.9 Cr India gross, ₹634.8 Cr overseas and ₹1,926.6 Cr worldwide. Worldwide is ₹73.38 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Hanuman Ansh at ₹13.00 Cr and Eetha at ₹5.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Koimoi is citing about ₹1,100.0 Cr, The Indian Express is citing about ₹1,900.0 Cr. The desk keeps ₹1,082.2 Cr India nett and ₹1,926.6 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.\n\n## 13:00 IST — Occupancy and bookings\n\nThrough Day 36 the desk has Ramayana at ₹1,082.2 Cr India nett, ₹1,291.9 Cr India gross, ₹634.8 Cr overseas and ₹1,926.6 Cr worldwide. Worldwide is ₹73.38 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.50 Cr and Vrushakarma at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,082.2 Cr India nett and ₹1,926.6 Cr worldwide. No producer-certified total is included.",
+  "generatedAt": "2026-12-11T17:08:58.640Z",
+  "headline": "Ramayana Day 37: ₹2.05 Cr India nett",
+  "lede": "7:00 IST: Ramayana Day 35: ₹2.20 Cr India nett 13:00 IST: Ramayana Day 36: ₹1.95 Cr India nett 20:00 IST: Ramayana Day 37: ₹2.05 Cr India nett",
+  "body": "## 7:00 IST — Last day\n\nThrough Day 36 the desk has Ramayana at ₹1,082.2 Cr India nett, ₹1,291.9 Cr India gross, ₹634.8 Cr overseas and ₹1,926.6 Cr worldwide. Worldwide is ₹73.38 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Hanuman Ansh at ₹13.00 Cr and Eetha at ₹5.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Koimoi is citing about ₹1,100.0 Cr, The Indian Express is citing about ₹1,900.0 Cr. The desk keeps ₹1,082.2 Cr India nett and ₹1,926.6 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.\n\n## 13:00 IST — Occupancy and bookings\n\nThrough Day 36 the desk has Ramayana at ₹1,082.2 Cr India nett, ₹1,291.9 Cr India gross, ₹634.8 Cr overseas and ₹1,926.6 Cr worldwide. Worldwide is ₹73.38 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.50 Cr and Vrushakarma at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,082.2 Cr India nett and ₹1,926.6 Cr worldwide. No producer-certified total is included.\n\n## 20:00 IST — Collections so far\n\nThrough Day 37 the desk has Ramayana at ₹1,084.2 Cr India nett, ₹1,294.3 Cr India gross, ₹635.5 Cr overseas and ₹1,929.8 Cr worldwide. Worldwide is ₹70.20 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹6.50 Cr and Maatrubhumi at ₹0.80 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Pinkvilla is citing about ₹1,031.0 Cr, The Indian Express is citing about ₹1,900.0 Cr, Hindustan Times is citing about ₹1,072.0 Cr. The desk keeps ₹1,084.2 Cr India nett and ₹1,929.8 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
   "citations": [],
-  "boardGeneratedAt": "2026-12-11T12:09:03.818Z",
+  "boardGeneratedAt": "2026-12-11T17:08:56.042Z",
   "model": "desk-report-v1",
   "editions": [
     {
@@ -33,6 +33,20 @@
       "body": "Through Day 36 the desk has Ramayana at ₹1,082.2 Cr India nett, ₹1,291.9 Cr India gross, ₹634.8 Cr overseas and ₹1,926.6 Cr worldwide. Worldwide is ₹73.38 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.50 Cr and Vrushakarma at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,082.2 Cr India nett and ₹1,926.6 Cr worldwide. No producer-certified total is included.",
       "citations": [],
       "boardGeneratedAt": "2026-12-11T12:09:03.818Z",
+      "model": "desk-report-v1",
+      "provisional": true,
+      "leadTitle": "Ramayana"
+    },
+    {
+      "kind": "desk-edition",
+      "slot": "evening",
+      "briefDate": "2026-12-11",
+      "generatedAt": "2026-12-11T17:08:58.640Z",
+      "headline": "Ramayana Day 37: ₹2.05 Cr India nett",
+      "lede": "Ramayana's Day 37 collection so far, on Friday, 11 December 2026, is ₹2.05 Cr India nett and ₹2.43 Cr India gross, +5.1% from Day 36's ₹1.95 Cr. That is across 2,882 shows at 13.4% occupancy. Updated 10:38 pm IST, and still a live estimate rather than the final drop.",
+      "body": "Through Day 37 the desk has Ramayana at ₹1,084.2 Cr India nett, ₹1,294.3 Cr India gross, ₹635.5 Cr overseas and ₹1,929.8 Cr worldwide. Worldwide is ₹70.20 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹6.50 Cr and Maatrubhumi at ₹0.80 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. Pinkvilla is citing about ₹1,031.0 Cr, The Indian Express is citing about ₹1,900.0 Cr, Hindustan Times is citing about ₹1,072.0 Cr. The desk keeps ₹1,084.2 Cr India nett and ₹1,929.8 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
+      "citations": [],
+      "boardGeneratedAt": "2026-12-11T17:08:56.042Z",
       "model": "desk-report-v1",
       "provisional": true,
       "leadTitle": "Ramayana"
