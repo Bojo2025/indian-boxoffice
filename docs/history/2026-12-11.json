@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T07:19:42.570Z",
+  "generatedAt": "2026-12-11T12:09:03.818Z",
   "films": [
     {
       "id": "toxic",
@@ -61,8 +61,8 @@
     {
       "id": "hanuman-ansh",
       "title": "Hanuman Ansh",
-      "indiaNet": 326.11,
-      "worldwide": 442.66,
+      "indiaNet": 343.05,
+      "worldwide": 453.52,
       "status": "late"
     },
     {
