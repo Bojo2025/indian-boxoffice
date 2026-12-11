@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T00:44:17.952Z",
+  "generatedAt": "2026-12-11T07:19:42.570Z",
   "films": [
     {
       "id": "toxic",
@@ -61,8 +61,8 @@
     {
       "id": "hanuman-ansh",
       "title": "Hanuman Ansh",
-      "indiaNet": 343.05,
-      "worldwide": 453.52,
+      "indiaNet": 326.11,
+      "worldwide": 442.66,
       "status": "late"
     },
     {
@@ -236,15 +236,15 @@
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 8.69,
-      "worldwide": 9.99,
+      "indiaNet": 8.72,
+      "worldwide": 10.01,
       "status": "playing"
     },
     {
       "id": "train",
       "title": "Train",
       "indiaNet": 9.4,
-      "worldwide": 10.86,
+      "worldwide": 10.87,
       "status": "playing"
     },
     {
