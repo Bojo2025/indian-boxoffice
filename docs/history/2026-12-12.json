@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T07:15:25.805Z",
+  "generatedAt": "2026-12-12T16:05:38.876Z",
   "films": [
     {
       "id": "toxic",
@@ -26,8 +26,8 @@
     {
       "id": "irumudi",
       "title": "Irumudi",
-      "indiaNet": 194.55,
-      "worldwide": 246.88,
+      "indiaNet": 103.5,
+      "worldwide": 145.45,
       "status": "playing"
     },
     {
@@ -110,9 +110,9 @@
     {
       "id": "dhurandhar",
       "title": "Dhurandhar: The Revenge",
-      "indiaNet": 1095,
+      "indiaNet": 1108.09,
       "worldwide": 1820,
-      "status": "closed"
+      "status": "playing"
     },
     {
       "id": "border-2",
@@ -206,31 +206,31 @@
       "status": "playing"
     },
     {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "indiaNet": 1.85,
+      "worldwide": 3.31,
+      "status": "playing"
+    },
+    {
       "id": "vrushakarma",
       "title": "Vrushakarma",
       "indiaNet": 41.75,
-      "worldwide": 54.65,
+      "worldwide": 60.6,
       "status": "playing"
     },
     {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 25.18,
-      "worldwide": 49.15,
-      "status": "playing"
-    },
-    {
-      "id": "idupu-kayitham",
-      "title": "Idupu Kayitham",
-      "indiaNet": 1.6,
-      "worldwide": 1.86,
+      "indiaNet": 25.2,
+      "worldwide": 52.07,
       "status": "playing"
     },
     {
       "id": "mr-bhaarath",
       "title": "Mr Bhaarath",
-      "indiaNet": 0.85,
-      "worldwide": 1,
+      "indiaNet": 0.9,
+      "worldwide": 1.06,
       "status": "playing"
     },
     {
@@ -258,7 +258,7 @@
       "id": "train",
       "title": "Train",
       "indiaNet": 9.7,
-      "worldwide": 11.21,
+      "worldwide": 9.7,
       "status": "playing"
     },
     {
