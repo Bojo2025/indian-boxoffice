@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T02:01:57.769Z",
+  "generatedAt": "2026-12-14T05:20:41.346Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 86,
-      "worldwide": 114.39,
+      "indiaNet": 86.25,
+      "worldwide": 114.69,
       "status": "playing"
     },
     {
@@ -243,8 +243,8 @@
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 11.77,
-      "worldwide": 13.52,
+      "indiaNet": 11.86,
+      "worldwide": 13.63,
       "status": "playing"
     },
     {
@@ -290,13 +290,6 @@
       "status": "playing"
     },
     {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 10.48,
-      "worldwide": 12.09,
-      "status": "playing"
-    },
-    {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
       "indiaNet": 52.18,
@@ -308,6 +301,13 @@
       "title": "Hail Mary",
       "indiaNet": 14.08,
       "worldwide": 16.29,
+      "status": "playing"
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 10.2,
+      "worldwide": 11.79,
       "status": "playing"
     },
     {
