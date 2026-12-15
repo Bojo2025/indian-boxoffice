@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T04:06:57.833Z",
+  "generatedAt": "2026-12-15T11:42:31.903Z",
   "films": [
     {
       "id": "toxic",
@@ -208,8 +208,8 @@
     {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1095.15,
-      "worldwide": 1946.38,
+      "indiaNet": 1095.05,
+      "worldwide": 1946.28,
       "status": "playing"
     },
     {
@@ -255,13 +255,6 @@
       "status": "playing"
     },
     {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 10.6,
-      "worldwide": 12.24,
-      "status": "playing"
-    },
-    {
       "id": "alias-rukmini",
       "title": "Alias Rukmini",
       "indiaNet": 13.88,
@@ -273,6 +266,13 @@
       "title": "Sadhak Bamakhyapa",
       "indiaNet": 11.76,
       "worldwide": 13.16,
+      "status": "playing"
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 10.44,
+      "worldwide": 12.06,
       "status": "playing"
     },
     {
