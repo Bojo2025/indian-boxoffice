@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T20:54:02.135Z",
+  "generatedAt": "2026-12-16T03:15:27.048Z",
   "films": [
     {
       "id": "toxic",
@@ -307,7 +307,7 @@
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
       "indiaNet": 52.42,
-      "worldwide": 80.1,
+      "worldwide": 52.42,
       "status": "playing"
     },
     {

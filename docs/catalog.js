@@ -1,7 +1,7 @@
 window.IBO_CATALOG = {
-  "generatedAt": "2026-12-15T20:54:02.135Z",
+  "generatedAt": "2026-12-16T03:15:27.048Z",
   "deskDate": "2026-12-16",
-  "comparedTo": "2026-12-15",
+  "comparedTo": "2026-12-16 prior",
   "mode": "server-consensus",
   "spine": [
     "sacnilk",
@@ -12,20 +12,20 @@ window.IBO_CATALOG = {
   "health": {
     "hardFail": false,
     "alerts": [
-      "koimoi failed: HTTP 403 (streak 388)",
-      "koimoi has failed 388 consecutive publishes",
-      "boi failed: HTTP 403 (streak 249)",
-      "boi has failed 249 consecutive publishes"
+      "koimoi failed: HTTP 403 (streak 389)",
+      "koimoi has failed 389 consecutive publishes",
+      "boi failed: HTTP 403 (streak 250)",
+      "boi has failed 250 consecutive publishes"
     ],
     "spine": {
       "sacnilk": {
         "ok": true,
         "streakFail": 0,
-        "detail": "1691 collection rows from 20 live pulls, 1 page(s) missed"
+        "detail": "1665 collection rows from 20 live pulls, 1 page(s) missed"
       },
       "koimoi": {
         "ok": false,
-        "streakFail": 388,
+        "streakFail": 389,
         "detail": "HTTP 403"
       },
       "hungama": {
@@ -35,7 +35,7 @@ window.IBO_CATALOG = {
       },
       "boi": {
         "ok": false,
-        "streakFail": 249,
+        "streakFail": 250,
         "detail": "HTTP 403"
       }
     }
@@ -3581,8 +3581,7 @@ window.IBO_CATALOG = {
       "trackedThroughDay": 132,
       "liveSources": [
         "sacnilk",
-        "hungama",
-        "wikipedia"
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -5290,8 +5289,7 @@ window.IBO_CATALOG = {
       "trackedThroughDay": 104,
       "liveSources": [
         "sacnilk",
-        "hungama",
-        "wikipedia"
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -9577,8 +9575,7 @@ window.IBO_CATALOG = {
       "trackedThroughDay": 273,
       "liveSources": [
         "sacnilk",
-        "hungama",
-        "wikipedia"
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -10785,8 +10782,7 @@ window.IBO_CATALOG = {
       "trackedThroughDay": 328,
       "liveSources": [
         "sacnilk",
-        "hungama",
-        "wikipedia"
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -11486,11 +11482,10 @@ window.IBO_CATALOG = {
       "overseas": 52.9,
       "worldwide": 341.9,
       "lastDayNet": 0.01,
-      "trackedThroughDay": 265,
+      "trackedThroughDay": 71,
       "liveSources": [
         "sacnilk",
-        "hungama",
-        "wikipedia"
+        "hungama"
       ],
       "deltaNet": 0,
       "deltaWw": 0,
@@ -15301,8 +15296,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 6.25,
-      "deltaWw": 7.85,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-05",
@@ -15475,8 +15470,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 2.3,
-      "deltaWw": 2.93,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-12",
@@ -15565,8 +15560,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 1.7,
-      "deltaWw": 2.52,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-06",
@@ -16087,8 +16082,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.95,
-      "deltaWw": 1.2,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-05",
@@ -16261,8 +16256,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.67,
-      "deltaWw": 1.02,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-04",
@@ -16447,8 +16442,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.59,
-      "deltaWw": 0.66,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-11",
@@ -16516,11 +16511,11 @@ window.IBO_CATALOG = {
       "id": "maatrubhumi",
       "slug": "Battle_of_Galwan_2026",
       "title": "Maatrubhumi",
-      "language": "Hindi",
+      "language": "",
       "industry": "",
-      "director": "Apoorva Lakhia",
-      "starring": "Salman Khan, Chitrangada Singh, Ankur Bhatia, Zeyn Shaw",
-      "releaseDate": "2026-12-04",
+      "director": "—",
+      "starring": "—",
+      "releaseDate": "2026-12-05",
       "budgetCr": null,
       "synopsis": "",
       "rating": null,
@@ -16537,7 +16532,7 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.55,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
@@ -16711,8 +16706,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.55,
-      "deltaWw": 0.63,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-12",
@@ -16801,8 +16796,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.43,
-      "deltaWw": 0.48,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-05",
@@ -16975,8 +16970,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.32,
-      "deltaWw": 0.35,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-20",
@@ -17317,8 +17312,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.29,
-      "deltaWw": 0.33,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-05",
@@ -17491,8 +17486,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.26,
-      "deltaWw": 0.3,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -17749,7 +17744,7 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.24,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
@@ -17923,8 +17918,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.23,
-      "deltaWw": 0.26,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-12",
@@ -18013,8 +18008,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.14,
-      "deltaWw": 0.15,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -18283,7 +18278,7 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.13,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
@@ -18520,11 +18515,11 @@ window.IBO_CATALOG = {
       "id": "aakasamlo-oka-tara",
       "slug": "Aakasamlo_Oka_Tara_2026",
       "title": "Aakasamlo Oka Tara",
-      "language": "Telugu",
+      "language": "",
       "industry": "",
       "director": "—",
-      "starring": "Dulquer Salmaan, Satvika Veeravalli, Shruthi Haasan, Ruhani Sharma",
-      "releaseDate": "2026-11-20",
+      "starring": "—",
+      "releaseDate": "2026-11-21",
       "budgetCr": null,
       "synopsis": "",
       "rating": null,
@@ -18533,16 +18528,16 @@ window.IBO_CATALOG = {
       "posterKey": "aakasamlo-oka-tara",
       "poster": "./posters/hero-cinema.jpg",
       "indiaNet": 52.42,
-      "indiaGross": 60.75,
-      "overseas": 20.7,
-      "worldwide": 80.1,
+      "indiaGross": 0,
+      "overseas": 0,
+      "worldwide": 52.42,
       "lastDayNet": 0.13,
       "trackedThroughDay": 26,
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.13,
-      "deltaWw": 0,
+      "deltaNet": -52.29,
+      "deltaWw": -79.97,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -18848,13 +18843,13 @@ window.IBO_CATALOG = {
           "reportDate": "2026-12-16",
           "dayNumber": 26,
           "indiaNet": 0.13,
-          "indiaGross": 0.15,
+          "indiaGross": 0,
           "overseas": 0,
           "worldwide": 0,
-          "netChangePct": 18.18,
+          "netChangePct": null,
           "disagreementPct": 0,
-          "screens": 343,
-          "occupancy": 16
+          "screens": null,
+          "occupancy": null
         }
       ]
     },
@@ -18883,8 +18878,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.12,
-      "deltaWw": 0.13,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-11",
@@ -18973,11 +18968,11 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.11,
+      "deltaNet": 0,
       "deltaWw": 0,
       "dayWise": [
         {
-          "reportDate": "2026-11-27",
+          "reportDate": "2026-11-28",
           "dayNumber": 1,
           "indiaNet": 3.65,
           "indiaGross": 4.3,
@@ -18989,7 +18984,7 @@ window.IBO_CATALOG = {
           "occupancy": 12
         },
         {
-          "reportDate": "2026-11-28",
+          "reportDate": "2026-11-29",
           "dayNumber": 2,
           "indiaNet": 4.35,
           "indiaGross": 5.2,
@@ -19001,7 +18996,7 @@ window.IBO_CATALOG = {
           "occupancy": 15
         },
         {
-          "reportDate": "2026-11-29",
+          "reportDate": "2026-11-30",
           "dayNumber": 3,
           "indiaNet": 5,
           "indiaGross": 5.95,
@@ -19013,7 +19008,7 @@ window.IBO_CATALOG = {
           "occupancy": 18
         },
         {
-          "reportDate": "2026-11-30",
+          "reportDate": "2026-12-01",
           "dayNumber": 4,
           "indiaNet": 2.15,
           "indiaGross": 2.5,
@@ -19025,7 +19020,7 @@ window.IBO_CATALOG = {
           "occupancy": 11
         },
         {
-          "reportDate": "2026-12-01",
+          "reportDate": "2026-12-02",
           "dayNumber": 5,
           "indiaNet": 2.35,
           "indiaGross": 2.7,
@@ -19037,7 +19032,7 @@ window.IBO_CATALOG = {
           "occupancy": 16
         },
         {
-          "reportDate": "2026-12-02",
+          "reportDate": "2026-12-03",
           "dayNumber": 6,
           "indiaNet": 1.75,
           "indiaGross": 2.05,
@@ -19049,7 +19044,7 @@ window.IBO_CATALOG = {
           "occupancy": 10
         },
         {
-          "reportDate": "2026-12-03",
+          "reportDate": "2026-12-04",
           "dayNumber": 7,
           "indiaNet": 1.5,
           "indiaGross": 1.75,
@@ -19061,7 +19056,7 @@ window.IBO_CATALOG = {
           "occupancy": 9
         },
         {
-          "reportDate": "2026-12-04",
+          "reportDate": "2026-12-05",
           "dayNumber": 8,
           "indiaNet": 0.3,
           "indiaGross": 0.35,
@@ -19073,7 +19068,7 @@ window.IBO_CATALOG = {
           "occupancy": 12
         },
         {
-          "reportDate": "2026-12-05",
+          "reportDate": "2026-12-06",
           "dayNumber": 9,
           "indiaNet": 0.45,
           "indiaGross": 0.53,
@@ -19085,7 +19080,7 @@ window.IBO_CATALOG = {
           "occupancy": 16
         },
         {
-          "reportDate": "2026-12-06",
+          "reportDate": "2026-12-07",
           "dayNumber": 10,
           "indiaNet": 0.57,
           "indiaGross": 0.68,
@@ -19097,7 +19092,7 @@ window.IBO_CATALOG = {
           "occupancy": 21
         },
         {
-          "reportDate": "2026-12-07",
+          "reportDate": "2026-12-08",
           "dayNumber": 11,
           "indiaNet": 0.25,
           "indiaGross": 0.3,
@@ -19109,7 +19104,7 @@ window.IBO_CATALOG = {
           "occupancy": 11
         },
         {
-          "reportDate": "2026-12-08",
+          "reportDate": "2026-12-09",
           "dayNumber": 12,
           "indiaNet": 0.28,
           "indiaGross": 0.32,
@@ -19121,7 +19116,7 @@ window.IBO_CATALOG = {
           "occupancy": 18
         },
         {
-          "reportDate": "2026-12-09",
+          "reportDate": "2026-12-10",
           "dayNumber": 13,
           "indiaNet": 0.2,
           "indiaGross": 0.23,
@@ -19133,7 +19128,7 @@ window.IBO_CATALOG = {
           "occupancy": 10
         },
         {
-          "reportDate": "2026-12-10",
+          "reportDate": "2026-12-11",
           "dayNumber": 14,
           "indiaNet": 0.2,
           "indiaGross": 0.23,
@@ -19145,7 +19140,7 @@ window.IBO_CATALOG = {
           "occupancy": 10
         },
         {
-          "reportDate": "2026-12-11",
+          "reportDate": "2026-12-12",
           "dayNumber": 15,
           "indiaNet": 0.1,
           "indiaGross": 0.12,
@@ -19157,7 +19152,7 @@ window.IBO_CATALOG = {
           "occupancy": 9
         },
         {
-          "reportDate": "2026-12-12",
+          "reportDate": "2026-12-13",
           "dayNumber": 16,
           "indiaNet": 0.17,
           "indiaGross": 0.2,
@@ -19169,7 +19164,7 @@ window.IBO_CATALOG = {
           "occupancy": 11
         },
         {
-          "reportDate": "2026-12-13",
+          "reportDate": "2026-12-14",
           "dayNumber": 17,
           "indiaNet": 0.2,
           "indiaGross": 0.24,
@@ -19181,7 +19176,7 @@ window.IBO_CATALOG = {
           "occupancy": 13
         },
         {
-          "reportDate": "2026-12-14",
+          "reportDate": "2026-12-15",
           "dayNumber": 18,
           "indiaNet": 0.1,
           "indiaGross": 0.12,
@@ -19193,7 +19188,7 @@ window.IBO_CATALOG = {
           "occupancy": 8
         },
         {
-          "reportDate": "2026-12-15",
+          "reportDate": "2026-12-16",
           "dayNumber": 19,
           "indiaNet": 0.11,
           "indiaGross": 0.13,
@@ -19231,8 +19226,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.05,
-      "deltaWw": 0.05,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -19573,8 +19568,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.05,
-      "deltaWw": 0.05,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-11",
@@ -19663,8 +19658,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.04,
-      "deltaWw": 0.04,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-21",
@@ -20005,8 +20000,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.04,
-      "deltaWw": 0.04,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -20263,8 +20258,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.04,
-      "deltaWw": 0.04,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -20521,8 +20516,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.04,
-      "deltaWw": 0.04,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-04",
@@ -20695,8 +20690,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.03,
-      "deltaWw": 0.03,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-20",
@@ -21037,8 +21032,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": null,
-      "deltaWw": null,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-27",
@@ -21283,8 +21278,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.03,
-      "deltaWw": 0.03,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-11",
@@ -21373,8 +21368,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.03,
-      "deltaWw": 0.03,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-11",
@@ -21463,8 +21458,8 @@ window.IBO_CATALOG = {
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.02,
-      "deltaWw": 0.02,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-13",
@@ -21867,67 +21862,18 @@ window.IBO_CATALOG = {
   ],
   "changes": [
     {
-      "id": "eetha",
-      "title": "Eetha",
-      "text": "Eetha: WW +₹7.85 Cr, India net +₹6.25 Cr since 2026-12-15",
-      "deltaNet": 6.25,
-      "deltaWw": 7.85
-    },
-    {
-      "id": "idupu-kayitham",
-      "title": "Idupu Kayitham",
-      "text": "Idupu Kayitham: WW +₹2.93 Cr, India net +₹2.3 Cr since 2026-12-15",
-      "deltaNet": 2.3,
-      "deltaWw": 2.93
-    },
-    {
-      "id": "ramayana",
-      "title": "Ramayana",
-      "text": "Ramayana: WW +₹2.52 Cr, India net +₹1.7 Cr since 2026-12-15",
-      "deltaNet": 1.7,
-      "deltaWw": 2.52
-    },
-    {
-      "id": "vrushakarma",
-      "title": "Vrushakarma",
-      "text": "Vrushakarma: WW +₹1.2 Cr, India net +₹0.95 Cr since 2026-12-15",
-      "deltaNet": 0.95,
-      "deltaWw": 1.2
-    },
-    {
-      "id": "mayan-beyond-the-shadows",
-      "title": "Mayan - Beyond The Shadows",
-      "text": "Mayan - Beyond The Shadows: WW +₹1.02 Cr, India net +₹0.67 Cr since 2026-12-15",
-      "deltaNet": 0.67,
-      "deltaWw": 1.02
-    },
-    {
-      "id": "hubballi-hunters",
-      "title": "Hubballi Hunters",
-      "text": "Hubballi Hunters: WW +₹0.66 Cr, India net +₹0.59 Cr since 2026-12-15",
-      "deltaNet": 0.59,
-      "deltaWw": 0.66
-    },
-    {
-      "id": "mr-bhaarath",
-      "title": "Mr Bhaarath",
-      "text": "Mr Bhaarath: WW +₹0.63 Cr, India net +₹0.55 Cr since 2026-12-15",
-      "deltaNet": 0.55,
-      "deltaWw": 0.63
-    },
-    {
-      "id": "maatrubhumi",
-      "title": "Maatrubhumi",
-      "text": "Maatrubhumi: India net +₹0.55 Cr since 2026-12-15",
-      "deltaNet": 0.55,
-      "deltaWw": 0
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "text": "Aakasamlo Oka Tara: WW ₹-79.97 Cr, India net ₹-52.29 Cr since 2026-12-16 prior",
+      "deltaNet": -52.29,
+      "deltaWw": -79.97
     }
   ],
   "logs": [
     {
       "sourceId": "sacnilk",
       "status": "ok",
-      "detail": "1691 collection rows from 20 live pulls, 1 page(s) missed"
+      "detail": "1665 collection rows from 20 live pulls, 1 page(s) missed"
     },
     {
       "sourceId": "hungama",
@@ -21955,14 +21901,14 @@ window.IBO_CATALOG = {
       "detail": "HTTP 403"
     },
     {
-      "sourceId": "wikipedia",
-      "status": "ok",
-      "detail": "5 collection rows from 1 live pull"
-    },
-    {
       "sourceId": "boi",
       "status": "blocked",
       "detail": "HTTP 403"
+    },
+    {
+      "sourceId": "wikipedia",
+      "status": "blocked",
+      "detail": "HTTP 429"
     }
   ],
   "headlines": [
@@ -21970,166 +21916,138 @@ window.IBO_CATALOG = {
       "sourceId": "sacnilk",
       "title": "Drishyam 3: The Conclusion: Sacnilk 64 days, India net ₹381.32 Cr",
       "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:08.615Z",
+      "publishedAt": "2026-12-16T03:14:16.882Z",
       "summary": "Live day-wise pull. Last day 64. WW ₹589.65 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Ramayana: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:08.682Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.7 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Hanuman Ansh: Sacnilk 114 days, India net ₹343.05 Cr",
       "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:08.811Z",
+      "publishedAt": "2026-12-16T03:14:16.897Z",
       "summary": "Live day-wise pull. Last day 119. WW ₹453.52 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
+      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-16T03:14:17.161Z",
+      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Vrushakarma: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/vrushakarma_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-16T03:14:17.315Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.95 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Ramayana: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-16T03:14:17.366Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.7 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Eetha: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/eetha_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:08.841Z",
+      "publishedAt": "2026-12-16T03:14:17.932Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹6.25 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Idupu Kayitham: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/idupu_kayitham_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:09.314Z",
+      "publishedAt": "2026-12-16T03:14:17.942Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹2.3 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
       "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:09.546Z",
+      "publishedAt": "2026-12-16T03:14:18.000Z",
       "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Mayan - Beyond The Shadows: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/mayan__beyond_the_shadows_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:10.040Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.67 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
       "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:10.218Z",
+      "publishedAt": "2026-12-16T03:14:18.148Z",
       "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Maatrubhumi: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/battle_of_galwan_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:10.588Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.55 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Vrushakarma: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/vrushakarma_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:10.602Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.95 Cr."
+      "title": "Mayan - Beyond The Shadows: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/mayan__beyond_the_shadows_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-16T03:14:18.491Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.67 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Hubballi Hunters: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/hubballi_hunters_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:10.617Z",
+      "publishedAt": "2026-12-16T03:14:18.749Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹0.59 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Mr Bhaarath: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/mr_bhaarath_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:11.293Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.55 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
       "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:11.670Z",
+      "publishedAt": "2026-12-16T03:14:18.857Z",
       "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Train: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/train_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:11.899Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.29 Cr."
+      "title": "Maatrubhumi: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/battle_of_galwan_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-16T03:14:28.548Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.55 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Mirzapur: The Movie: Sacnilk 61 days, India net ₹230.64 Cr",
-      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-15T20:53:12.231Z",
-      "summary": "Live day-wise pull. Last day 62. WW ₹339.91 Cr."
+      "title": "Irumudi: Sacnilk 70 days, India net ₹194.55 Cr",
+      "url": "https://www.sacnilk.com/news/irumudi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-16T03:14:28.826Z",
+      "summary": "Live day-wise pull. Last day 104. WW ₹246.88 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Mr Bhaarath: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/mr_bhaarath_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-16T03:14:29.123Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.55 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Makkal Kaavalan: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/makkal_kaavalan_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-15T20:53:12.296Z",
+      "publishedAt": "2026-12-16T03:14:29.431Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹0.43 Cr."
     }
   ],
   "morningBrief": {
     "kind": "desk-day",
-    "briefDate": "2026-12-15",
-    "generatedAt": "2026-12-15T20:54:05.567Z",
+    "briefDate": "2026-12-16",
+    "generatedAt": "2026-12-16T03:15:30.146Z",
     "headline": "Ramayana Day 40: ₹1.40 Cr India nett",
-    "lede": "7:00 IST: Ramayana Day 39: ₹5.10 Cr India nett 13:00 IST: Ramayana Day 40: ₹1.40 Cr India nett 20:00 IST: Ramayana Day 40: ₹1.40 Cr India nett",
-    "body": "## 7:00 IST — Last day\n\nThrough Day 40 the desk has Ramayana at ₹1,095.2 Cr India nett, ₹1,307.4 Cr India gross, ₹639.0 Cr overseas and ₹1,946.4 Cr worldwide. Worldwide is ₹53.62 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.25 Cr and Idupu Kayitham at ₹2.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. India Today is citing about ₹1,950.0 Cr, Moneycontrol.com is citing about ₹1,084.2 Cr. The desk keeps ₹1,095.2 Cr India nett and ₹1,946.4 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.\n\n## 13:00 IST — Occupancy and bookings\n\nThrough Day 40 the desk has Ramayana at ₹1,095.1 Cr India nett, ₹1,307.3 Cr India gross, ₹639.0 Cr overseas and ₹1,946.3 Cr worldwide. Worldwide is ₹53.72 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.25 Cr and Idupu Kayitham at ₹2.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The Times of India is citing about ₹1,924.0 Cr. The desk keeps ₹1,095.1 Cr India nett and ₹1,946.3 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.\n\n## 20:00 IST — Collections so far\n\nThrough Day 41 the desk has Ramayana at ₹1,096.8 Cr India nett, ₹1,309.3 Cr India gross, ₹639.5 Cr overseas and ₹1,948.8 Cr worldwide. Worldwide is ₹51.20 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹6.25 Cr and Idupu Kayitham at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The Times of India is citing about ₹1,924.0 Cr. The desk keeps ₹1,096.8 Cr India nett and ₹1,948.8 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
+    "lede": "7:00 IST: Ramayana Day 40: ₹1.40 Cr India nett",
+    "body": "## 7:00 IST — Last day\n\nThrough Day 41 the desk has Ramayana at ₹1,096.8 Cr India nett, ₹1,309.3 Cr India gross, ₹639.5 Cr overseas and ₹1,948.8 Cr worldwide. Worldwide is ₹51.20 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹6.25 Cr and Idupu Kayitham at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The Times of India is citing about ₹1,924.0 Cr. The desk keeps ₹1,096.8 Cr India nett and ₹1,948.8 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
     "citations": [],
-    "boardGeneratedAt": "2026-12-15T20:54:02.135Z",
+    "boardGeneratedAt": "2026-12-16T03:15:27.048Z",
     "model": "desk-report-v1",
     "editions": [
       {
         "kind": "desk-edition",
         "slot": "morning",
-        "briefDate": "2026-12-15",
-        "generatedAt": "2026-12-15T04:07:00.575Z",
-        "headline": "Ramayana Day 39: ₹5.10 Cr India nett",
-        "lede": "Ramayana closed Day 39 on Monday, 14 December 2026 at ₹5.10 Cr India nett and ₹6.10 Cr India gross, +17.2% from Day 38's ₹4.35 Cr. That day played on 3,113 shows at 30.3% occupancy. This is the closed day on the desk, not a live estimate.",
-        "body": "Through Day 40 the desk has Ramayana at ₹1,095.2 Cr India nett, ₹1,307.4 Cr India gross, ₹639.0 Cr overseas and ₹1,946.4 Cr worldwide. Worldwide is ₹53.62 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.25 Cr and Idupu Kayitham at ₹2.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. India Today is citing about ₹1,950.0 Cr, Moneycontrol.com is citing about ₹1,084.2 Cr. The desk keeps ₹1,095.2 Cr India nett and ₹1,946.4 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
-        "citations": [],
-        "boardGeneratedAt": "2026-12-15T04:06:57.833Z",
-        "model": "desk-report-v1",
-        "provisional": false,
-        "leadTitle": "Ramayana"
-      },
-      {
-        "kind": "desk-edition",
-        "slot": "midday",
-        "briefDate": "2026-12-15",
-        "generatedAt": "2026-12-15T11:42:35.237Z",
+        "briefDate": "2026-12-16",
+        "generatedAt": "2026-12-16T03:15:30.146Z",
         "headline": "Ramayana Day 40: ₹1.40 Cr India nett",
-        "lede": "Ramayana on Day 40 (Tuesday, 15 December 2026) is at ₹1.40 Cr India nett and ₹1.68 Cr India gross, -72.6% from Day 39's ₹5.10 Cr. The board has 3,000 shows at 11.3% occupancy. Trade notes mention advance bookings, but no separate booking total is published here. The day is still open, so this is not the final figure.",
-        "body": "Through Day 40 the desk has Ramayana at ₹1,095.1 Cr India nett, ₹1,307.3 Cr India gross, ₹639.0 Cr overseas and ₹1,946.3 Cr worldwide. Worldwide is ₹53.72 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹5.25 Cr and Idupu Kayitham at ₹2.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The Times of India is citing about ₹1,924.0 Cr. The desk keeps ₹1,095.1 Cr India nett and ₹1,946.3 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
-        "citations": [],
-        "boardGeneratedAt": "2026-12-15T11:42:31.903Z",
-        "model": "desk-report-v1",
-        "provisional": true,
-        "leadTitle": "Ramayana"
-      },
-      {
-        "kind": "desk-edition",
-        "slot": "evening",
-        "briefDate": "2026-12-15",
-        "generatedAt": "2026-12-15T20:54:05.567Z",
-        "headline": "Ramayana Day 40: ₹1.40 Cr India nett",
-        "lede": "Ramayana's Day 40 collection so far, on Tuesday, 15 December 2026, is ₹1.40 Cr India nett and ₹1.68 Cr India gross, -72.6% from Day 39's ₹5.10 Cr. That is across 3,000 shows at 11.3% occupancy. Updated 02:24 am IST, and still a live estimate rather than the final drop.",
+        "lede": "Ramayana closed Day 40 on Tuesday, 15 December 2026 at ₹1.40 Cr India nett and ₹1.68 Cr India gross, -72.6% from Day 39's ₹5.10 Cr. That day played on 3,000 shows at 11.3% occupancy. This is the closed day on the desk, not a live estimate.",
         "body": "Through Day 41 the desk has Ramayana at ₹1,096.8 Cr India nett, ₹1,309.3 Cr India gross, ₹639.5 Cr overseas and ₹1,948.8 Cr worldwide. Worldwide is ₹51.20 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, Eetha at ₹6.25 Cr and Idupu Kayitham at ₹2.30 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The Times of India is citing about ₹1,924.0 Cr. The desk keeps ₹1,096.8 Cr India nett and ₹1,948.8 Cr worldwide, and does not blend those reports into its own total. No producer-certified total is included.",
         "citations": [],
-        "boardGeneratedAt": "2026-12-15T20:54:02.135Z",
+        "boardGeneratedAt": "2026-12-16T03:15:27.048Z",
         "model": "desk-report-v1",
-        "provisional": true,
+        "provisional": false,
         "leadTitle": "Ramayana"
       }
     ]
