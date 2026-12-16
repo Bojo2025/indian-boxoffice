@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:15:27.048Z",
+  "generatedAt": "2026-12-16T07:02:26.421Z",
   "films": [
     {
       "id": "toxic",
@@ -250,8 +250,8 @@
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 12.73,
-      "worldwide": 14.61,
+      "indiaNet": 12.72,
+      "worldwide": 14.6,
       "status": "playing"
     },
     {
@@ -259,13 +259,6 @@
       "title": "Sadhak Bamakhyapa",
       "indiaNet": 12.08,
       "worldwide": 13.51,
-      "status": "playing"
-    },
-    {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 10.73,
-      "worldwide": 12.39,
       "status": "playing"
     },
     {
@@ -290,6 +283,13 @@
       "status": "playing"
     },
     {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 10.64,
+      "worldwide": 12.29,
+      "status": "playing"
+    },
+    {
       "id": "hail-mary",
       "title": "Hail Mary",
       "indiaNet": 14.35,
@@ -307,7 +307,7 @@
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
       "indiaNet": 52.42,
-      "worldwide": 52.42,
+      "worldwide": 80.1,
       "status": "playing"
     },
     {
