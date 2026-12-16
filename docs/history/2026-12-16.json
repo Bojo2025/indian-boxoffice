@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T07:11:22.819Z",
+  "generatedAt": "2026-12-16T12:54:33.584Z",
   "films": [
     {
       "id": "toxic",
@@ -223,7 +223,7 @@
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
       "indiaNet": 31.27,
-      "worldwide": 63.1,
+      "worldwide": 63.9,
       "status": "playing"
     },
     {
@@ -271,8 +271,8 @@
     {
       "id": "alias-rukmini",
       "title": "Alias Rukmini",
-      "indiaNet": 14.12,
-      "worldwide": 18.44,
+      "indiaNet": 14.38,
+      "worldwide": 21.1,
       "status": "playing"
     },
     {
