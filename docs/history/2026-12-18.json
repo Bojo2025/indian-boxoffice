@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T19:18:40.416Z",
+  "generatedAt": "2026-12-17T22:54:13.451Z",
   "films": [
     {
       "id": "toxic",
@@ -227,10 +227,31 @@
       "status": "playing"
     },
     {
+      "id": "hubballi-hunters",
+      "title": "Hubballi Hunters",
+      "indiaNet": 3.36,
+      "worldwide": 3.76,
+      "status": "playing"
+    },
+    {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1098.3,
       "worldwide": 1951.15,
+      "status": "playing"
+    },
+    {
+      "id": "sadhak-bamakhyapa",
+      "title": "Sadhak Bamakhyapa",
+      "indiaNet": 12.64,
+      "worldwide": 14.13,
+      "status": "playing"
+    },
+    {
+      "id": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "indiaNet": 5.74,
+      "worldwide": 6.65,
       "status": "playing"
     },
     {
@@ -241,10 +262,143 @@
       "status": "playing"
     },
     {
+      "id": "alias-rukmini",
+      "title": "Alias Rukmini",
+      "indiaNet": 14.72,
+      "worldwide": 21.23,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 13.22,
+      "worldwide": 15.17,
+      "status": "playing"
+    },
+    {
+      "id": "arivu",
+      "title": "Arivu",
+      "indiaNet": 1.86,
+      "worldwide": 2.09,
+      "status": "playing"
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 10.84,
+      "worldwide": 12.52,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 14.49,
+      "worldwide": 16.74,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 52.56,
+      "worldwide": 80.14,
+      "status": "playing"
+    },
+    {
       "id": "king-of-salangpur",
       "title": "King of Salangpur",
       "indiaNet": 8.32,
       "worldwide": 9.61,
+      "status": "playing"
+    },
+    {
+      "id": "pabbar",
+      "title": "Pabbar",
+      "indiaNet": 1,
+      "worldwide": 1.11,
+      "status": "playing"
+    },
+    {
+      "id": "om-operation-mole",
+      "title": "O.M Operation Mole",
+      "indiaNet": 86.26,
+      "worldwide": 136.2,
+      "status": "playing"
+    },
+    {
+      "id": "gunmaaster-g9",
+      "title": "Gunmaaster G9",
+      "indiaNet": 23.78,
+      "worldwide": 28.92,
+      "status": "playing"
+    },
+    {
+      "id": "marriage-party",
+      "title": "Marriage Party",
+      "indiaNet": 1.04,
+      "worldwide": 1.16,
+      "status": "playing"
+    },
+    {
+      "id": "paradox-harikatha",
+      "title": "Paradox Harikatha",
+      "indiaNet": 0.11,
+      "worldwide": 0.11,
+      "status": "playing"
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "indiaNet": 25.11,
+      "worldwide": 42.03,
+      "status": "playing"
+    },
+    {
+      "id": "pyre",
+      "title": "Pyre",
+      "indiaNet": 4.35,
+      "worldwide": 5.13,
+      "status": "playing"
+    },
+    {
+      "id": "aadi-anant",
+      "title": "Aadi Anant",
+      "indiaNet": 6.32,
+      "worldwide": 7.1,
+      "status": "playing"
+    },
+    {
+      "id": "shankarabharanna",
+      "title": "Shankarabharanna",
+      "indiaNet": 1.43,
+      "worldwide": 1.59,
+      "status": "playing"
+    },
+    {
+      "id": "aayen-bayen-sayen",
+      "title": "Aayen Bayen Sayen",
+      "indiaNet": 0.65,
+      "worldwide": 0.7,
+      "status": "playing"
+    },
+    {
+      "id": "godzilla-minus-zero",
+      "title": "Godzilla Minus Zero",
+      "indiaNet": 7.35,
+      "worldwide": 8.65,
+      "status": "playing"
+    },
+    {
+      "id": "cosmic-samson",
+      "title": "Cosmic Samson",
+      "indiaNet": 4.25,
+      "worldwide": 4.9,
+      "status": "playing"
+    },
+    {
+      "id": "lakshmiputhra",
+      "title": "Lakshmiputhra",
+      "indiaNet": 5.38,
+      "worldwide": 6.03,
       "status": "playing"
     }
   ]
