@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:12:53.386Z",
+  "generatedAt": "2026-12-17T07:46:16.437Z",
   "films": [
     {
       "id": "toxic",
@@ -124,9 +124,9 @@
     {
       "id": "peddi",
       "title": "Peddi",
-      "indiaNet": 244.64,
-      "worldwide": 341.9,
-      "status": "playing"
+      "indiaNet": 140.15,
+      "worldwide": 140.15,
+      "status": "closed"
     },
     {
       "id": "jana-nayagan",
@@ -194,8 +194,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 102.5,
-      "worldwide": 135.34,
+      "indiaNet": 102.75,
+      "worldwide": 135.59,
       "status": "playing"
     },
     {
