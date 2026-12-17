@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T00:18:52.243Z",
+  "generatedAt": "2026-12-17T06:12:53.386Z",
   "films": [
     {
       "id": "toxic",
@@ -262,13 +262,6 @@
       "status": "playing"
     },
     {
-      "id": "train",
-      "title": "Train",
-      "indiaNet": 10.88,
-      "worldwide": 12.57,
-      "status": "playing"
-    },
-    {
       "id": "alias-rukmini",
       "title": "Alias Rukmini",
       "indiaNet": 14.6,
@@ -280,6 +273,13 @@
       "title": "Arivu",
       "indiaNet": 1.78,
       "worldwide": 2,
+      "status": "playing"
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "indiaNet": 10.78,
+      "worldwide": 12.45,
       "status": "playing"
     },
     {
