@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T19:07:56.317Z",
+  "generatedAt": "2026-12-17T19:18:40.416Z",
   "films": [
     {
       "id": "toxic",
@@ -243,8 +243,8 @@
     {
       "id": "king-of-salangpur",
       "title": "King of Salangpur",
-      "indiaNet": 8.28,
-      "worldwide": 9.56,
+      "indiaNet": 8.32,
+      "worldwide": 9.61,
       "status": "playing"
     }
   ]
