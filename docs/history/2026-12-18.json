@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T09:48:58.824Z",
+  "generatedAt": "2026-12-18T14:27:19.743Z",
   "films": [
     {
       "id": "toxic",
@@ -209,7 +209,7 @@
       "id": "idupu-kayitham",
       "title": "Idupu Kayitham",
       "indiaNet": 18.2,
-      "worldwide": 25.65,
+      "worldwide": 26,
       "status": "playing"
     },
     {
