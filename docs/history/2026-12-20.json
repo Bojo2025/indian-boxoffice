@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T18:33:17.764Z",
+  "generatedAt": "2026-12-19T18:47:56.615Z",
   "films": [
     {
       "id": "toxic",
@@ -224,6 +224,34 @@
       "title": "Idupu Kayitham",
       "indiaNet": 22.8,
       "worldwide": 32.07,
+      "status": "playing"
+    },
+    {
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 33.44,
+      "worldwide": 66.62,
+      "status": "playing"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana",
+      "indiaNet": 1098.65,
+      "worldwide": 1951.82,
+      "status": "playing"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "indiaNet": 51.39,
+      "worldwide": 72.43,
+      "status": "playing"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "indiaNet": 35.36,
+      "worldwide": 54.74,
       "status": "playing"
     }
   ]
