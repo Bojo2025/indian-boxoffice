@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:26:23.476Z",
+  "generatedAt": "2026-12-19T06:57:28.941Z",
   "films": [
     {
       "id": "toxic",
@@ -229,8 +229,8 @@
     {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1099.07,
-      "worldwide": 1952.27,
+      "indiaNet": 1098.65,
+      "worldwide": 1951.82,
       "status": "playing"
     },
     {
