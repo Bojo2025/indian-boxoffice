@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:57:28.941Z",
+  "generatedAt": "2026-12-19T13:22:56.879Z",
   "films": [
     {
       "id": "toxic",
@@ -215,8 +215,8 @@
     {
       "id": "idupu-kayitham",
       "title": "Idupu Kayitham",
-      "indiaNet": 20.46,
-      "worldwide": 26,
+      "indiaNet": 20.2,
+      "worldwide": 28.57,
       "status": "playing"
     },
     {
@@ -227,24 +227,17 @@
       "status": "playing"
     },
     {
-      "id": "ramayana",
-      "title": "Ramayana",
-      "indiaNet": 1098.65,
-      "worldwide": 1951.82,
-      "status": "playing"
-    },
-    {
       "id": "mayan-beyond-the-shadows",
       "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 32.72,
-      "worldwide": 64.76,
+      "indiaNet": 32.76,
+      "worldwide": 66.62,
       "status": "playing"
     },
     {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "indiaNet": 50.7,
-      "worldwide": 71.3,
+      "indiaNet": 50.82,
+      "worldwide": 72.43,
       "status": "playing"
     },
     {
@@ -252,6 +245,13 @@
       "title": "Hubballi Hunters",
       "indiaNet": 3.72,
       "worldwide": 4.16,
+      "status": "playing"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana",
+      "indiaNet": 1098.65,
+      "worldwide": 1951.82,
       "status": "playing"
     },
     {
@@ -285,8 +285,8 @@
     {
       "id": "maatrubhumi",
       "title": "Maatrubhumi",
-      "indiaNet": 35.16,
-      "worldwide": 52.76,
+      "indiaNet": 35.27,
+      "worldwide": 54.74,
       "status": "playing"
     },
     {
@@ -369,8 +369,8 @@
     {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
-      "indiaNet": 25.12,
-      "worldwide": 42.04,
+      "indiaNet": 25.05,
+      "worldwide": 43.48,
       "status": "playing"
     },
     {
