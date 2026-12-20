@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T13:31:16.076Z",
+  "generatedAt": "2026-12-20T13:49:21.162Z",
   "films": [
     {
       "id": "toxic",
@@ -244,14 +244,14 @@
       "id": "hubballi-hunters",
       "title": "Hubballi Hunters",
       "indiaNet": 4.29,
-      "worldwide": 4.8,
+      "worldwide": 4.29,
       "status": "playing"
     },
     {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1099.21,
-      "worldwide": 1099.21,
+      "worldwide": 1952.74,
       "status": "playing"
     },
     {
