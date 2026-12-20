@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T01:10:18.170Z",
+  "generatedAt": "2026-12-20T06:33:32.663Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "indiaNet": 274.65,
-      "worldwide": 326.9,
+      "indiaNet": 276.15,
+      "worldwide": 328.7,
       "status": "playing"
     },
     {
@@ -208,8 +208,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 114.75,
-      "worldwide": 151.84,
+      "indiaNet": 115,
+      "worldwide": 152.14,
       "status": "playing"
     },
     {
@@ -236,8 +236,8 @@
     {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1099.26,
-      "worldwide": 1951.82,
+      "indiaNet": 1099.21,
+      "worldwide": 1952.74,
       "status": "playing"
     },
     {
