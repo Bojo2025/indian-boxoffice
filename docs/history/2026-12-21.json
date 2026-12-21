@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T02:18:42.377Z",
+  "generatedAt": "2026-12-21T07:52:18.997Z",
   "films": [
     {
       "id": "toxic",
@@ -208,8 +208,8 @@
     {
       "id": "dune-part-three",
       "title": "Dune: Part Three",
-      "indiaNet": 24.25,
-      "worldwide": 28.75,
+      "indiaNet": 23.9,
+      "worldwide": 28.3,
       "status": "playing"
     },
     {
@@ -269,17 +269,17 @@
       "status": "playing"
     },
     {
-      "id": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "indiaNet": 13.66,
-      "worldwide": 15.67,
-      "status": "playing"
-    },
-    {
       "id": "king-of-salangpur",
       "title": "King of Salangpur",
       "indiaNet": 8.61,
       "worldwide": 9.92,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 14.25,
+      "worldwide": 16.33,
       "status": "playing"
     },
     {
@@ -376,8 +376,8 @@
     {
       "id": "train",
       "title": "Train",
-      "indiaNet": 10.91,
-      "worldwide": 12.59,
+      "indiaNet": 10.89,
+      "worldwide": 12.56,
       "status": "playing"
     },
     {
