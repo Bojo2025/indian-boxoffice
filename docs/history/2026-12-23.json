@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T20:33:56.674Z",
+  "generatedAt": "2026-12-22T22:08:41.801Z",
   "films": [
     {
       "id": "toxic",
@@ -355,8 +355,8 @@
     {
       "id": "vachananaa-vishvaase",
       "title": "Vachananaa Vishvaase",
-      "indiaNet": 0.04,
-      "worldwide": 0.04,
+      "indiaNet": 0.06,
+      "worldwide": 0.06,
       "status": "playing"
     },
     {
