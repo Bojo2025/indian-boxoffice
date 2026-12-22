@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T22:15:07.596Z",
+  "generatedAt": "2026-12-22T01:35:34.734Z",
   "films": [
     {
       "id": "toxic",
@@ -374,6 +374,13 @@
       "status": "playing"
     },
     {
+      "id": "udta-teer",
+      "title": "Udta Teer",
+      "indiaNet": 50.7,
+      "worldwide": 70.32,
+      "status": "playing"
+    },
+    {
       "id": "om-operation-mole",
       "title": "O.M Operation Mole",
       "indiaNet": 86.3,
@@ -392,13 +399,6 @@
       "title": "Godzilla Minus Zero",
       "indiaNet": 7.38,
       "worldwide": 8.69,
-      "status": "playing"
-    },
-    {
-      "id": "adrishyya",
-      "title": "Adrishyya",
-      "indiaNet": 0.83,
-      "worldwide": 0.95,
       "status": "playing"
     }
   ]
