@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T01:35:34.734Z",
+  "generatedAt": "2026-12-22T07:57:23.596Z",
   "films": [
     {
       "id": "toxic",
@@ -276,13 +276,6 @@
       "status": "playing"
     },
     {
-      "id": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "indiaNet": 14.33,
-      "worldwide": 16.42,
-      "status": "playing"
-    },
-    {
       "id": "maatrubhumi",
       "title": "Maatrubhumi",
       "indiaNet": 35.54,
@@ -308,6 +301,13 @@
       "title": "Hail Mary",
       "indiaNet": 14.75,
       "worldwide": 17.01,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 14.29,
+      "worldwide": 16.38,
       "status": "playing"
     },
     {
