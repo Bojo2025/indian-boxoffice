@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T20:11:26.538Z",
+  "generatedAt": "2026-12-23T23:12:00.497Z",
   "films": [
     {
       "id": "toxic",
@@ -250,8 +250,8 @@
     {
       "id": "hubballi-hunters",
       "title": "Hubballi Hunters",
-      "indiaNet": 5.76,
-      "worldwide": 6.45,
+      "indiaNet": 6.08,
+      "worldwide": 6.8,
       "status": "playing"
     },
     {
@@ -271,8 +271,8 @@
     {
       "id": "pyaar",
       "title": "Pyaar",
-      "indiaNet": 0.65,
-      "worldwide": 0.74,
+      "indiaNet": 0.78,
+      "worldwide": 0.89,
       "status": "playing"
     },
     {
@@ -327,8 +327,8 @@
     {
       "id": "tholi-prema-katha",
       "title": "Tholi Prema Katha",
-      "indiaNet": 0.08,
-      "worldwide": 0.1,
+      "indiaNet": 0.11,
+      "worldwide": 0.13,
       "status": "playing"
     },
     {
@@ -362,8 +362,8 @@
     {
       "id": "miss-kaalika-missing",
       "title": "Miss Kaalika Missing",
-      "indiaNet": 0.08,
-      "worldwide": 0.08,
+      "indiaNet": 0.1,
+      "worldwide": 0.1,
       "status": "playing"
     },
     {
@@ -397,8 +397,8 @@
     {
       "id": "aadi-anant",
       "title": "Aadi Anant",
-      "indiaNet": 6.37,
-      "worldwide": 7.15,
+      "indiaNet": 6.38,
+      "worldwide": 7.16,
       "status": "playing"
     }
   ]
