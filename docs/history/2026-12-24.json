@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T20:11:26.538Z",
+  "films": [
+    {
+      "id": "toxic",
+      "title": "Toxic",
+      "indiaNet": 250.13,
+      "worldwide": 342.26,
+      "status": "playing"
+    },
+    {
+      "id": "awarapan-2",
+      "title": "Awarapan 2",
+      "indiaNet": 150.63,
+      "worldwide": 213.05,
+      "status": "playing"
+    },
+    {
+      "id": "vishwanath-and-sons",
+      "title": "Vishwanath And Sons",
+      "indiaNet": 122.54,
+      "worldwide": 209.46,
+      "status": "playing"
+    },
+    {
+      "id": "irumudi",
+      "title": "Irumudi",
+      "indiaNet": 194.55,
+      "worldwide": 246.88,
+      "status": "playing"
+    },
+    {
+      "id": "batwara-1947",
+      "title": "Batwara 1947",
+      "indiaNet": 38.08,
+      "worldwide": 54.2,
+      "status": "playing"
+    },
+    {
+      "id": "hi",
+      "title": "Hi",
+      "indiaNet": 12.83,
+      "worldwide": 14.93,
+      "status": "playing"
+    },
+    {
+      "id": "insidious-further",
+      "title": "Insidious: Out of The Further",
+      "indiaNet": 16.62,
+      "worldwide": 21.61,
+      "status": "playing"
+    },
+    {
+      "id": "paw-patrol-dino",
+      "title": "PAW Patrol: The Dino Movie",
+      "indiaNet": 3.44,
+      "worldwide": 4.48,
+      "status": "playing"
+    },
+    {
+      "id": "hanuman-ansh",
+      "title": "Hanuman Ansh",
+      "indiaNet": 343.05,
+      "worldwide": 453.52,
+      "status": "late"
+    },
+    {
+      "id": "sardar-2",
+      "title": "Sardar 2",
+      "indiaNet": 16.33,
+      "worldwide": 23.88,
+      "status": "playing"
+    },
+    {
+      "id": "haiwaan",
+      "title": "Haiwaan",
+      "indiaNet": 0,
+      "worldwide": 0,
+      "status": "playing"
+    },
+    {
+      "id": "mirzapur-the-movie",
+      "title": "Mirzapur: The Movie",
+      "indiaNet": 230.67,
+      "worldwide": 339.94,
+      "status": "playing"
+    },
+    {
+      "id": "spider-man-bnd",
+      "title": "Spider-Man: Brand New Day",
+      "indiaNet": 501.03,
+      "worldwide": 599.29,
+      "status": "late"
+    },
+    {
+      "id": "dhamaal-4",
+      "title": "Dhamaal 4",
+      "indiaNet": 167.88,
+      "worldwide": 230.17,
+      "status": "late"
+    },
+    {
+      "id": "the-odyssey",
+      "title": "The Odyssey",
+      "indiaNet": 197.09,
+      "worldwide": 234.66,
+      "status": "late"
+    },
+    {
+      "id": "dhurandhar",
+      "title": "Dhurandhar: The Revenge",
+      "indiaNet": 1108.09,
+      "worldwide": 1820,
+      "status": "playing"
+    },
+    {
+      "id": "border-2",
+      "title": "Border 2",
+      "indiaNet": 329.43,
+      "worldwide": 450.19,
+      "status": "playing"
+    },
+    {
+      "id": "peddi",
+      "title": "Peddi",
+      "indiaNet": 244.64,
+      "worldwide": 341.9,
+      "status": "playing"
+    },
+    {
+      "id": "jana-nayagan",
+      "title": "Jana Nayagan",
+      "indiaNet": 238,
+      "worldwide": 322.5,
+      "status": "closed"
+    },
+    {
+      "id": "karuppu",
+      "title": "Karuppu",
+      "indiaNet": 198.18,
+      "worldwide": 310.12,
+      "status": "playing"
+    },
+    {
+      "id": "msvpg",
+      "title": "Mana Shankara Vara Prasad Garu",
+      "indiaNet": 216,
+      "worldwide": 305,
+      "status": "closed"
+    },
+    {
+      "id": "bhooth-bangla",
+      "title": "Bhooth Bangla",
+      "indiaNet": 168.26,
+      "worldwide": 247.28,
+      "status": "closed"
+    },
+    {
+      "id": "drishyam-3",
+      "title": "Drishyam 3: The Conclusion",
+      "indiaNet": 381.32,
+      "worldwide": 589.65,
+      "status": "playing"
+    },
+    {
+      "id": "vaazha-ii",
+      "title": "Vaazha II: Biopic of a Billion Bros",
+      "indiaNet": 178,
+      "worldwide": 234.5,
+      "status": "closed"
+    },
+    {
+      "id": "welcome-jungle",
+      "title": "Welcome To The Jungle",
+      "indiaNet": 134.11,
+      "worldwide": 192.75,
+      "status": "playing"
+    },
+    {
+      "id": "cocktail-2",
+      "title": "Cocktail 2",
+      "indiaNet": 95.5,
+      "worldwide": 147.73,
+      "status": "playing"
+    },
+    {
+      "id": "alpha",
+      "title": "Alpha",
+      "indiaNet": 57.72,
+      "worldwide": 98.62,
+      "status": "closed"
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "indiaNet": 418.95,
+      "worldwide": 499.6,
+      "status": "playing"
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "indiaNet": 31.3,
+      "worldwide": 37.18,
+      "status": "playing"
+    },
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "indiaNet": 130.4,
+      "worldwide": 171.04,
+      "status": "playing"
+    },
+    {
+      "id": "love-bite",
+      "title": "Love Bite",
+      "indiaNet": 14.1,
+      "worldwide": 16.32,
+      "status": "playing"
+    },
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "indiaNet": 31.35,
+      "worldwide": 42.22,
+      "status": "playing"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana",
+      "indiaNet": 1101.02,
+      "worldwide": 1955.3,
+      "status": "playing"
+    },
+    {
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 35.5,
+      "worldwide": 70.37,
+      "status": "playing"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "indiaNet": 53.18,
+      "worldwide": 72.43,
+      "status": "playing"
+    },
+    {
+      "id": "hubballi-hunters",
+      "title": "Hubballi Hunters",
+      "indiaNet": 5.76,
+      "worldwide": 6.45,
+      "status": "playing"
+    },
+    {
+      "id": "sadhak-bamakhyapa",
+      "title": "Sadhak Bamakhyapa",
+      "indiaNet": 14.52,
+      "worldwide": 16.23,
+      "status": "playing"
+    },
+    {
+      "id": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "indiaNet": 6.98,
+      "worldwide": 8.02,
+      "status": "playing"
+    },
+    {
+      "id": "pyaar",
+      "title": "Pyaar",
+      "indiaNet": 0.65,
+      "worldwide": 0.74,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 14.44,
+      "worldwide": 16.55,
+      "status": "playing"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "indiaNet": 35.67,
+      "worldwide": 55.2,
+      "status": "playing"
+    },
+    {
+      "id": "king-of-salangpur",
+      "title": "King of Salangpur",
+      "indiaNet": 8.83,
+      "worldwide": 10.16,
+      "status": "playing"
+    },
+    {
+      "id": "arivu",
+      "title": "Arivu",
+      "indiaNet": 2.3,
+      "worldwide": 2.58,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 52.82,
+      "worldwide": 80.44,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 14.84,
+      "worldwide": 29.11,
+      "status": "playing"
+    },
+    {
+      "id": "gunmaaster-g9",
+      "title": "Gunmaaster G9",
+      "indiaNet": 23.93,
+      "worldwide": 29.09,
+      "status": "playing"
+    },
+    {
+      "id": "tholi-prema-katha",
+      "title": "Tholi Prema Katha",
+      "indiaNet": 0.08,
+      "worldwide": 0.1,
+      "status": "playing"
+    },
+    {
+      "id": "mohabbat",
+      "title": "Mohabbat",
+      "indiaNet": 0.23,
+      "worldwide": 0.27,
+      "status": "playing"
+    },
+    {
+      "id": "pabbar",
+      "title": "Pabbar",
+      "indiaNet": 1.18,
+      "worldwide": 1.31,
+      "status": "playing"
+    },
+    {
+      "id": "navu-tumba-olleyavaru",
+      "title": "Navu Tumba Olleyavaru",
+      "indiaNet": 0.15,
+      "worldwide": 0.15,
+      "status": "playing"
+    },
+    {
+      "id": "vachananaa-vishvaase",
+      "title": "Vachananaa Vishvaase",
+      "indiaNet": 0.08,
+      "worldwide": 0.08,
+      "status": "playing"
+    },
+    {
+      "id": "miss-kaalika-missing",
+      "title": "Miss Kaalika Missing",
+      "indiaNet": 0.08,
+      "worldwide": 0.08,
+      "status": "playing"
+    },
+    {
+      "id": "premada-oorali",
+      "title": "Premada Oorali",
+      "indiaNet": 116.88,
+      "worldwide": 140.1,
+      "status": "playing"
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "indiaNet": 25.13,
+      "worldwide": 43.56,
+      "status": "playing"
+    },
+    {
+      "id": "doraemon-castle-of-the-undersea-devil-4dx",
+      "title": "Doraemon: Castle of the Undersea Devil (4DX)",
+      "indiaNet": 24.75,
+      "worldwide": 28.98,
+      "status": "playing"
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "indiaNet": 4.19,
+      "worldwide": 4.73,
+      "status": "playing"
+    },
+    {
+      "id": "aadi-anant",
+      "title": "Aadi Anant",
+      "indiaNet": 6.37,
+      "worldwide": 7.15,
+      "status": "playing"
+    }
+  ]
+}
