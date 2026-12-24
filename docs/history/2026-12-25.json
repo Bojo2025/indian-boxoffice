@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T18:54:40.742Z",
+  "generatedAt": "2026-12-24T20:15:07.608Z",
   "films": [
     {
       "id": "toxic",
@@ -255,10 +255,150 @@
       "status": "playing"
     },
     {
+      "id": "anna-from-mexico",
+      "title": "Anna From Mexico",
+      "indiaNet": 0.69,
+      "worldwide": 0.69,
+      "status": "playing"
+    },
+    {
+      "id": "moonwalk",
+      "title": "Moonwalk",
+      "indiaNet": 0.46,
+      "worldwide": 0.46,
+      "status": "playing"
+    },
+    {
+      "id": "hubballi-hunters",
+      "title": "Hubballi Hunters",
+      "indiaNet": 6.08,
+      "worldwide": 6.8,
+      "status": "playing"
+    },
+    {
+      "id": "sadhak-bamakhyapa",
+      "title": "Sadhak Bamakhyapa",
+      "indiaNet": 14.52,
+      "worldwide": 16.23,
+      "status": "playing"
+    },
+    {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1101.14,
       "worldwide": 1955.3,
+      "status": "playing"
+    },
+    {
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 35.64,
+      "worldwide": 71.06,
+      "status": "playing"
+    },
+    {
+      "id": "bike-ambulance-dada",
+      "title": "Bike Ambulance Dada",
+      "indiaNet": 0.11,
+      "worldwide": 0.11,
+      "status": "playing"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "indiaNet": 53.31,
+      "worldwide": 75.31,
+      "status": "playing"
+    },
+    {
+      "id": "familywala",
+      "title": "Familywala",
+      "indiaNet": 0.05,
+      "worldwide": 0.05,
+      "status": "playing"
+    },
+    {
+      "id": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "indiaNet": 7.02,
+      "worldwide": 8.07,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 14.46,
+      "worldwide": 16.57,
+      "status": "playing"
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "indiaNet": 25.14,
+      "worldwide": 43.57,
+      "status": "playing"
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "indiaNet": 52.83,
+      "worldwide": 80.45,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 14.85,
+      "worldwide": 29.12,
+      "status": "playing"
+    },
+    {
+      "id": "king-of-salangpur",
+      "title": "King of Salangpur",
+      "indiaNet": 8.84,
+      "worldwide": 10.17,
+      "status": "playing"
+    },
+    {
+      "id": "alias-rukmini",
+      "title": "Alias Rukmini",
+      "indiaNet": 14.82,
+      "worldwide": 21.33,
+      "status": "playing"
+    },
+    {
+      "id": "pabbar",
+      "title": "Pabbar",
+      "indiaNet": 1.19,
+      "worldwide": 1.32,
+      "status": "playing"
+    },
+    {
+      "id": "arivu",
+      "title": "Arivu",
+      "indiaNet": 2.31,
+      "worldwide": 2.59,
+      "status": "playing"
+    },
+    {
+      "id": "pyaar",
+      "title": "Pyaar",
+      "indiaNet": 0.79,
+      "worldwide": 0.9,
+      "status": "playing"
+    },
+    {
+      "id": "tholi-prema-katha",
+      "title": "Tholi Prema Katha",
+      "indiaNet": 0.12,
+      "worldwide": 0.14,
+      "status": "playing"
+    },
+    {
+      "id": "miss-kaalika-missing",
+      "title": "Miss Kaalika Missing",
+      "indiaNet": 0.11,
+      "worldwide": 0.11,
       "status": "playing"
     }
   ]
