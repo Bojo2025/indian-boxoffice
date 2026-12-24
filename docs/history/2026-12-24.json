@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T07:52:30.976Z",
+  "generatedAt": "2026-12-24T11:41:11.213Z",
   "films": [
     {
       "id": "toxic",
@@ -227,6 +227,13 @@
       "status": "playing"
     },
     {
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 35.53,
+      "worldwide": 70.93,
+      "status": "playing"
+    },
+    {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1101.02,
@@ -234,17 +241,10 @@
       "status": "playing"
     },
     {
-      "id": "mayan-beyond-the-shadows",
-      "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 35.5,
-      "worldwide": 70.37,
-      "status": "playing"
-    },
-    {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "indiaNet": 53.18,
-      "worldwide": 72.43,
+      "indiaNet": 53.24,
+      "worldwide": 75.24,
       "status": "playing"
     },
     {
