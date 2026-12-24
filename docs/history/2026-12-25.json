@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T20:15:07.608Z",
+  "generatedAt": "2026-12-24T23:35:29.260Z",
   "films": [
     {
       "id": "toxic",
@@ -258,28 +258,28 @@
       "id": "anna-from-mexico",
       "title": "Anna From Mexico",
       "indiaNet": 0.69,
-      "worldwide": 0.69,
+      "worldwide": 0.77,
       "status": "playing"
     },
     {
       "id": "moonwalk",
       "title": "Moonwalk",
       "indiaNet": 0.46,
-      "worldwide": 0.46,
+      "worldwide": 0.52,
       "status": "playing"
     },
     {
       "id": "hubballi-hunters",
       "title": "Hubballi Hunters",
-      "indiaNet": 6.08,
-      "worldwide": 6.8,
+      "indiaNet": 6.26,
+      "worldwide": 7,
       "status": "playing"
     },
     {
       "id": "sadhak-bamakhyapa",
       "title": "Sadhak Bamakhyapa",
-      "indiaNet": 14.52,
-      "worldwide": 16.23,
+      "indiaNet": 14.69,
+      "worldwide": 16.42,
       "status": "playing"
     },
     {
@@ -300,7 +300,7 @@
       "id": "bike-ambulance-dada",
       "title": "Bike Ambulance Dada",
       "indiaNet": 0.11,
-      "worldwide": 0.11,
+      "worldwide": 0.12,
       "status": "playing"
     },
     {
