@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T20:07:07.790Z",
+  "generatedAt": "2026-12-25T20:38:46.344Z",
   "films": [
     {
       "id": "toxic",
@@ -124,9 +124,9 @@
     {
       "id": "peddi",
       "title": "Peddi",
-      "indiaNet": 140.15,
-      "worldwide": 140.15,
-      "status": "closed"
+      "indiaNet": 244.64,
+      "worldwide": 341.9,
+      "status": "playing"
     },
     {
       "id": "jana-nayagan",
@@ -278,8 +278,8 @@
     {
       "id": "moonwalk",
       "title": "Moonwalk",
-      "indiaNet": 0.46,
-      "worldwide": 0.52,
+      "indiaNet": 0.99,
+      "worldwide": 1.11,
       "status": "playing"
     },
     {
@@ -328,7 +328,7 @@
       "id": "familywala",
       "title": "Familywala",
       "indiaNet": 0.2,
-      "worldwide": 0.2,
+      "worldwide": 0.22,
       "status": "playing"
     },
     {
@@ -341,8 +341,8 @@
     {
       "id": "mr-bhaarath",
       "title": "Mr Bhaarath",
-      "indiaNet": 7.02,
-      "worldwide": 8.07,
+      "indiaNet": 7.05,
+      "worldwide": 8.11,
       "status": "playing"
     },
     {
