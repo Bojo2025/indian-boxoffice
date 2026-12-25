@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:53:26.070Z",
+  "generatedAt": "2026-12-25T15:14:45.116Z",
   "deskDate": "2026-12-25",
   "comparedTo": "2026-12-25 prior",
   "mode": "server-consensus",
@@ -12,10 +12,10 @@
   "health": {
     "hardFail": false,
     "alerts": [
-      "koimoi failed: HTTP 403 (streak 456)",
-      "koimoi has failed 456 consecutive publishes",
-      "boi failed: HTTP 403 (streak 317)",
-      "boi has failed 317 consecutive publishes"
+      "koimoi failed: HTTP 403 (streak 457)",
+      "koimoi has failed 457 consecutive publishes",
+      "boi failed: HTTP 403 (streak 318)",
+      "boi has failed 318 consecutive publishes"
     ],
     "spine": {
       "sacnilk": {
@@ -25,7 +25,7 @@
       },
       "koimoi": {
         "ok": false,
-        "streakFail": 456,
+        "streakFail": 457,
         "detail": "HTTP 403"
       },
       "hungama": {
@@ -35,7 +35,7 @@
       },
       "boi": {
         "ok": false,
-        "streakFail": 317,
+        "streakFail": 318,
         "detail": "HTTP 403"
       }
     }
@@ -15542,8 +15542,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": 0.25,
-      "deltaWw": 10,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-25",
@@ -15812,8 +15812,8 @@
       "liveSources": [
         "sacnilk"
       ],
-      "deltaNet": -0.01,
-      "deltaWw": 1.53,
+      "deltaNet": 0,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-12-05",
@@ -16098,7 +16098,7 @@
       "deltaWw": 0,
       "dayWise": [
         {
-          "reportDate": "2026-12-12",
+          "reportDate": "2026-12-11",
           "dayNumber": 1,
           "indiaNet": 1.85,
           "indiaGross": 2.11,
@@ -16110,7 +16110,7 @@
           "occupancy": 26.2
         },
         {
-          "reportDate": "2026-12-13",
+          "reportDate": "2026-12-12",
           "dayNumber": 2,
           "indiaNet": 3.65,
           "indiaGross": 4.25,
@@ -16122,7 +16122,7 @@
           "occupancy": 42.1
         },
         {
-          "reportDate": "2026-12-14",
+          "reportDate": "2026-12-13",
           "dayNumber": 3,
           "indiaNet": 4.35,
           "indiaGross": 5.05,
@@ -16134,7 +16134,7 @@
           "occupancy": 49.1
         },
         {
-          "reportDate": "2026-12-15",
+          "reportDate": "2026-12-14",
           "dayNumber": 4,
           "indiaNet": 2.5,
           "indiaGross": 2.85,
@@ -16146,7 +16146,7 @@
           "occupancy": 35.2
         },
         {
-          "reportDate": "2026-12-16",
+          "reportDate": "2026-12-15",
           "dayNumber": 5,
           "indiaNet": 2.3,
           "indiaGross": 2.63,
@@ -16158,7 +16158,7 @@
           "occupancy": 34.2
         },
         {
-          "reportDate": "2026-12-17",
+          "reportDate": "2026-12-16",
           "dayNumber": 6,
           "indiaNet": 2.05,
           "indiaGross": 2.35,
@@ -16170,7 +16170,7 @@
           "occupancy": 30.1
         },
         {
-          "reportDate": "2026-12-18",
+          "reportDate": "2026-12-17",
           "dayNumber": 7,
           "indiaNet": 1.5,
           "indiaGross": 1.76,
@@ -16182,7 +16182,7 @@
           "occupancy": 38
         },
         {
-          "reportDate": "2026-12-19",
+          "reportDate": "2026-12-18",
           "dayNumber": 8,
           "indiaNet": 2,
           "indiaGross": 2.32,
@@ -16194,7 +16194,7 @@
           "occupancy": 34
         },
         {
-          "reportDate": "2026-12-20",
+          "reportDate": "2026-12-19",
           "dayNumber": 9,
           "indiaNet": 2.6,
           "indiaGross": 3,
@@ -16206,7 +16206,7 @@
           "occupancy": 39
         },
         {
-          "reportDate": "2026-12-21",
+          "reportDate": "2026-12-20",
           "dayNumber": 10,
           "indiaNet": 3.45,
           "indiaGross": 3.9,
@@ -16218,7 +16218,7 @@
           "occupancy": 50
         },
         {
-          "reportDate": "2026-12-22",
+          "reportDate": "2026-12-21",
           "dayNumber": 11,
           "indiaNet": 1.9,
           "indiaGross": 2.15,
@@ -16230,7 +16230,7 @@
           "occupancy": 29
         },
         {
-          "reportDate": "2026-12-23",
+          "reportDate": "2026-12-22",
           "dayNumber": 12,
           "indiaNet": 1.65,
           "indiaGross": 1.9,
@@ -16242,7 +16242,7 @@
           "occupancy": 27
         },
         {
-          "reportDate": "2026-12-24",
+          "reportDate": "2026-12-23",
           "dayNumber": 13,
           "indiaNet": 1.55,
           "indiaGross": 1.75,
@@ -16254,7 +16254,7 @@
           "occupancy": 26
         },
         {
-          "reportDate": "2026-12-25",
+          "reportDate": "2026-12-24",
           "dayNumber": 14,
           "indiaNet": 0.95,
           "indiaGross": 1.06,
@@ -17067,7 +17067,7 @@
         "sacnilk"
       ],
       "deltaNet": 0,
-      "deltaWw": 0.24,
+      "deltaWw": 0,
       "dayWise": [
         {
           "reportDate": "2026-11-06",
@@ -21380,22 +21380,7 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "athimanoharam",
-      "title": "Athimanoharam",
-      "text": "Athimanoharam: WW +₹10 Cr since 2026-12-25 prior",
-      "deltaNet": 0.25,
-      "deltaWw": 10
-    },
-    {
-      "id": "eetha",
-      "title": "Eetha",
-      "text": "Eetha: WW +₹1.53 Cr since 2026-12-25 prior",
-      "deltaNet": -0.01,
-      "deltaWw": 1.53
-    }
-  ],
+  "changes": [],
   "logs": [
     {
       "sourceId": "sacnilk",
@@ -21441,115 +21426,115 @@
   "headlines": [
     {
       "sourceId": "sacnilk",
-      "title": "Mirzapur: The Movie: Sacnilk 64 days, India net ₹230.67 Cr",
-      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:03.334Z",
-      "summary": "Live day-wise pull. Last day 111. WW ₹339.94 Cr."
+      "title": "Hanuman Ansh: Sacnilk 114 days, India net ₹343.05 Cr",
+      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-25T15:13:36.394Z",
+      "summary": "Live day-wise pull. Last day 119. WW ₹453.52 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Hanuman Ansh: Sacnilk 114 days, India net ₹343.05 Cr",
-      "url": "https://www.sacnilk.com/news/hanuman_ansh_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:03.357Z",
-      "summary": "Live day-wise pull. Last day 119. WW ₹453.52 Cr."
+      "title": "Mirzapur: The Movie: Sacnilk 64 days, India net ₹230.67 Cr",
+      "url": "https://www.sacnilk.com/news/mirzapur_the_movie_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-25T15:13:36.789Z",
+      "summary": "Live day-wise pull. Last day 111. WW ₹339.94 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Dada: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/dada_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:03.372Z",
+      "publishedAt": "2026-12-25T15:13:36.846Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹12.5 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "King: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/king_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:03.389Z",
+      "publishedAt": "2026-12-25T15:13:36.868Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹49.25 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Drishyam 3: The Conclusion: Sacnilk 64 days, India net ₹381.32 Cr",
       "url": "https://www.sacnilk.com/news/drishyam_3_hindi_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:03.401Z",
+      "publishedAt": "2026-12-25T15:13:36.980Z",
       "summary": "Live day-wise pull. Last day 64. WW ₹589.65 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Athimanoharam: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/athimanoharam_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:03.410Z",
+      "publishedAt": "2026-12-25T15:13:37.095Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹9.5 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
+      "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-25T15:13:37.267Z",
+      "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
+      "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-25T15:13:37.582Z",
+      "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Avengers: Doomsday: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/avengers_doomsday_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:03.757Z",
+      "publishedAt": "2026-12-25T15:13:37.598Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹11.7 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Toxic: Sacnilk 36 days, India net ₹250.13 Cr",
       "url": "https://www.sacnilk.com/news/toxic_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:03.960Z",
+      "publishedAt": "2026-12-25T15:13:37.622Z",
       "summary": "Live day-wise pull. Last day 37. WW ₹342.26 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Dune: Part Three: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/dune_part_three_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:04.219Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.85 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Sardar 2: Sacnilk 21 days, India net ₹16.33 Cr",
-      "url": "https://www.sacnilk.com/news/sardar_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:04.235Z",
-      "summary": "Live day-wise pull. Last day 22. WW ₹23.88 Cr."
-    },
-    {
-      "sourceId": "sacnilk",
-      "title": "Love Bite: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/love_bite_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:04.246Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.59 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Eetha: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/eetha_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:04.403Z",
+      "publishedAt": "2026-12-25T15:13:37.735Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹1.2 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Thagappan: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/thagappan_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:14.825Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.9 Cr."
+      "title": "Dune: Part Three: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/dune_part_three_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-25T15:13:37.786Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.85 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Awarapan 2: Sacnilk 46 days, India net ₹150.63 Cr",
-      "url": "https://www.sacnilk.com/news/awarapan_2_2026_box_office_collection_day_wise_worldwide",
-      "publishedAt": "2026-12-25T14:52:14.886Z",
-      "summary": "Live day-wise pull. Last day 82. WW ₹213.05 Cr."
+      "title": "Love Bite: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/love_bite_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-25T15:13:47.731Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹1.59 Cr."
     },
     {
       "sourceId": "sacnilk",
       "title": "Idupu Kayitham: Sacnilk discovered live",
       "url": "https://www.sacnilk.com/news/idupu_kayitham_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:14.992Z",
+      "publishedAt": "2026-12-25T15:13:48.097Z",
       "summary": "Auto-discovered Indian title. Latest reported India net ₹0.95 Cr."
     },
     {
       "sourceId": "sacnilk",
-      "title": "Anna From Mexico: Sacnilk discovered live",
-      "url": "https://www.sacnilk.com/news/anna_from_mexico_2026_Box_Office_Collection_Day_Wise_Worldwide",
-      "publishedAt": "2026-12-25T14:52:15.080Z",
-      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.69 Cr."
+      "title": "Irumudi: Sacnilk 70 days, India net ₹194.55 Cr",
+      "url": "https://www.sacnilk.com/news/irumudi_2026_box_office_collection_day_wise_worldwide",
+      "publishedAt": "2026-12-25T15:13:48.424Z",
+      "summary": "Live day-wise pull. Last day 104. WW ₹246.88 Cr."
+    },
+    {
+      "sourceId": "sacnilk",
+      "title": "Thagappan: Sacnilk discovered live",
+      "url": "https://www.sacnilk.com/news/thagappan_2026_Box_Office_Collection_Day_Wise_Worldwide",
+      "publishedAt": "2026-12-25T15:13:48.613Z",
+      "summary": "Auto-discovered Indian title. Latest reported India net ₹0.9 Cr."
     }
   ],
   "morningBrief": {
@@ -21560,7 +21545,7 @@
     "lede": "7:00 IST: Ramayana Day 49: ₹0.37 Cr India nett 13:00 IST: Ramayana Day 50: ₹0.12 Cr India nett 20:00 IST: Ramayana Day 50: ₹0.12 Cr India nett",
     "body": "## 7:00 IST — Last day\n\nThrough Day 50 the desk has Ramayana at ₹1,101.1 Cr India nett, ₹1,314.5 Cr India gross, ₹640.9 Cr overseas and ₹1,955.3 Cr worldwide. Worldwide is ₹44.70 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, King at ₹49.25 Cr and Dada at ₹12.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,101.1 Cr India nett and ₹1,955.3 Cr worldwide. No producer-certified total is included.\n\n## 13:00 IST — Occupancy and bookings\n\nThrough Day 50 the desk has Ramayana at ₹1,101.1 Cr India nett, ₹1,314.5 Cr India gross, ₹640.9 Cr overseas and ₹1,955.3 Cr worldwide. Worldwide is ₹44.70 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, King at ₹49.25 Cr and Dada at ₹12.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,101.1 Cr India nett and ₹1,955.3 Cr worldwide. No producer-certified total is included.\n\n## 20:00 IST — Collections so far\n\nThrough Day 50 the desk has Ramayana at ₹1,101.1 Cr India nett, ₹1,314.5 Cr India gross, ₹641.0 Cr overseas and ₹1,955.5 Cr worldwide. Worldwide is ₹44.46 Cr short of ₹2,000.0 Cr. Behind it on the daily chart, King at ₹49.25 Cr and Dada at ₹12.50 Cr. This day's overseas figure is not in, so it is not used to move the worldwide total.\n\nTrade coverage is still led by Ramayana. The desk figure remains ₹1,101.1 Cr India nett and ₹1,955.5 Cr worldwide. No producer-certified total is included.",
     "citations": [],
-    "boardGeneratedAt": "2026-12-25T14:53:26.070Z",
+    "boardGeneratedAt": "2026-12-25T15:14:45.116Z",
     "model": "desk-report-v1",
     "editions": [
       {
