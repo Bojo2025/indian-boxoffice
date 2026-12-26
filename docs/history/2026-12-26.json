@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T07:50:07.981Z",
+  "generatedAt": "2026-12-26T14:29:07.086Z",
   "films": [
     {
       "id": "toxic",
@@ -195,7 +195,7 @@
       "id": "king",
       "title": "King",
       "indiaNet": 95,
-      "worldwide": 188.9,
+      "worldwide": 183.9,
       "status": "playing"
     },
     {
@@ -208,15 +208,15 @@
     {
       "id": "athimanoharam",
       "title": "Athimanoharam",
-      "indiaNet": 18.95,
-      "worldwide": 39.9,
+      "indiaNet": 18.9,
+      "worldwide": 40.65,
       "status": "playing"
     },
     {
       "id": "reality",
       "title": "Reality",
       "indiaNet": 5.9,
-      "worldwide": 6.85,
+      "worldwide": 8.1,
       "status": "playing"
     },
     {
@@ -227,17 +227,17 @@
       "status": "playing"
     },
     {
-      "id": "dune-part-three",
-      "title": "Dune: Part Three",
-      "indiaNet": 36.39,
-      "worldwide": 40.8,
+      "id": "irandu-vaanam",
+      "title": "Irandu Vaanam",
+      "indiaNet": 3.05,
+      "worldwide": 3.55,
       "status": "playing"
     },
     {
-      "id": "irandu-vaanam",
-      "title": "Irandu Vaanam",
-      "indiaNet": 2.75,
-      "worldwide": 3.2,
+      "id": "love-bite",
+      "title": "Love Bite",
+      "indiaNet": 18.3,
+      "worldwide": 21.19,
       "status": "playing"
     },
     {
@@ -248,24 +248,24 @@
       "status": "playing"
     },
     {
-      "id": "love-bite",
-      "title": "Love Bite",
-      "indiaNet": 18.13,
-      "worldwide": 20.96,
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "indiaNet": 35.44,
+      "worldwide": 42.1,
       "status": "playing"
     },
     {
       "id": "thagappan",
       "title": "Thagappan",
-      "indiaNet": 2.1,
-      "worldwide": 2.39,
+      "indiaNet": 2.35,
+      "worldwide": 2.71,
       "status": "playing"
     },
     {
       "id": "idupu-kayitham",
       "title": "Idupu Kayitham",
-      "indiaNet": 33.44,
-      "worldwide": 42.22,
+      "indiaNet": 33.38,
+      "worldwide": 44.64,
       "status": "playing"
     },
     {
@@ -311,17 +311,10 @@
       "status": "playing"
     },
     {
-      "id": "rendu-aakashalu",
-      "title": "Rendu Aakashalu",
-      "indiaNet": 0.2,
-      "worldwide": 0.23,
-      "status": "playing"
-    },
-    {
       "id": "ramayana",
       "title": "Ramayana",
-      "indiaNet": 1101.29,
-      "worldwide": 1955.54,
+      "indiaNet": 1101.34,
+      "worldwide": 1955.78,
       "status": "playing"
     },
     {
@@ -399,6 +392,13 @@
       "title": "You Can See Everything",
       "indiaNet": 2.87,
       "worldwide": 3.3,
+      "status": "playing"
+    },
+    {
+      "id": "marriage-party",
+      "title": "Marriage Party",
+      "indiaNet": 1.14,
+      "worldwide": 1.26,
       "status": "playing"
     }
   ]
