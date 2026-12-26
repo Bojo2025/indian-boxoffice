@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:19:18.935Z",
+  "generatedAt": "2026-12-26T07:27:40.980Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 94.5,
-      "worldwide": 188.3,
+      "indiaNet": 95,
+      "worldwide": 188.9,
       "status": "playing"
     },
     {
@@ -209,7 +209,7 @@
       "id": "athimanoharam",
       "title": "Athimanoharam",
       "indiaNet": 18.95,
-      "worldwide": 41.9,
+      "worldwide": 39.9,
       "status": "playing"
     },
     {
@@ -223,7 +223,7 @@
       "id": "dada",
       "title": "Dada",
       "indiaNet": 17.8,
-      "worldwide": 29.4,
+      "worldwide": 28.65,
       "status": "playing"
     },
     {
@@ -314,7 +314,7 @@
       "id": "rendu-aakashalu",
       "title": "Rendu Aakashalu",
       "indiaNet": 0.2,
-      "worldwide": 0.22,
+      "worldwide": 0.23,
       "status": "playing"
     },
     {
