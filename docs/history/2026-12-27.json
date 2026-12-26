@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T19:06:32.562Z",
+  "generatedAt": "2026-12-26T19:29:03.070Z",
   "films": [
     {
       "id": "toxic",
@@ -250,8 +250,8 @@
     {
       "id": "thagappan",
       "title": "Thagappan",
-      "indiaNet": 2.35,
-      "worldwide": 2.71,
+      "indiaNet": 3.67,
+      "worldwide": 4.19,
       "status": "playing"
     },
     {
