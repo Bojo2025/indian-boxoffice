@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T19:29:03.070Z",
+  "generatedAt": "2026-12-26T23:46:45.748Z",
   "films": [
     {
       "id": "toxic",
@@ -227,6 +227,13 @@
       "status": "playing"
     },
     {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "indiaNet": 38.79,
+      "worldwide": 45.87,
+      "status": "playing"
+    },
+    {
       "id": "dada",
       "title": "Dada",
       "indiaNet": 20.8,
@@ -262,10 +269,136 @@
       "status": "playing"
     },
     {
+      "id": "anna-from-mexico",
+      "title": "Anna From Mexico",
+      "indiaNet": 2.89,
+      "worldwide": 3.23,
+      "status": "playing"
+    },
+    {
+      "id": "moonwalk",
+      "title": "Moonwalk",
+      "indiaNet": 1.41,
+      "worldwide": 1.58,
+      "status": "playing"
+    },
+    {
+      "id": "hubballi-hunters",
+      "title": "Hubballi Hunters",
+      "indiaNet": 6.95,
+      "worldwide": 7.77,
+      "status": "playing"
+    },
+    {
+      "id": "sadhak-bamakhyapa",
+      "title": "Sadhak Bamakhyapa",
+      "indiaNet": 15.33,
+      "worldwide": 17.14,
+      "status": "playing"
+    },
+    {
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1101.54,
       "worldwide": 1956.42,
+      "status": "playing"
+    },
+    {
+      "id": "mayan-beyond-the-shadows",
+      "title": "Mayan - Beyond The Shadows",
+      "indiaNet": 36.07,
+      "worldwide": 71.55,
+      "status": "playing"
+    },
+    {
+      "id": "bike-ambulance-dada",
+      "title": "Bike Ambulance Dada",
+      "indiaNet": 0.48,
+      "worldwide": 0.54,
+      "status": "playing"
+    },
+    {
+      "id": "familywala",
+      "title": "Familywala",
+      "indiaNet": 0.31,
+      "worldwide": 0.34,
+      "status": "playing"
+    },
+    {
+      "id": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "indiaNet": 7.09,
+      "worldwide": 8.15,
+      "status": "playing"
+    },
+    {
+      "id": "makkal-kaavalan",
+      "title": "Makkal Kaavalan",
+      "indiaNet": 14.5,
+      "worldwide": 16.61,
+      "status": "playing"
+    },
+    {
+      "id": "doraemon-castle-of-the-undersea-devil-4dx",
+      "title": "Doraemon: Castle of the Undersea Devil (4DX)",
+      "indiaNet": 24.79,
+      "worldwide": 29.02,
+      "status": "playing"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "indiaNet": 35.68,
+      "worldwide": 55.21,
+      "status": "playing"
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "indiaNet": 25.16,
+      "worldwide": 43.59,
+      "status": "playing"
+    },
+    {
+      "id": "om-operation-mole",
+      "title": "O.M Operation Mole",
+      "indiaNet": 86.33,
+      "worldwide": 136.27,
+      "status": "playing"
+    },
+    {
+      "id": "gunmaaster-g9",
+      "title": "Gunmaaster G9",
+      "indiaNet": 23.95,
+      "worldwide": 29.11,
+      "status": "playing"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "indiaNet": 53.36,
+      "worldwide": 75.37,
+      "status": "playing"
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "indiaNet": 4.2,
+      "worldwide": 4.74,
+      "status": "playing"
+    },
+    {
+      "id": "hail-mary",
+      "title": "Hail Mary",
+      "indiaNet": 14.86,
+      "worldwide": 29.14,
+      "status": "playing"
+    },
+    {
+      "id": "king-of-salangpur",
+      "title": "King of Salangpur",
+      "indiaNet": 8.86,
+      "worldwide": 10.19,
       "status": "playing"
     }
   ]
