@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T23:46:45.748Z",
+  "generatedAt": "2026-12-27T05:57:37.011Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 130.55,
-      "worldwide": 256.55,
+      "indiaNet": 131.55,
+      "worldwide": 257.75,
       "status": "playing"
     },
     {
@@ -215,8 +215,8 @@
     {
       "id": "reality",
       "title": "Reality",
-      "indiaNet": 13.65,
-      "worldwide": 17.95,
+      "indiaNet": 13.85,
+      "worldwide": 18.35,
       "status": "playing"
     },
     {
@@ -243,8 +243,8 @@
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 136.7,
-      "worldwide": 178.97,
+      "indiaNet": 136.75,
+      "worldwide": 179.05,
       "status": "playing"
     },
     {
@@ -252,6 +252,13 @@
       "title": "Love Bite",
       "indiaNet": 20.59,
       "worldwide": 23.82,
+      "status": "playing"
+    },
+    {
+      "id": "amba",
+      "title": "Amba",
+      "indiaNet": 16.55,
+      "worldwide": 19.27,
       "status": "playing"
     },
     {
@@ -378,13 +385,6 @@
       "title": "Vrushakarma",
       "indiaNet": 53.36,
       "worldwide": 75.37,
-      "status": "playing"
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 4.2,
-      "worldwide": 4.74,
       "status": "playing"
     },
     {
