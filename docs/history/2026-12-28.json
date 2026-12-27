@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T18:57:29.522Z",
+  "generatedAt": "2026-12-27T19:08:31.208Z",
   "films": [
     {
       "id": "toxic",
@@ -243,8 +243,8 @@
     {
       "id": "love-bite",
       "title": "Love Bite",
-      "indiaNet": 20.59,
-      "worldwide": 23.82,
+      "indiaNet": 22.78,
+      "worldwide": 26.34,
       "status": "playing"
     },
     {
