@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T11:47:51.878Z",
+  "generatedAt": "2026-12-28T18:14:33.182Z",
   "films": [
     {
       "id": "toxic",
@@ -194,211 +194,43 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 169.55,
-      "worldwide": 328.32,
-      "status": "playing"
-    },
-    {
-      "id": "avengers-doomsday",
-      "title": "Avengers: Doomsday",
-      "indiaNet": 476.5,
-      "worldwide": 568.35,
+      "indiaNet": 184.15,
+      "worldwide": 352.73,
       "status": "playing"
     },
     {
       "id": "irandu-vaanam",
       "title": "Irandu Vaanam",
-      "indiaNet": 20.35,
-      "worldwide": 23.6,
+      "indiaNet": 31.1,
+      "worldwide": 39.05,
+      "status": "playing"
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "indiaNet": 482.4,
+      "worldwide": 575.39,
       "status": "playing"
     },
     {
       "id": "athimanoharam",
       "title": "Athimanoharam",
-      "indiaNet": 34.8,
-      "worldwide": 73.65,
+      "indiaNet": 38.35,
+      "worldwide": 78.3,
       "status": "playing"
     },
     {
       "id": "reality",
       "title": "Reality",
-      "indiaNet": 21.1,
-      "worldwide": 27.75,
+      "indiaNet": 24.6,
+      "worldwide": 32.6,
       "status": "playing"
     },
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 139.85,
-      "worldwide": 182.9,
-      "status": "playing"
-    },
-    {
-      "id": "dada",
-      "title": "Dada",
-      "indiaNet": 23.4,
-      "worldwide": 35.85,
-      "status": "playing"
-    },
-    {
-      "id": "dune-part-three",
-      "title": "Dune: Part Three",
-      "indiaNet": 40.23,
-      "worldwide": 47.75,
-      "status": "playing"
-    },
-    {
-      "id": "love-bite",
-      "title": "Love Bite",
-      "indiaNet": 22.78,
-      "worldwide": 26.34,
-      "status": "playing"
-    },
-    {
-      "id": "amba",
-      "title": "Amba",
-      "indiaNet": 18.3,
-      "worldwide": 21.32,
-      "status": "playing"
-    },
-    {
-      "id": "thagappan",
-      "title": "Thagappan",
-      "indiaNet": 5.17,
-      "worldwide": 5.87,
-      "status": "playing"
-    },
-    {
-      "id": "anna-from-mexico",
-      "title": "Anna From Mexico",
-      "indiaNet": 4.04,
-      "worldwide": 4.52,
-      "status": "playing"
-    },
-    {
-      "id": "idupu-kayitham",
-      "title": "Idupu Kayitham",
-      "indiaNet": 35.58,
-      "worldwide": 44.64,
-      "status": "playing"
-    },
-    {
-      "id": "hubballi-hunters",
-      "title": "Hubballi Hunters",
-      "indiaNet": 7.35,
-      "worldwide": 8.21,
-      "status": "playing"
-    },
-    {
-      "id": "moonwalk",
-      "title": "Moonwalk",
-      "indiaNet": 1.8,
-      "worldwide": 2.02,
-      "status": "playing"
-    },
-    {
-      "id": "sadhak-bamakhyapa",
-      "title": "Sadhak Bamakhyapa",
-      "indiaNet": 15.68,
-      "worldwide": 17.53,
-      "status": "playing"
-    },
-    {
-      "id": "ramayana",
-      "title": "Ramayana",
-      "indiaNet": 1101.74,
-      "worldwide": 1956.81,
-      "status": "playing"
-    },
-    {
-      "id": "bike-ambulance-dada",
-      "title": "Bike Ambulance Dada",
-      "indiaNet": 0.67,
-      "worldwide": 0.75,
-      "status": "playing"
-    },
-    {
-      "id": "mayan-beyond-the-shadows",
-      "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 36.24,
-      "worldwide": 71.74,
-      "status": "playing"
-    },
-    {
-      "id": "familywala",
-      "title": "Familywala",
-      "indiaNet": 0.42,
-      "worldwide": 0.47,
-      "status": "playing"
-    },
-    {
-      "id": "mr-bhaarath",
-      "title": "Mr Bhaarath",
-      "indiaNet": 7.12,
-      "worldwide": 8.19,
-      "status": "playing"
-    },
-    {
-      "id": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "indiaNet": 14.52,
-      "worldwide": 16.63,
-      "status": "playing"
-    },
-    {
-      "id": "doraemon-castle-of-the-undersea-devil-4dx",
-      "title": "Doraemon: Castle of the Undersea Devil (4DX)",
-      "indiaNet": 24.81,
-      "worldwide": 29.04,
-      "status": "playing"
-    },
-    {
-      "id": "maatrubhumi",
-      "title": "Maatrubhumi",
-      "indiaNet": 35.69,
-      "worldwide": 55.22,
-      "status": "playing"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "title": "Yeh Prem Mol Liya",
-      "indiaNet": 25.17,
-      "worldwide": 43.6,
-      "status": "playing"
-    },
-    {
-      "id": "gunmaaster-g9",
-      "title": "Gunmaaster G9",
-      "indiaNet": 23.96,
-      "worldwide": 29.12,
-      "status": "playing"
-    },
-    {
-      "id": "vrushakarma",
-      "title": "Vrushakarma",
-      "indiaNet": 53.37,
-      "worldwide": 75.38,
-      "status": "playing"
-    },
-    {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 14.87,
-      "worldwide": 29.15,
-      "status": "playing"
-    },
-    {
-      "id": "king-of-salangpur",
-      "title": "King of Salangpur",
-      "indiaNet": 8.87,
-      "worldwide": 10.2,
-      "status": "playing"
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "indiaNet": 2.89,
-      "worldwide": 3.32,
+      "indiaNet": 141.25,
+      "worldwide": 184.55,
       "status": "playing"
     }
   ]
