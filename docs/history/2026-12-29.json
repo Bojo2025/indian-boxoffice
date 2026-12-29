@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:42:46.902Z",
+  "generatedAt": "2026-12-29T08:50:57.131Z",
   "films": [
     {
       "id": "toxic",
@@ -194,15 +194,15 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 184.15,
-      "worldwide": 352.73,
+      "indiaNet": 184.9,
+      "worldwide": 353.73,
       "status": "playing"
     },
     {
       "id": "irandu-vaanam",
       "title": "Irandu Vaanam",
-      "indiaNet": 31.1,
-      "worldwide": 39.05,
+      "indiaNet": 31.2,
+      "worldwide": 39.2,
       "status": "playing"
     },
     {
@@ -234,17 +234,17 @@
       "status": "playing"
     },
     {
-      "id": "dada",
-      "title": "Dada",
-      "indiaNet": 24.77,
-      "worldwide": 33.8,
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "indiaNet": 41.49,
+      "worldwide": 49.26,
       "status": "playing"
     },
     {
-      "id": "dune-part-three",
-      "title": "Dune: Part Three",
-      "indiaNet": 41.44,
-      "worldwide": 47.75,
+      "id": "dada",
+      "title": "Dada",
+      "indiaNet": 24.6,
+      "worldwide": 35.2,
       "status": "playing"
     },
     {
@@ -278,8 +278,8 @@
     {
       "id": "idupu-kayitham",
       "title": "Idupu Kayitham",
-      "indiaNet": 36.07,
-      "worldwide": 44.64,
+      "indiaNet": 36.04,
+      "worldwide": 47.69,
       "status": "playing"
     },
     {
