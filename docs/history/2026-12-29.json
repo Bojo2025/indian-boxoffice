@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:50:57.131Z",
+  "generatedAt": "2026-12-29T13:41:30.990Z",
   "films": [
     {
       "id": "toxic",
@@ -195,7 +195,7 @@
       "id": "king",
       "title": "King",
       "indiaNet": 184.9,
-      "worldwide": 353.73,
+      "worldwide": 357.73,
       "status": "playing"
     },
     {
@@ -307,7 +307,7 @@
       "id": "ramayana",
       "title": "Ramayana",
       "indiaNet": 1101.85,
-      "worldwide": 1956.81,
+      "worldwide": 1956.94,
       "status": "playing"
     },
     {
@@ -369,8 +369,8 @@
     {
       "id": "makkal-kaavalan",
       "title": "Makkal Kaavalan",
-      "indiaNet": 14.53,
-      "worldwide": 16.64,
+      "indiaNet": 14.44,
+      "worldwide": 16.55,
       "status": "playing"
     },
     {
