@@ -14,12 +14,7 @@ import {
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { randomBytes } from "node:crypto";
-import {
-  ramayanaFeatureHtml,
-  ramayanaJsonLd,
-  renderRamayanaHubBody,
-} from "./render-ramayana-hub.mts";
-import { AD_CSS, GTM_BODY, GTM_HEAD, adBetween, adNative, adsTxt, adTop, bodyEnd } from "./site-chrome.mts";
+import { AD_CSS, GTM_BODY, GTM_HEAD, adBetween, adNative, adsTxt, adTop, appAdsTxt, bodyEnd } from "./site-chrome.mts";
 import { cleanFilm, isThinFilm, joinParts } from "./film-quality.mts";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -389,7 +384,6 @@ function shell(opts: {
       <small class="credit">Developed by Mr Kevin Boyjonauth</small>
     </a>
     <nav>
-      <a href="/ramayana/">Ramayana</a>
       <a href="/daily-box-office/">Daily chart</a>
       <a href="/brief/">Desk reports</a>
       <a href="/briefs/">Brief archive</a>
@@ -407,7 +401,6 @@ function shell(opts: {
     <div class="wrap">
       Independent consensus of published theatrical estimates. India has no official auditor — we publish the spread.
       Figures in ₹ crore. India nett / worldwide gross.
-      · <a href="/ramayana/">Ramayana</a>
       · <a href="/daily-box-office/">Daily chart</a>
       · <a href="/brief/">Desk reports</a>
       · <a href="/briefs/">Brief archive</a>
@@ -666,7 +659,6 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
     film.budgetCr == null
       ? `${film.title} does not yet have a published budget estimate on this desk, so any hit/flop label remains provisional until cost and longer-run nett are clearer.`
       : `${film.title} had an estimated budget of ${formatCr(film.budgetCr)} and has collected ${formatCr(film.indiaNet)} India nett (${formatCr(film.worldwide)} worldwide), earning a working box office verdict of ${film.verdict} on this desk.`;
-  const verdictHeading = `${film.title} Box Office Verdict: Hit or Flop?`;
   const desc = filmSeoDescription(film);
   const pageTitle = filmSeoTitle(film);
   const rankNote = worldwideRankNote(film, allFilms);
@@ -787,16 +779,9 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
       </dl>
       ${rankNote ? `<p class="film-rank-note">${esc(rankNote)} <a href="/rankings/2026/">See 2026 rankings</a> · <a href="/records/highest-day-1-collection-2026/">Highest Day 1 of 2026</a>.</p>` : `<p class="film-rank-note"><a href="/records/highest-day-1-collection-2026/">See highest Day 1 of 2026</a> · <a href="/rankings/2026/">2026 worldwide rankings</a>.</p>`}
 
-      ${filmRunAnalysisHtml(film, deskDate)}
-
       ${dayWiseTable(film)}
 
-      <section class="seo-verdict seo-prose" id="verdict">
-        <h2>${esc(verdictHeading)}</h2>
-        <p>${esc(budgetText)}</p>
-        <p>India has no official theatrical auditor. The numbers on this page are a weighted-median consensus built by Indian Box Office, not a studio press release. Compare Day 1, weekend, and later weekdays in the table above before treating any single headline figure as final.</p>
-        <p>Updated on the Indian Box Office consensus desk for ${esc(deskDate)} (IST). Corrections: <a href="/editorial-policy/">editorial policy</a> · <a href="/contact/">contact the desk</a>.</p>
-      </section>
+      ${filmRunAnalysisHtml(film, deskDate)}
 
       <section class="faq-list seo-faq" id="faq">
         <h2>${esc(film.title)} box office FAQ</h2>
@@ -822,11 +807,6 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
         </details>
       </section>
 
-      ${
-        /ramayana/i.test(film.id) || /ramayana/i.test(film.title)
-          ? `<p class="seo-back"><a href="/ramayana/"><strong>Open Ramayana main page →</strong></a></p>`
-          : ""
-      }
       <p class="seo-back"><a href="/daily-box-office/">← Daily box office chart</a> · <a href="/records/highest-day-1-collection-2026/">Day 1 records</a> · <a href="/rankings/2026/">2026 rankings</a> · <a href="/">Home</a></p>
     </article>
   `;
@@ -1220,43 +1200,32 @@ function renderLanguagePage(
   });
 }
 
-function renderRamayanaPage(pack: Pack): string | null {
-  const body = renderRamayanaHubBody(pack);
-  if (!body) return null;
-  const url = `${SITE}/ramayana/`;
+/**
+ * The old dedicated Ramayana hub is retired: Ramayana is a normal movie like any other.
+ * /ramayana/ now only redirects to its standard movie page so existing links and search
+ * traffic land on the regular collection page instead of a 404.
+ */
+function renderRamayanaRedirect(pack: Pack): string {
   const ram = pack.films.find(
     (f) => f.id === "ramayana" || /ramayana/i.test(f.title) || /ramayana/i.test(f.slug),
   );
-  const posterAbs = ram
-    ? absolutePoster(ram.poster, ram.posterKey || ram.id)
-    : `${SITE}/posters/ramayana.jpg`;
-  const day = ram?.trackedThroughDay ?? "—";
-  const titleCandidates = [
-    `Ramayana Box Office Today (Day ${day}) | ${ram ? formatCrCompact(ram.indiaNet) : "—"} India Nett`,
-    `Ramayana Box Office Collection Today (Day ${day}) | India Nett`,
-    `Ramayana Box Office Collection Today | Indian Box Office`,
-  ];
-  const title = titleCandidates.find((t) => t.length <= 62) ?? clipText(titleCandidates[0], 60);
-  const description = clipText(
-    `Ramayana box office today (Day ${day}): ${ram?.lastDayNet != null ? formatCr(ram.lastDayNet) : "—"} India nett, cumulative ${ram ? formatCr(ram.indiaNet) : "—"} nett & ${ram ? formatCr(ram.worldwide) : "—"} worldwide. Day-wise tracker from Indian Box Office.`,
-    158,
-  );
-  return shell({
-    title,
-    description,
-    keywords:
-      "Ramayana box office, Ramayana box office collection, Ramayana box office collection today, Ramayana Day 1 collection, Ramayana worldwide box office, Ramayana overseas collection, Ramayana India nett, Ramayana day wise collection, Indian Box Office",
-    canonical: url,
-    ogType: "article",
-    ogImage: posterAbs,
-    ogImageAlt: "Ramayana theatrical poster — box office tracker",
-    breadcrumbs: [
-      { name: "Home", url: `${SITE}/` },
-      { name: "Ramayana Box Office", url },
-    ],
-    jsonLd: ramayanaJsonLd(pack),
-    body,
-  });
+  const target = `${SITE}/movies/${ram?.slug ?? "ramayana_part_1_2026"}/`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ramayana Box Office Collection | Indian Box Office</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${target}">
+<meta http-equiv="refresh" content="0; url=${target}">
+<meta name="description" content="Ramayana box office collection — day-by-day India nett and worldwide gross on the Indian Box Office consensus desk.">
+</head>
+<body>
+<p>Ramayana is now tracked like every other film. Redirecting to <a href="${target}">Ramayana box office collection</a>…</p>
+<script>location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`;
 }
 
 function renderMethodologyPage(): string {
@@ -1864,15 +1833,7 @@ function prerenderHomepage(pack: Pack) {
   html = replaceInnerById(html, "late-grid", late.map((m) => cardHtml(m, deskDate)).join("\n") || `<p class="meta">No late-run titles.</p>`);
   html = replaceInnerById(html, "rank-body", rankingsRows(ranked));
 
-  const feature = ramayanaFeatureHtml(pack);
-  if (html.includes('id="ramayana-feature"')) {
-    html = replaceInnerById(html, "ramayana-feature", feature || "");
-  } else if (feature) {
-    html = html.replace(
-      /(<div class="board-top">)/,
-      `<div id="ramayana-feature">\n${feature}\n</div>\n    $1`,
-    );
-  }
+  // No featured-film block: every film appears only in the board and its normal movie page.
 
   const stamp = pack.generatedAt
     ? `Last updated ${new Date(pack.generatedAt).toLocaleString("en-GB", {
@@ -1980,7 +1941,6 @@ function writeSitemap(pack: Pack, briefs: MorningBrief[]) {
     { loc: `${SITE}/daily-box-office/`, changefreq: "hourly", priority: "0.95" },
     { loc: `${SITE}/rankings/2026/`, changefreq: "hourly", priority: "0.9" },
     { loc: `${SITE}/records/highest-day-1-collection-2026/`, changefreq: "daily", priority: "0.85" },
-    { loc: `${SITE}/ramayana/`, changefreq: "hourly", priority: "0.98" },
     { loc: `${SITE}/about/`, changefreq: "monthly", priority: "0.7" },
     { loc: `${SITE}/about-methodology/`, changefreq: "monthly", priority: "0.7" },
     { loc: `${SITE}/editorial-policy/`, changefreq: "monthly", priority: "0.55" },
@@ -2182,8 +2142,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
     writePage(`languages/${lang.slug}/index.html`, renderLanguagePage(lang, listed, pack.deskDate));
   }
 
-  const ramayanaHtml = renderRamayanaPage(pack);
-  if (ramayanaHtml) writePage("ramayana/index.html", ramayanaHtml);
+  writePage("ramayana/index.html", renderRamayanaRedirect(pack));
 
   writePage("about/index.html", renderAboutPage());
   writePage("about-methodology/index.html", renderMethodologyPage());
@@ -2191,6 +2150,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
   writePage("contact/index.html", renderContactPage());
   writePage("privacy-policy/index.html", renderPrivacyPolicyPage());
   writeFileSync(join(outDir, "ads.txt"), adsTxt());
+  writeFileSync(join(outDir, "app-ads.txt"), appAdsTxt());
 
   const briefs = collectBriefs(pack);
   writePage("briefs/index.html", renderBriefsIndexPage(briefs));
@@ -2248,7 +2208,6 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
     `${SITE}/rankings/2026/`,
     `${SITE}/brief/`,
     `${SITE}/briefs/`,
-    `${SITE}/ramayana/`,
     `${SITE}/about/`,
     `${SITE}/about-methodology/`,
     `${SITE}/editorial-policy/`,
@@ -2264,7 +2223,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
   await pingIndexNow(indexNowKey, pingUrls);
 
   console.log(
-    `SEO pages: ${pack.films.length} movies · daily hub + records + ${LANGUAGE_PAGES.length} languages · ${briefs.length} briefs${ramayanaHtml ? " · ramayana hub" : ""} · sitemap + feed written`,
+    `SEO pages: ${pack.films.length} movies · daily hub + records + ${LANGUAGE_PAGES.length} languages · ${briefs.length} briefs · sitemap + feed written`,
   );
 }
 

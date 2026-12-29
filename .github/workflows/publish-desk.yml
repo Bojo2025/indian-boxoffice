@@ -59,6 +59,14 @@ jobs:
       - name: Refresh SEO static pages
         continue-on-error: true
         run: npm run seo:pages
+      - name: Check app-ads.txt (AdMob, Android app)
+        run: |
+          # Fails the publish if the AdMob publisher line is missing, so the Android app keeps its ads.
+          if ! grep -q "^google.com, pub-3635078997966836, DIRECT, f08c47fec0942fa0$" docs/app-ads.txt; then
+            echo "docs/app-ads.txt is missing or wrong"
+            exit 1
+          fi
+          echo "app-ads.txt OK"
       - name: Commit board if changed
         run: |
           git config user.name "ibo-desk-bot"

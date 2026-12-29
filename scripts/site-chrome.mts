@@ -43,6 +43,16 @@ const AD_320 = String.raw`<script>
 // Adsterra did not supply ads.txt lines. If the dashboard shows one, add it here (one string per line).
 export const ADSTERRA_ADS_TXT_LINES: string[] = [];
 
+/** AdMob publisher line for the Android app (app-ads.txt). Publisher pub-3635078997966836 (AdMob). */
+export const APP_ADS_TXT_LINES: string[] = [
+  "google.com, pub-3635078997966836, DIRECT, f08c47fec0942fa0",
+];
+
+/** app-ads.txt is required by AdMob for the Android app. Written on every publish. */
+export function appAdsTxt(): string {
+  return `${APP_ADS_TXT_LINES.join("\n")}\n`;
+}
+
 export function adsTxt(): string {
   const lines = [
     "# ads.txt for indian-boxoffice.com",
