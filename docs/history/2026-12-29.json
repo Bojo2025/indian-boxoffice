@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T23:57:50.455Z",
+  "generatedAt": "2026-12-29T04:42:46.902Z",
   "films": [
     {
       "id": "toxic",
@@ -353,13 +353,6 @@
       "status": "playing"
     },
     {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 4.21,
-      "worldwide": 4.75,
-      "status": "playing"
-    },
-    {
       "id": "hail-mary",
       "title": "Hail Mary",
       "indiaNet": 14.88,
@@ -399,6 +392,13 @@
       "title": "Gursheed Mohamad Singh",
       "indiaNet": 0.17,
       "worldwide": 0.17,
+      "status": "playing"
+    },
+    {
+      "id": "mr-mrs-rajahuli",
+      "title": "Mr & Mrs Rajahuli",
+      "indiaNet": 0.06,
+      "worldwide": 0.06,
       "status": "playing"
     }
   ]
