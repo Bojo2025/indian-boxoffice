@@ -20,7 +20,7 @@ import { cleanFilm, isThinFilm, joinParts } from "./film-quality.mts";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const outDir = join(root, "docs");
 const SITE = "https://indian-boxoffice.com";
-const ASSET_VER = "20261210a";
+const ASSET_VER = "20261229a";
 const DESK_EMAIL = "desk@indian-boxoffice.com";
 const PUBLISHER_NAME = "Kevin Boyjonauth";
 const GITHUB_REPO = "https://github.com/Bojo2025/indian-boxoffice";
@@ -150,6 +150,34 @@ function clipText(text: string, max: number): string {
 function filmReleaseYear(film: Film): string {
   const y = (film.releaseDate || "").slice(0, 4);
   return /^\d{4}$/.test(y) ? y : "2026";
+}
+
+const YT_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+
+/** Optional per-film trailer IDs from scripts/trailer-ids.json (slug -> YouTube ID). */
+function loadTrailerIds(): Record<string, string> {
+  try {
+    const raw = JSON.parse(readFileSync(join(root, "scripts", "trailer-ids.json"), "utf8")) as {
+      trailers?: Record<string, { youtubeId?: string; trailerUrl?: string }>;
+    };
+    const out: Record<string, string> = {};
+    for (const [slug, entry] of Object.entries(raw.trailers ?? {})) {
+      let id = entry?.youtubeId ?? "";
+      if (!YT_ID_RE.test(id)) {
+        const m = /(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/.exec(entry?.trailerUrl ?? "");
+        id = m ? m[1] : "";
+      }
+      if (YT_ID_RE.test(id)) out[slug] = id;
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+const TRAILER_IDS = loadTrailerIds();
+
+function trailerButtonHtml(film: Film): string {
+  return `<button type="button" class="ibo-trailer-btn" data-trailer-id="${esc(TRAILER_IDS[film.slug] ?? "")}" data-title="${esc(film.title)}" data-year="${esc(filmReleaseYear(film))}" aria-label="Watch trailer for ${esc(film.title)}">▶ Watch Trailer</button>`;
 }
 
 /** CTR-oriented film title — front-load name + India nett, keep ~60 chars when possible. */
@@ -414,6 +442,7 @@ function shell(opts: {
       · <a href="/feed.xml">RSS</a>
     </div>
   </footer>
+  <script src="/trailer.js?v=${ASSET_VER}" defer></script>
   ${bodyEnd()}
 </body>
 </html>
@@ -763,6 +792,7 @@ function renderMoviePage(film: Film, deskDate: string, allFilms: Film[]): string
         <img class="film-detail-poster" src="${esc(posterLocal)}" alt="${esc(film.title)} poster" width="220" height="320" />
         <div>
           <h1>${esc(film.title)}</h1>
+          ${trailerButtonHtml(film)}
           <p class="film-day-tagline">Day-by-Day Theatrical Box Office Collection ${esc(filmReleaseYear(film))}</p>
           <p class="film-detail-meta">${esc(joinParts([film.director && film.director !== "—" ? film.director : "", `Released ${formatReleaseDate(film.releaseDate)}`]))}</p>
           <p class="film-detail-cast"><strong>Cast</strong><br />${esc(film.starring)}</p>
@@ -1609,24 +1639,10 @@ function renderEditionArticle(edition: MorningBrief): string {
   </article>`;
 }
 
-export function deskReportsSectionHtml(bundle: MorningBrief | null): string {
-  const editions = bundle ? editionList(bundle) : [];
-  const date = bundle?.briefDate || "";
-  const bySlot = new Map(editions.map((edition) => [edition.slot, edition]));
-  const cards = (["morning", "midday", "evening"] as const).map((slot) => {
-    const edition = bySlot.get(slot);
-    if (edition) return renderEditionArticle(edition);
-    return `<article class="desk-report desk-report-pending" id="desk-report-${slot}">
-      <p class="kicker">${esc(SLOT_LABEL[slot])}</p>
-      <p>This report publishes at ${esc(SLOT_LABEL[slot].split("·")[0].trim())}. It is filed separately and does not copy an earlier edition.</p>
-    </article>`;
-  });
-  return `<p class="kicker">Today's reports</p>
-    <h2>Desk reports${date ? ` · ${esc(date)}` : ""}</h2>
-    <p class="page-sub">Three reports each day: 7:00 IST on the closed previous day, 13:00 IST on shows, occupancy and bookings, and 20:00 IST on the day's collections. Numbers are the desk series. A newsroom figure that disagrees is left out of that total.</p>
-    <div class="desk-report-grid">
-      ${cards.join("\n")}
-    </div>`;
+export function deskReportsSectionHtml(_bundle: MorningBrief | null): string {
+  void _bundle;
+  // Home page shows only a link; the full reports live on /brief/.
+  return `<a class="ibo-home-link" href="/brief/">Today's desk reports →</a>`;
 }
 
 function briefNewsLd(brief: MorningBrief, url: string) {
@@ -1775,6 +1791,7 @@ function cardHtml(m: Film, deskDate: string): string {
             <div><dt>India nett</dt><dd>${esc(formatCr(m.indiaNet))}</dd></div>
             <div><dt>Worldwide</dt><dd>${esc(formatCr(m.worldwide))}</dd></div>
           </dl>
+          ${trailerButtonHtml(m)}
         </div>
       </article>
     </a>`;
@@ -1833,6 +1850,15 @@ function prerenderHomepage(pack: Pack) {
   html = replaceInnerById(html, "late-grid", late.map((m) => cardHtml(m, deskDate)).join("\n") || `<p class="meta">No late-run titles.</p>`);
   html = replaceInnerById(html, "rank-body", rankingsRows(ranked));
 
+  const ramaFilm = films.find((f) => f.id === "ramayana" || /ramayana/i.test(f.title) || /ramayana/i.test(f.slug));
+  if (html.includes('id="ramayana-home-link"')) {
+    html = replaceInnerById(
+      html,
+      "ramayana-home-link",
+      ramaFilm ? `<a class="ibo-home-link" href="/movies/${esc(ramaFilm.slug)}/">Ramayana box office tracker →</a>` : "",
+    );
+  }
+
   // No featured-film block: every film appears only in the board and its normal movie page.
 
   const stamp = pack.generatedAt
@@ -1884,6 +1910,8 @@ function prerenderHomepage(pack: Pack) {
   html = html.replace(/styles\.css\?v=[^"]+/g, `styles.css?v=${ASSET_VER}`);
   html = html.replace(/catalog\.js\?v=[^"]+/g, `catalog.js?v=${ASSET_VER}`);
   html = html.replace(/app\.js\?v=[^"]+/g, `app.js?v=${ASSET_VER}`);
+  html = html.replace(/trailers\.js\?v=[^"]+/g, `trailers.js?v=${ASSET_VER}`);
+  html = html.replace(/trailer\.js\?v=[^"]+/g, `trailer.js?v=${ASSET_VER}`);
 
   if (!html.includes('type="application/rss+xml"')) {
     html = html.replace(
@@ -2151,6 +2179,7 @@ export async function generateSeoPages(packInput?: Pack): Promise<void> {
   writePage("privacy-policy/index.html", renderPrivacyPolicyPage());
   writeFileSync(join(outDir, "ads.txt"), adsTxt());
   writeFileSync(join(outDir, "app-ads.txt"), appAdsTxt());
+  writeFileSync(join(outDir, "trailers.js"), `window.__IBO_TRAILERS = ${JSON.stringify(TRAILER_IDS)};\n`);
 
   const briefs = collectBriefs(pack);
   writePage("briefs/index.html", renderBriefsIndexPage(briefs));

@@ -1,0 +1,4 @@
+{
+  "_comment": "TRAILER IDS FOR THE WEBSITE. Keys are movie slugs (/movies/<slug>/). Add a youtubeId (11-char ID) or trailerUrl per film. Films without one show a Watch Trailer button that opens a YouTube search for '<Title> <Year> official trailer'. Rebuild with: npm run seo:pages",
+  "trailers": {}
+}

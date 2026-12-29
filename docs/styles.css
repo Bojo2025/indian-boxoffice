@@ -1342,3 +1342,20 @@ tr.day-one td {
   .rama-feature-poster { width: 56px; height: 84px; }
 }
 
+
+/* Watch Trailer button + modal (website) */
+.ibo-trailer-btn{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-height:34px;margin-top:10px;padding:7px 12px;border:1px solid #C45C3E;border-radius:999px;background:transparent;color:#F0A07F;font:600 13px/1.2 'IBM Plex Sans',system-ui,sans-serif;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box}
+.ibo-trailer-btn:active{background:rgba(196,92,62,.18)}
+#ibo-trailer{position:fixed;inset:0;z-index:2147483647;display:none;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}
+#ibo-trailer.on{display:flex}
+.ibo-tr-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.9)}
+.ibo-tr-panel{position:relative;width:100%;max-width:720px;background:#14110f;border:1px solid #2a2420;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6);box-sizing:border-box}
+.ibo-tr-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;color:#f3efe6;font:600 14px/1.3 'IBM Plex Sans',system-ui,sans-serif}
+.ibo-tr-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ibo-tr-x{flex:0 0 auto;width:36px;height:36px;border:0;border-radius:50%;background:#2a2420;color:#f3efe6;font-size:18px;line-height:36px;text-align:center;cursor:pointer;padding:0}
+.ibo-tr-frame{position:relative;width:100%;padding-top:56.25%;background:#000}
+.ibo-tr-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.ibo-tr-yt{display:block;padding:12px;text-align:center;color:#F0A07F;font:600 13px/1.2 'IBM Plex Sans',system-ui,sans-serif;text-decoration:underline}
+/* Home page single links (Ramayana tracker, desk reports) */
+.ibo-home-link{display:block;margin:18px 0;padding:14px 0;border-top:1px solid #2a2420;border-bottom:1px solid #2a2420;color:#F0A07F;font:600 15px/1.3 'IBM Plex Sans',system-ui,sans-serif;text-decoration:none}
+.ibo-home-link:hover{color:#f3efe6}

@@ -284,21 +284,11 @@
       .join("");
   }
 
-  function renderBrief(brief) {
+  function renderBrief() {
     const section = document.getElementById("desk-reports");
-    if (!section || !brief?.headline) return;
-    const editions = Array.isArray(brief.editions) ? brief.editions.filter((edition) => edition?.slot && edition.headline) : [];
-    if (!editions.length) return;
-    const bySlot = new Map(editions.map((edition) => [edition.slot, edition]));
-    const cards = ["morning", "midday", "evening"].map((slot) => {
-      const edition = bySlot.get(slot);
-      if (!edition) {
-        return `<article class="desk-report desk-report-pending" id="desk-report-${slot}"><p class="kicker">${esc(SLOT_LABEL[slot])}</p><p>This report publishes at ${esc(SLOT_LABEL[slot].split("·")[0].trim())}.</p></article>`;
-      }
-      const href = `/briefs/${edition.briefDate}/${edition.slot}/`;
-      return `<article class="desk-report" id="desk-report-${esc(slot)}"><p class="kicker">${esc(SLOT_LABEL[slot])}</p><h3><a href="${href}">${esc(edition.headline)}</a></h3><p class="brief-lede">${esc(edition.lede || "")}</p><div class="brief-body seo-prose">${briefBodyHtml(edition.body)}</div><p class="seo-back"><a href="${href}">Open this report</a></p></article>`;
-    });
-    section.innerHTML = `<p class="kicker">Today's reports</p><h2>Desk reports · ${esc(brief.briefDate || "")}</h2><p class="page-sub">Three reports each day: 7:00 IST on the closed previous day, 13:00 IST on shows, occupancy and bookings, and 20:00 IST on the day's collections.</p><div class="desk-report-grid">${cards.join("")}</div>`;
+    if (!section) return;
+    // Home page shows only a link; the full reports live on /brief/.
+    section.innerHTML = `<a class="ibo-home-link" href="/brief/">Today's desk reports →</a>`;
     section.hidden = false;
   }
 
@@ -593,6 +583,13 @@
     return `./posters/${key}.svg`;
   }
 
+  function trailerButton(m) {
+    const id = (window.__IBO_TRAILERS || {})[m.slug] || "";
+    const yearMatch = String(m.releaseDate || "").match(/^\d{4}/) || String(m.slug || "").match(/\d{4}/);
+    const year = yearMatch ? yearMatch[0] : String(new Date().getFullYear());
+    return `<button type="button" class="ibo-trailer-btn" data-trailer-id="${esc(id)}" data-title="${esc(m.title)}" data-year="${esc(year)}" aria-label="Watch trailer for ${esc(m.title)}">▶ Watch Trailer</button>`;
+  }
+
   function card(m) {
     const day = dayNumber(m.releaseDate);
     const img = posterSrc(m);
@@ -611,6 +608,7 @@
             <div><dt>India net</dt><dd>${esc(formatCr(m.indiaNet))}${deltaHtml(m.deltaNet)}</dd></div>
             <div><dt>Worldwide</dt><dd>${esc(formatCr(m.worldwide))}${deltaHtml(m.deltaWw)}</dd></div>
           </dl>
+          ${trailerButton(m)}
         </div>
       </article>
     </a>`;
