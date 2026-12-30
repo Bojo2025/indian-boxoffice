@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T15:36:43.724Z",
+  "generatedAt": "2026-12-30T17:45:34.213Z",
   "films": [
     {
       "id": "toxic",
@@ -192,213 +192,45 @@
       "status": "closed"
     },
     {
-      "id": "king",
-      "title": "King",
-      "indiaNet": 198.7,
-      "worldwide": 389.03,
+      "id": "irandu-vaanam",
+      "title": "Irandu Vaanam",
+      "indiaNet": 56.1,
+      "worldwide": 70.1,
       "status": "playing"
     },
     {
-      "id": "irandu-vaanam",
-      "title": "Irandu Vaanam",
-      "indiaNet": 43.3,
-      "worldwide": 54,
+      "id": "king",
+      "title": "King",
+      "indiaNet": 209.95,
+      "worldwide": 410.53,
       "status": "playing"
     },
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "indiaNet": 488.3,
-      "worldwide": 582.45,
+      "indiaNet": 493.9,
+      "worldwide": 589.15,
       "status": "playing"
     },
     {
       "id": "reality",
       "title": "Reality",
-      "indiaNet": 27.65,
-      "worldwide": 37.1,
+      "indiaNet": 30.1,
+      "worldwide": 40.6,
       "status": "playing"
     },
     {
       "id": "athimanoharam",
       "title": "Athimanoharam",
-      "indiaNet": 41.05,
-      "worldwide": 84,
+      "indiaNet": 43.2,
+      "worldwide": 87.78,
       "status": "playing"
     },
     {
       "id": "eetha",
       "title": "Eetha",
-      "indiaNet": 142.9,
-      "worldwide": 186.5,
-      "status": "playing"
-    },
-    {
-      "id": "bts-world-tour-arirang-in-jakarta-live-viewing",
-      "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
-      "indiaNet": 1.52,
-      "worldwide": 1.71,
-      "status": "playing"
-    },
-    {
-      "id": "dune-part-three",
-      "title": "Dune: Part Three",
-      "indiaNet": 42.88,
-      "worldwide": 49.26,
-      "status": "playing"
-    },
-    {
-      "id": "amba",
-      "title": "Amba",
-      "indiaNet": 20.07,
-      "worldwide": 23.33,
-      "status": "playing"
-    },
-    {
-      "id": "dada",
-      "title": "Dada",
-      "indiaNet": 25.58,
-      "worldwide": 35.2,
-      "status": "playing"
-    },
-    {
-      "id": "love-bite",
-      "title": "Love Bite",
-      "indiaNet": 24.82,
-      "worldwide": 28.71,
-      "status": "playing"
-    },
-    {
-      "id": "thagappan",
-      "title": "Thagappan",
-      "indiaNet": 6.21,
-      "worldwide": 7.06,
-      "status": "playing"
-    },
-    {
-      "id": "anna-from-mexico",
-      "title": "Anna From Mexico",
-      "indiaNet": 5.12,
-      "worldwide": 5.74,
-      "status": "playing"
-    },
-    {
-      "id": "idupu-kayitham",
-      "title": "Idupu Kayitham",
-      "indiaNet": 36.47,
-      "worldwide": 47.69,
-      "status": "playing"
-    },
-    {
-      "id": "sadhak-bamakhyapa",
-      "title": "Sadhak Bamakhyapa",
-      "indiaNet": 16.11,
-      "worldwide": 18,
-      "status": "playing"
-    },
-    {
-      "id": "hubballi-hunters",
-      "title": "Hubballi Hunters",
-      "indiaNet": 7.66,
-      "worldwide": 8.56,
-      "status": "playing"
-    },
-    {
-      "id": "ramayana",
-      "title": "Ramayana",
-      "indiaNet": 1102,
-      "worldwide": 1957.11,
-      "status": "playing"
-    },
-    {
-      "id": "moonwalk",
-      "title": "Moonwalk",
-      "indiaNet": 2.09,
-      "worldwide": 2.34,
-      "status": "playing"
-    },
-    {
-      "id": "bike-ambulance-dada",
-      "title": "Bike Ambulance Dada",
-      "indiaNet": 0.83,
-      "worldwide": 0.93,
-      "status": "playing"
-    },
-    {
-      "id": "mayan-beyond-the-shadows",
-      "title": "Mayan - Beyond The Shadows",
-      "indiaNet": 36.36,
-      "worldwide": 71.87,
-      "status": "playing"
-    },
-    {
-      "id": "familywala",
-      "title": "Familywala",
-      "indiaNet": 0.52,
-      "worldwide": 0.59,
-      "status": "playing"
-    },
-    {
-      "id": "vrushakarma",
-      "title": "Vrushakarma",
-      "indiaNet": 53.41,
-      "worldwide": 75.43,
-      "status": "playing"
-    },
-    {
-      "id": "mr-bhaarath",
-      "title": "Mr Bhaarath",
-      "indiaNet": 7.16,
-      "worldwide": 8.23,
-      "status": "playing"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "title": "Yeh Prem Mol Liya",
-      "indiaNet": 25.18,
-      "worldwide": 43.61,
-      "status": "playing"
-    },
-    {
-      "id": "om-operation-mole",
-      "title": "O.M Operation Mole",
-      "indiaNet": 86.35,
-      "worldwide": 136.29,
-      "status": "playing"
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 4.22,
-      "worldwide": 4.76,
-      "status": "playing"
-    },
-    {
-      "id": "hail-mary",
-      "title": "Hail Mary",
-      "indiaNet": 14.89,
-      "worldwide": 29.17,
-      "status": "playing"
-    },
-    {
-      "id": "king-of-salangpur",
-      "title": "King of Salangpur",
-      "indiaNet": 8.88,
-      "worldwide": 10.21,
-      "status": "playing"
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "indiaNet": 2.91,
-      "worldwide": 3.34,
-      "status": "playing"
-    },
-    {
-      "id": "marriage-party",
-      "title": "Marriage Party",
-      "indiaNet": 1.17,
-      "worldwide": 1.29,
+      "indiaNet": 144.35,
+      "worldwide": 188.2,
       "status": "playing"
     }
   ]
