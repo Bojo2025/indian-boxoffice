@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T21:32:22.361Z",
+  "generatedAt": "2026-12-30T02:00:06.151Z",
   "films": [
     {
       "id": "toxic",
@@ -237,7 +237,7 @@
       "id": "bts-world-tour-arirang-in-jakarta-live-viewing",
       "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
       "indiaNet": 1.52,
-      "worldwide": 1.71,
+      "worldwide": 1.52,
       "status": "playing"
     },
     {
@@ -367,6 +367,13 @@
       "status": "playing"
     },
     {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "indiaNet": 4.22,
+      "worldwide": 4.76,
+      "status": "playing"
+    },
+    {
       "id": "hail-mary",
       "title": "Hail Mary",
       "indiaNet": 14.89,
@@ -392,13 +399,6 @@
       "title": "Marriage Party",
       "indiaNet": 1.17,
       "worldwide": 1.29,
-      "status": "playing"
-    },
-    {
-      "id": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "indiaNet": 14.45,
-      "worldwide": 16.56,
       "status": "playing"
     }
   ]
