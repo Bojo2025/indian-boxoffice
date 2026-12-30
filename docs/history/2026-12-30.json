@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:00:06.151Z",
+  "generatedAt": "2026-12-30T08:37:13.167Z",
   "films": [
     {
       "id": "toxic",
@@ -194,8 +194,8 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 198.2,
-      "worldwide": 383.68,
+      "indiaNet": 198.7,
+      "worldwide": 389.03,
       "status": "playing"
     },
     {
@@ -237,7 +237,7 @@
       "id": "bts-world-tour-arirang-in-jakarta-live-viewing",
       "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
       "indiaNet": 1.52,
-      "worldwide": 1.52,
+      "worldwide": 1.71,
       "status": "playing"
     },
     {
