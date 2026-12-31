@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T06:42:45.507Z",
+  "generatedAt": "2026-12-31T08:35:28.844Z",
   "films": [
     {
       "id": "toxic",
@@ -257,8 +257,8 @@
     {
       "id": "amba",
       "title": "Amba",
-      "indiaNet": 20.81,
-      "worldwide": 24.19,
+      "indiaNet": 19.95,
+      "worldwide": 23.22,
       "status": "playing"
     },
     {
