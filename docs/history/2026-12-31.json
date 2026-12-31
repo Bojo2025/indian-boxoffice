@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T08:35:28.844Z",
+  "generatedAt": "2026-12-31T15:25:58.461Z",
   "films": [
     {
       "id": "toxic",
@@ -202,7 +202,7 @@
       "id": "king",
       "title": "King",
       "indiaNet": 210.45,
-      "worldwide": 411.13,
+      "worldwide": 412.38,
       "status": "playing"
     },
     {
