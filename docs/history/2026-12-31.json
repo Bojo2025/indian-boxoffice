@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T23:45:03.470Z",
+  "generatedAt": "2026-12-31T06:42:45.507Z",
   "films": [
     {
       "id": "toxic",
@@ -201,8 +201,8 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 209.95,
-      "worldwide": 410.53,
+      "indiaNet": 210.45,
+      "worldwide": 411.13,
       "status": "playing"
     },
     {
@@ -346,13 +346,6 @@
       "status": "playing"
     },
     {
-      "id": "premada-oorali",
-      "title": "Premada Oorali",
-      "indiaNet": 116.93,
-      "worldwide": 140.15,
-      "status": "playing"
-    },
-    {
       "id": "yeh-prem-mol-liya",
       "title": "Yeh Prem Mol Liya",
       "indiaNet": 25.19,
@@ -374,13 +367,6 @@
       "status": "playing"
     },
     {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "indiaNet": 4.23,
-      "worldwide": 4.77,
-      "status": "playing"
-    },
-    {
       "id": "aadi-anant",
       "title": "Aadi Anant",
       "indiaNet": 6.39,
@@ -399,6 +385,20 @@
       "title": "King of Salangpur",
       "indiaNet": 8.89,
       "worldwide": 10.22,
+      "status": "playing"
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "indiaNet": 2.92,
+      "worldwide": 3.35,
+      "status": "playing"
+    },
+    {
+      "id": "marriage-party",
+      "title": "Marriage Party",
+      "indiaNet": 1.18,
+      "worldwide": 1.3,
       "status": "playing"
     }
   ]
