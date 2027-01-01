@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T02:51:28.604Z",
+  "generatedAt": "2027-01-01T08:55:07.836Z",
   "films": [
     {
       "id": "toxic",
@@ -201,15 +201,15 @@
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 220.56,
-      "worldwide": 432.5,
+      "indiaNet": 220.95,
+      "worldwide": 432.89,
       "status": "playing"
     },
     {
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
-      "indiaNet": 7.15,
-      "worldwide": 8.57,
+      "indiaNet": 7.3,
+      "worldwide": 8.75,
       "status": "playing"
     },
     {
@@ -279,7 +279,7 @@
       "id": "thagappan",
       "title": "Thagappan",
       "indiaNet": 7.16,
-      "worldwide": 8.12,
+      "worldwide": 7.16,
       "status": "playing"
     },
     {
