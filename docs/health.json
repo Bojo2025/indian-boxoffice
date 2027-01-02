@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2027-01-02T14:51:17.383Z",
+  "updatedAt": "2027-01-02T15:28:23.127Z",
   "spine": {
     "sacnilk": {
       "ok": true,
       "streakFail": 0,
-      "lastOk": "2027-01-02T14:51:17.383Z",
+      "lastOk": "2027-01-02T15:28:23.127Z",
       "lastFail": "2026-10-31T04:47:06.824Z",
       "detail": "1390 collection rows from 20 live pulls, 1 page(s) missed",
       "readings": 1390
     },
     "koimoi": {
       "ok": false,
-      "streakFail": 509,
+      "streakFail": 510,
       "lastOk": null,
-      "lastFail": "2027-01-02T14:51:17.383Z",
+      "lastFail": "2027-01-02T15:28:23.127Z",
       "detail": "HTTP 403",
       "readings": 0
     },
     "hungama": {
       "ok": true,
       "streakFail": 0,
-      "lastOk": "2027-01-02T14:51:17.383Z",
+      "lastOk": "2027-01-02T15:28:23.127Z",
       "lastFail": null,
       "detail": "56 collection rows from 17 live pulls",
       "readings": 56
     },
     "boi": {
       "ok": false,
-      "streakFail": 370,
+      "streakFail": 371,
       "lastOk": "2026-10-31T05:42:10.948Z",
-      "lastFail": "2027-01-02T14:51:17.383Z",
+      "lastFail": "2027-01-02T15:28:23.127Z",
       "detail": "HTTP 403",
       "readings": 0
     }
   },
   "alerts": [
-    "koimoi failed: HTTP 403 (streak 509)",
-    "koimoi has failed 509 consecutive publishes",
-    "boi failed: HTTP 403 (streak 370)",
-    "boi has failed 370 consecutive publishes"
+    "koimoi failed: HTTP 403 (streak 510)",
+    "koimoi has failed 510 consecutive publishes",
+    "boi failed: HTTP 403 (streak 371)",
+    "boi has failed 371 consecutive publishes"
   ],
   "hardFail": false
 }
