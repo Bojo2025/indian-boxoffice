@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T08:29:34.763Z",
+  "generatedAt": "2027-01-02T14:51:17.383Z",
   "films": [
     {
       "id": "toxic",
@@ -195,7 +195,7 @@
       "id": "irandu-vaanam",
       "title": "Irandu Vaanam",
       "indiaNet": 90.55,
-      "worldwide": 142.1,
+      "worldwide": 144.35,
       "status": "playing"
     },
     {
@@ -273,6 +273,13 @@
       "title": "Thagappan",
       "indiaNet": 7.63,
       "worldwide": 8.65,
+      "status": "playing"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana",
+      "indiaNet": 1102.35,
+      "worldwide": 1957.56,
       "status": "playing"
     }
   ]
