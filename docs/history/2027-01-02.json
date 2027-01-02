@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T01:16:55.855Z",
+  "generatedAt": "2027-01-02T07:53:41.918Z",
   "films": [
     {
       "id": "toxic",
@@ -195,14 +195,14 @@
       "id": "irandu-vaanam",
       "title": "Irandu Vaanam",
       "indiaNet": 90.55,
-      "worldwide": 139.1,
+      "worldwide": 142.1,
       "status": "playing"
     },
     {
       "id": "king",
       "title": "King",
-      "indiaNet": 235.95,
-      "worldwide": 462.89,
+      "indiaNet": 236.2,
+      "worldwide": 463.19,
       "status": "playing"
     },
     {
@@ -264,8 +264,8 @@
     {
       "id": "amba",
       "title": "Amba",
-      "indiaNet": 21.41,
-      "worldwide": 24.92,
+      "indiaNet": 21.46,
+      "worldwide": 24.99,
       "status": "playing"
     },
     {
